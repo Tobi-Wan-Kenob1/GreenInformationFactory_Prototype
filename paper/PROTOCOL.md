@@ -1045,3 +1045,17 @@ bioeconomy, named in the paper. Neither is the person who built the tool.
 public, so blinding cannot be technical. Raters are asked not to open
 `results/relevance/` or run the sampling code until they have finished, and the
 paper says so.
+
+### B.8 2026-12-01 — three "unclear" judgements sent back, before scoring
+Rater 2 returned 57 of 60 judgements. Items 3, 4 and 19 were left blank, each
+with the note "Unclear"; item 19 is one of the 20 shared pairs. B.7 requires a
+yes-or-no judgement and has no rule for "unclear".
+
+**Decision (by the PI).** The three items go back to Rater 2 with one
+instruction: choose the closer of the two answers, and keep the note. This keeps
+B.7 as specified, including κ on all 20 shared pairs. The paper reports that
+three judgements were marked borderline.
+
+No rating had been read and nothing had been scored when this was decided. The
+only parts of either workbook inspected were whether each judgement cell was
+filled and the notes on the three empty items.
