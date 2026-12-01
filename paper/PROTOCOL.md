@@ -1059,3 +1059,22 @@ three judgements were marked borderline.
 No rating had been read and nothing had been scored when this was decided. The
 only parts of either workbook inspected were whether each judgement cell was
 filled and the notes on the three empty items.
+
+### B.9 2026-12-01 — relevance check, result
+Rater 2's completed workbook returned all 60 judgements. The 57 given earlier
+were unchanged. The "Unclear" notes on items 3, 4 and 19 were deleted in that
+version; they survive in `results/relevance/returned/rater2-first-return.xlsx`.
+All three workbooks were committed (`237f199`) before scoring. Scored with
+`relevance_score.py` as committed before the draw (`af7beef`), unchanged.
+Results are in `results/relevance/RELEVANCE.md`.
+
+- **Precision 0.67 over 100 pairs.** A1 0.63 (policy 0.68, funding 0.60);
+  A2 0.71 (policy 0.63, funding 0.78).
+- **Agreement on the 20 shared pairs:** raw 0.80, Cohen's κ = 0.60
+  [0.29, 0.90]. That is the top of Landis and Koch's "moderate" band, with a
+  wide interval.
+- **All four disagreements go one way:** Rater 1 said not on-topic, Rater 2
+  on-topic.
+- **Two of them trace to matching.** *land* reached a fisheries project through
+  "landings", the leading-boundary rule at work. *transport* reached a mercury
+  project in its literal sense.

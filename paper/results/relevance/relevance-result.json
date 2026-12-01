@@ -1,0 +1,101 @@
+{
+ "protocol": "Appendix B.7",
+ "precision": {
+  "A1/policy": {
+   "pairs": 19,
+   "precision": 0.6842105263157895
+  },
+  "A1/grant": {
+   "pairs": 31,
+   "precision": 0.5967741935483871
+  },
+  "A1/all": {
+   "pairs": 50,
+   "precision": 0.63
+  },
+  "A2/policy": {
+   "pairs": 23,
+   "precision": 0.6304347826086957
+  },
+  "A2/grant": {
+   "pairs": 27,
+   "precision": 0.7777777777777778
+  },
+  "A2/all": {
+   "pairs": 50,
+   "precision": 0.71
+  },
+  "both arms/all": {
+   "pairs": 100,
+   "precision": 0.67
+  }
+ },
+ "agreement": {
+  "shared_pairs": 20,
+  "raw": 0.8,
+  "kappa": 0.6000000000000001,
+  "kappa_ci95": [
+   0.2857142857142855,
+   0.8979591836734693
+  ],
+  "bootstrap_undefined": 0
+ },
+ "disagreements": [
+  {
+   "arm": "A2",
+   "side": "policy",
+   "query": "transport",
+   "id": "p:32013R0517",
+   "R1": {
+    "v": 0,
+    "note": "Transport and agriculture are among the sectors covered, but the regulation concerns general legislative adjustments following Croatia's accession to the EU."
+   },
+   "R2": {
+    "v": 1,
+    "note": "In parallel though, not exactly on topic."
+   }
+  },
+  {
+   "arm": "A1",
+   "side": "grant",
+   "query": "transport",
+   "id": "c:fp6:505561",
+   "R1": {
+    "v": 0,
+    "note": ""
+   },
+   "R2": {
+    "v": 1,
+    "note": ""
+   }
+  },
+  {
+   "arm": "A1",
+   "side": "grant",
+   "query": "land",
+   "id": "c:fp6:502572",
+   "R1": {
+    "v": 0,
+    "note": ""
+   },
+   "R2": {
+    "v": 1,
+    "note": ""
+   }
+  },
+  {
+   "arm": "A1",
+   "side": "grant",
+   "query": "technology",
+   "id": "c:fp7:233476",
+   "R1": {
+    "v": 0,
+    "note": ""
+   },
+   "R2": {
+    "v": 1,
+    "note": ""
+   }
+  }
+ ]
+}
