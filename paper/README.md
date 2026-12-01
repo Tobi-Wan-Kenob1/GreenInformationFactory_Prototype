@@ -17,6 +17,7 @@ branch name.
 | `OSF_FILING.md` | Where to file it and what to enter in each OSF field. |
 | `OSF_UPDATE.md` | The same-day correction to the OSF form, and why. |
 | Zenodo | The registered files: [doi:10.5281/zenodo.24392976](https://doi.org/10.5281/zenodo.24392976), verified against tag `prereg-v1`. |
+| `ZENODO_RELEASE.md` | README of the results release; `analysis/zenodo_release.sh` builds the release from committed state. DOI reserved, published at submission: doi:10.5281/zenodo.24727999. |
 | `data/` | The registered corpora (`frozen-A1/`, `frozen-A2/`): corpus files and manifest, both query selections, and the tool's recorded output for each. `REGISTRATION_VALUES.md` holds every digest, computed by workflow. |
 | `analysis/wp0_probe.py` | Read-only data-availability probe. Takes section letters (`A` catalogue, `B` CORDIS, `C` Eurostat, `D` GLEIF, `E` ETS) to re-check one source; findings are recorded in protocol §6.1. |
 
@@ -66,6 +67,7 @@ the frozen inputs.
       (2026-11-20); results in `results/RESULTS.md`, run record in protocol B.3
 - [ ] WP4 — Tier B sampled (protocol B.4, re-drawn within scope under B.6;
       both draws in `results/`); 10 dossiers in `cases/` await the case work
-- [ ] WP5 — write-up (kept outside the repository until submission); FAIR release at submission
+- [ ] WP5 — write-up (kept outside the repository until submission); FAIR release at submission —
+      Zenodo draft with reserved doi:10.5281/zenodo.24727999, unpublished
 
 Tool changes go on `main`. This branch carries the study, not the instrument.
