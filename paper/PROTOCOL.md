@@ -901,6 +901,43 @@ and no other model is tried in its place.
   near zero, with wide intervals. As specified, that is reported as the
   finding, and no other model replaces it.
 
+
+### C.2 2026-12-02 — is the bridge advantage more than presence on the funding side?
+**Why.** Uptake is measured in CORDIS. A bridge topic must occur on the funding
+side of the input corpus, which is also CORDIS-derived, so the H3 advantage
+might only show that terms already present in funded projects keep appearing in
+them. C.1 controlled for frequency pooled over both sides, so it cannot separate
+the two. It was raised in internal review and is
+specified here before it is run.
+
+**Groups.** The same units as the registered H3 (distinct topics of the
+bridging seed set), split by the lists the tool recorded:
+- *bridge*: listed as a bridge topic in any run (as registered);
+- *grant-listed*: never a bridge topic, listed in at least one grant list;
+- *policy-only*: never a bridge topic, listed only in policy lists.
+
+**Control variables.** Each unit's document frequency on each side of its arm's
+frozen corpus, separately: funding side and policy side. Computed with
+`gif.codebook_queries` at `8ff0b35`, as in C.1.
+
+**Statistics** (exploratory, one-sided in the H3 direction):
+1. Bridge vs grant-listed: P(bridge > grant-listed) and a one-sided
+   Mann–Whitney test, with the registered procedure (`wp3_analysis.test_groups`).
+2. Bridge vs all non-bridge topics: the C.1 partial Spearman correlation, but
+   controlling for **funding-side** frequency instead of pooled frequency.
+   Permutation within funding-side frequency terciles, bootstrap 95 % CI.
+3. The same partial correlation restricted to bridge vs grant-listed topics.
+4. Descriptive only: P(grant-listed > policy-only); group sizes; each group's
+   funding-side frequency range and tercile counts.
+- 10 000 draws; seeds A1 20091235, A2 20131235.
+
+**Reading the result, fixed in advance.** If statistics 1–3 are near chance
+(P near 0.5, partial r intervals spanning zero) in both arms, the bridge
+advantage is reported as explained by funding-side presence. If they stay in
+the H3 direction, the bridge label is reported as adding information beyond
+funding-side presence. Mixed results are reported as mixed. The C.1 rule on
+non-overlap applies: if the groups do not overlap in funding-side frequency,
+the effect is reported as not separable.
 ### B.4 2026-11-20 — Tier B frame: a deviation, decided before sampling
 **What broke.** Registration §8 builds the frame by accumulating top-ranked
 topics until 200–600 organisations. With topics matched on their term alone,
