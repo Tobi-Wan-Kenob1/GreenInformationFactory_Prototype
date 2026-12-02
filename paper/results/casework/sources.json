@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-02T05:59:08+00:00",
+ "retrieved": "2026-12-02T06:02:50+00:00",
  "cases": {
   "A1-1": {
    "case": "A1-1",
@@ -12202,7 +12202,7 @@
      "copyright_years": [
       2025
      ],
-     "last_modified": "Wed, 02 Dec 2026 05:59:12 GMT",
+     "last_modified": "Wed, 02 Dec 2026 06:02:53 GMT",
      "years_in_text": [
       2024,
       2025,
@@ -12220,7 +12220,7 @@
       2017,
       2025
      ],
-     "last_modified": "Wed, 02 Dec 2026 05:59:14 GMT",
+     "last_modified": "Wed, 02 Dec 2026 06:02:56 GMT",
      "years_in_text": [
       2017,
       2024,
@@ -18316,7 +18316,7 @@
       2026
      ],
      "excerpts": [
-      "forestal per a la prevenció de grans incendis forestals a Catalunya LIFE GoProFor MED / Improvement of the conservation status of forest habitats in the Mediterranean Biogeographical Region applying restoration and conservation techniques and Clo"
+      "MED / International Centre for the Mediterranean Biosphere Reserves LIFE GoProFor MED / Improvement of the conservation status of forest habitats in the Mediterranean Biogeographical Region applying restoration and conservation techniques and Clo"
      ]
     }
    ]
@@ -21242,6 +21242,98 @@
    "endDate": "2030-12-31",
    "status": "SIGNED",
    "topics": "HORIZON-MSCA-2026-SE-01-01"
+  }
+ },
+ "scope_matches": {
+  "A1": {
+   "keywords": [
+    "agriculture",
+    "mining",
+    "bioeconomy",
+    "biomass",
+    "soil",
+    "circular economy",
+    "carbon farming",
+    "raw materials",
+    "land use",
+    "just transition"
+   ],
+   "projects": {
+    "fp7:286807": {
+     "agriculture": " addition, the EU Water Framework Directive (WFD) urges a new model phasing out water subsidies for agriculture and implementing the principle of full cost recovery, pricing water to reflect its full resource an"
+    },
+    "fp7:312185": {
+     "agriculture": "food chain innovation in the context of small-scale urban, peri-urban and peri-urban-rural forms of agriculture and food production up to large-scale metropolitan production regimes geared towards feeding urban "
+    },
+    "fp7:260111": {
+     "mining": "sis will compute on-the-fly production performance indicators (PPIs) for real-time monitoring. Data mining in combination with OLAP will support problem diagnosis and resolution. Computational learning tech"
+    },
+    "fp7:600074": {
+     "mining": "ervices will be using advanced knowledge technologies in particular machine learning, data and text mining, stream mining, link analysis, information extraction, knowledge formalisation and reasoning.The pl"
+    },
+    "fp7:282882": {
+     "agriculture": "ural, urban and industrial sectors. Two Case Studies will focus on shifts from rainfed to irrigated agriculture and innovations that can reduce water and energy footprints and production inputs. Two Case Studies"
+    },
+    "h2020:643706": {
+     "mining": "nd and the patient’s or caregiver’s (the role of which is of paramount importance) smartphone. Data mining studies will lead to the implementation of a Decision Support Platform with suggestions for modific"
+    },
+    "h2020:646457": {
+     "agriculture": "he market through conscious investments into the bioenergy sector. renewable energy business models agriculture forestry energy conversion",
+     "biomass": "Supply Chain Management (SSCM) that meets highest environmental quality standards and targets local biomass suppliers, energy producers and financial sector players to mobilise more biomass, maximise the sha"
+    },
+    "h2020:690797": {
+     "mining": "ent of logistics-related data stores, information channels, information management systems and data mining facilities, with both international and intermodal focus, this multitude of solutions exhibits a hi"
+    },
+    "h2020:727883": {
+     "biomass": "Smart Forwarder for sustainable and efficient forest operation and management Forest biomass is currently one of the most important source of renewable energy and accounts for almost half of t",
+     "raw materials": " energy and accounts for almost half of the EU’s total renewable energy consumption. In addition to raw materials, forests also provide a wide range of vital non-wood services that should be protected during wood "
+    }
+   }
+  },
+  "A2": {
+   "keywords": [
+    "agriculture",
+    "mining",
+    "bioeconomy",
+    "biomass",
+    "soil",
+    "circular economy",
+    "carbon farming",
+    "raw materials",
+    "land use",
+    "just transition"
+   ],
+   "projects": {
+    "fp7:286807": {
+     "agriculture": " addition, the EU Water Framework Directive (WFD) urges a new model phasing out water subsidies for agriculture and implementing the principle of full cost recovery, pricing water to reflect its full resource an"
+    },
+    "fp7:312185": {
+     "agriculture": "food chain innovation in the context of small-scale urban, peri-urban and peri-urban-rural forms of agriculture and food production up to large-scale metropolitan production regimes geared towards feeding urban "
+    },
+    "fp7:260111": {
+     "mining": "sis will compute on-the-fly production performance indicators (PPIs) for real-time monitoring. Data mining in combination with OLAP will support problem diagnosis and resolution. Computational learning tech"
+    },
+    "fp7:600074": {
+     "mining": "ervices will be using advanced knowledge technologies in particular machine learning, data and text mining, stream mining, link analysis, information extraction, knowledge formalisation and reasoning.The pl"
+    },
+    "fp7:282882": {
+     "agriculture": "ural, urban and industrial sectors. Two Case Studies will focus on shifts from rainfed to irrigated agriculture and innovations that can reduce water and energy footprints and production inputs. Two Case Studies"
+    },
+    "h2020:643706": {
+     "mining": "nd and the patient’s or caregiver’s (the role of which is of paramount importance) smartphone. Data mining studies will lead to the implementation of a Decision Support Platform with suggestions for modific"
+    },
+    "h2020:646457": {
+     "agriculture": "he market through conscious investments into the bioenergy sector. renewable energy business models agriculture forestry energy conversion",
+     "biomass": "Supply Chain Management (SSCM) that meets highest environmental quality standards and targets local biomass suppliers, energy producers and financial sector players to mobilise more biomass, maximise the sha"
+    },
+    "h2020:690797": {
+     "mining": "ent of logistics-related data stores, information channels, information management systems and data mining facilities, with both international and intermodal focus, this multitude of solutions exhibits a hi"
+    },
+    "h2020:727883": {
+     "biomass": "Smart Forwarder for sustainable and efficient forest operation and management Forest biomass is currently one of the most important source of renewable energy and accounts for almost half of t",
+     "raw materials": " energy and accounts for almost half of the EU’s total renewable energy consumption. In addition to raw materials, forests also provide a wide range of vital non-wood services that should be protected during wood "
+    }
+   }
   }
  },
  "ets": {
