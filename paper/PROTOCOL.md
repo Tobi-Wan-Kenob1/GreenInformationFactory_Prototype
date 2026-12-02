@@ -957,6 +957,43 @@ the effect is reported as not separable.
   reported as explained by funding-side presence. The point estimates of 2 and
   3 lean in the H3 direction, so a small contribution of the bridge label
   cannot be excluded, but these data cannot detect one.
+
+### C.3 2026-12-02 — sensitivity of the registered tests to whole-word matching
+**Why.** Uptake is matched with a leading word boundary only (registered), so
+*land* also matches *landscape* and *landings*; the relevance check found such
+errors (B.9). Raised in internal review.
+Specified here before it is run.
+
+**Method.** Recompute the primary and secondary project measures for every
+topic and code with `\b` on both sides of each term, everything else as
+registered: the same archives (downloaded afresh, checksums recorded), windows,
+units and code (`wp3_outcomes.run` with `gif.cordis.term_pattern` replaced by
+the whole-word version, acts not refetched). The act counts are copied from the
+registered outcome files, so the secondary act measure is unchanged. Then run
+`wp3_analysis.analyse_arm` unchanged, with the registered seeds, on the new
+outcome files. Report the four registered tests side by side with the
+registered ones, and how many projects each topic matches under both rules.
+
+**Reading.** Descriptive robustness only. If a registered conclusion changes
+direction or loses support under whole-word matching, that is reported as a
+dependence on the matching rule.
+
+### C.4 2026-12-02 — the registered ranking tests by list type, and the stop-list fix
+**Why.** H1 and H2 pool policy, grant and bridge lists, which the tool orders
+by different rules. And the post-registration stop-list fix
+(B.5) removed words from the tool's vocabulary; whether any registered unit is
+affected should be stated.
+
+**Method, descriptive only.**
+1. The registered H1 and H2 statistics (`wp3_analysis.list_rhos`,
+   `tool_score`, `frequency_score`, primary measure) computed separately for
+   policy, grant and bridge lists of the broad set: number of lists, mean ρ
+   (H1) and mean Δρ (H2), with percentile bootstrap 95 % intervals over lists
+   (10 000 resamples; seeds A1 20091236, A2 20131236). No p-values.
+2. The number of distinct terms in the recorded lists (broad and bridging sets)
+   that the stop list at `93b68ff` removes and the one at `8ff0b35` does not,
+   with the terms listed. Stop lists are read from `docs/finder/analytics.js`
+   at both commits.
 ### B.4 2026-11-20 — Tier B frame: a deviation, decided before sampling
 **What broke.** Registration §8 builds the frame by accumulating top-ranked
 topics until 200–600 organisations. With topics matched on their term alone,
