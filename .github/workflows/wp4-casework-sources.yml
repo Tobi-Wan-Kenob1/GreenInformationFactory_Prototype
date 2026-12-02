@@ -2,7 +2,8 @@ name: WP4 — Tier B case-work evidence (registers and web)
 
 # Collects the open-source evidence for the ten Tier B dossiers (PROTOCOL.md §9.2):
 # CORDIS address rows, Eurostat regional employment, GLEIF, an EU ETS name scan,
-# web presence and Wayback captures, and the UK company register. Evidence only;
+# web presence and Wayback captures, the UK company register, and CORDIS final-report
+# summaries of the frame projects. Evidence only;
 # the case work is written by hand. Re-runnable: each run commits a dated result.
 
 on:

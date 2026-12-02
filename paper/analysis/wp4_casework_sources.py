@@ -70,6 +70,9 @@ ETS_NAMES = {
     "A2-5": [r"ciencia i tecnologia forestal", r"\bctfc\b"],
 }
 GLEIF_EXTRA = {"A1-5": ["TECNALIA"]}
+#: NUTS-2 regions for cases whose CORDIS rows carry no NUTS code, from the CORDIS city
+#: (Beja, Alentejo; Utrecht), in both the 2016/2021 and the 2024 NUTS versions.
+EXTRA_NUTS = {"A1-2": ["PT18", "PT1C", "PT1D"], "A1-3": ["NL31", "NL35"]}
 LINE_PAT = re.compile(
     r"(found|fundad|fundaci|gegr[üu]nd|establish|desde|since|seit|opgericht|ιδρ[υύ]θ|"
     r"status|actie[fv]|active|dissolv|liquidat|ontbonden|insolv|merger|fusi[oó]n|"
@@ -116,6 +119,41 @@ def cordis_rows(archives: Path, keys: set) -> Dict[str, List[Dict[str, str]]]:
             oid = str(r.get("organisationID") or "").strip()
             if oid in keys:
                 out[oid].append({"programme": prog, **{k: str(r.get(k) or "").strip() for k in keep}})
+    return out
+
+
+def cordis_projects(archives: Path, ids: set) -> Dict[str, Dict[str, Any]]:
+    """Title, dates and any final-report summary for the given ``programme:id`` projects."""
+    from gif import cordis
+    out: Dict[str, Dict[str, Any]] = {}
+    for prog, fname in (("fp7", "cordis-fp7projects-csv.zip"), ("h2020", "cordis-h2020projects-csv.zip"),
+                        ("he", "cordis-HORIZONprojects-csv.zip")):
+        path = archives / fname
+        if not path.exists():
+            continue
+        members = cordis.read_csv_members(zipfile.ZipFile(path))
+        want = {i.split(":", 1)[1] for i in ids if i.startswith(prog + ":")}
+        if not want:
+            continue
+        if "project.csv" in members:
+            rows, _ = cordis._rows_as_dicts(*members["project.csv"])
+            for r in rows:
+                pid = str(r.get("id") or "").strip()
+                if pid in want:
+                    out[f"{prog}:{pid}"] = {k: str(r.get(k) or "").strip()[:400] for k in
+                                            ("acronym", "title", "startDate", "endDate", "status", "topics")}
+        for name, entry in members.items():
+            if "report" not in name.lower():
+                continue
+            rows, _ = cordis._rows_as_dicts(*entry)
+            for r in rows:
+                pid = str(r.get("projectID") or r.get("projectId") or "").strip()
+                if pid in want:
+                    rec = out.setdefault(f"{prog}:{pid}", {})
+                    rec.setdefault("reports", []).append(
+                        {k: str(v or "").strip()[:4000] for k, v in r.items()
+                         if k and any(t in k.lower() for t in ("title", "summary", "result", "conclusion",
+                                                               "work", "impact", "date", "type"))})
     return out
 
 
@@ -179,6 +217,8 @@ def ets_scan(patterns: Dict[str, List[str]]) -> Dict[str, Any]:
     log.append(f"share page: {share}")
     if not share:
         return {"error": "no EEA share advertised", "log": log}
+    if "/webdav/" in share:
+        return ets_from_dav(share.rstrip("/") + "/", None, patterns, log)
     page = get(share)
     token = None
     if page is not None:
@@ -192,11 +232,16 @@ def ets_scan(patterns: Dict[str, List[str]]) -> Dict[str, Any]:
     if not token:
         return {"error": "no sharing token", "log": log}
     folder = share.rstrip("/").rsplit("/", 1)[-1]
-    dav = f"https://sdi.eea.europa.eu/datashare/public.php/webdav/{folder}/"
+    return ets_from_dav(f"https://sdi.eea.europa.eu/datashare/public.php/webdav/{folder}/", token, patterns, log)
+
+
+def ets_from_dav(dav: str, token: Optional[str], patterns: Dict[str, List[str]], log: List[str]) -> Dict[str, Any]:
+    auth = (token, "") if token else None
     try:
-        pr = requests.request("PROPFIND", dav, headers={**UA, "Depth": "1"}, auth=(token, ""), timeout=TIMEOUT)
+        pr = requests.request("PROPFIND", dav, headers={**UA, "Depth": "1"}, auth=auth, timeout=TIMEOUT)
     except Exception as exc:                                     # noqa: BLE001
         return {"error": f"PROPFIND {type(exc).__name__}", "log": log}
+    log.append(f"PROPFIND {dav} -> HTTP {pr.status_code}")
     hrefs = re.findall(r"<d:href>([^<]+)</d:href>", pr.text, re.I)
     from urllib.parse import quote, unquote
     names = [unquote(h.rsplit("/", 1)[-1]) for h in hrefs]
@@ -205,7 +250,7 @@ def ets_scan(patterns: Dict[str, List[str]]) -> Dict[str, Any]:
     log.append(f"files: {names[:20]}; using {pick}")
     if not pick:
         return {"error": "no xlsx in share", "log": log}
-    fr = requests.get(dav + quote(pick), headers=UA, auth=(token, ""), timeout=300)
+    fr = requests.get(dav + quote(pick), headers=UA, auth=auth, timeout=300)
     if fr.status_code != 200:
         return {"error": f"download HTTP {fr.status_code}", "log": log}
     from openpyxl import load_workbook
@@ -253,6 +298,7 @@ def web_facts(url: str) -> Dict[str, Any]:
             "title": html.unescape(title.group(1).strip())[:200] if title else None,
             "description": html.unescape(desc.group(1).strip())[:300] if desc else None,
             "copyright_years": years, "last_modified": r.headers.get("last-modified"),
+            "years_in_text": sorted({int(y) for y in re.findall(r"\b((?:199|20[0-2])\d)\b", text)}),
             "excerpts": lines}
 
 
@@ -297,7 +343,8 @@ def run(study: Path, archives: Path, out: Path) -> Dict[str, Any]:
     for c in cases:
         cid = c["case"]
         rec: Dict[str, Any] = {**c, "cordis_rows": rows.get(c["key"], [])}
-        nuts = sorted({r["nutsCode"][:4] for r in rec["cordis_rows"] if len(r["nutsCode"]) >= 4})
+        nuts = sorted({r["nutsCode"][:4] for r in rec["cordis_rows"] if len(r["nutsCode"]) >= 4}
+                      | set(EXTRA_NUTS.get(cid, [])))
         rec["nuts2"] = nuts
         rec["eurostat"] = [eurostat_employment(n) for n in nuts]
         rec["gleif"] = [gleif(c["name"], c["country"])] + [gleif(n, c["country"]) for n in GLEIF_EXTRA.get(cid, [])]
@@ -306,6 +353,11 @@ def run(study: Path, archives: Path, out: Path) -> Dict[str, Any]:
             rec["wayback"] = wayback(WAYBACK[cid])
         result["cases"][cid] = rec
         print(cid, c["name"], "nuts2", nuts, "web", [w.get("status") for w in rec["web"]], flush=True)
+    frame_ids = {p for c in cases for p in c["frame_projects"]}
+    he_ids = {f"he:{r['projectID']}" for c in cases for r in rows.get(c["key"], []) if r["programme"] == "he"}
+    result["projects"] = cordis_projects(archives, frame_ids | he_ids)
+    print("projects:", len(result["projects"]), "with reports:",
+          sum(1 for v in result["projects"].values() if v.get("reports")), flush=True)
     result["ets"] = ets_scan(ETS_NAMES)
     print("ETS:", {k: len(v) for k, v in result["ets"].get("hits", {}).items()} or result["ets"].get("error"))
     out.mkdir(parents=True, exist_ok=True)
