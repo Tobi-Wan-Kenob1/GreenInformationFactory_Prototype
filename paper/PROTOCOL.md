@@ -994,6 +994,20 @@ affected should be stated.
    that the stop list at `93b68ff` removes and the one at `8ff0b35` does not,
    with the terms listed. Stop lists are read from `docs/finder/analytics.js`
    at both commits.
+
+**Result (run 2026-12-02, from `0789f8c`; descriptive).**
+`results/exploratory/LISTTYPES.md`:
+- **No list type shows a reliable ranking signal.** Mean ρ with later uptake:
+  policy lists 0.18 [−0.06, 0.46] and 0.12 [−0.14, 0.40] (3 and 4 lists);
+  grant lists −0.06 [−0.20, 0.10] and −0.12 [−0.27, 0.02] (10 each); bridge
+  lists 0.11 [−0.31, 0.52] and 0.06 [−0.20, 0.50] (2 and 3).
+- **The H2 shortfall comes from the policy lists.** There, ranking by two-sided
+  frequency beat the tool by Δρ −0.48 [−0.83, −0.12] and −0.53 [−0.89, −0.16];
+  in grant and bridge lists the difference is near zero.
+- **The stop-list fix touches eight recorded terms per arm** (*will*, *may*,
+  *develop*, *aims*, *part*, *research*, *however*, *agriculture research*;
+  *one* instead of *may* in A2). Six (A1) and five (A2) are H3 units, none of
+  them a bridge topic.
 ### B.4 2026-11-20 — Tier B frame: a deviation, decided before sampling
 **What broke.** Registration §8 builds the frame by accumulating top-ranked
 topics until 200–600 organisations. With topics matched on their term alone,

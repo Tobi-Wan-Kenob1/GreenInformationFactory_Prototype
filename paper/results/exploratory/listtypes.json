@@ -1,0 +1,196 @@
+{
+ "exploratory": true,
+ "protocol": "Appendix C.4",
+ "seeds": {
+  "A1": 20091236,
+  "A2": 20131236
+ },
+ "stop_words_added": [
+  "able",
+  "across",
+  "aim",
+  "aimed",
+  "aiming",
+  "aims",
+  "among",
+  "approach",
+  "approaches",
+  "cannot",
+  "develop",
+  "developed",
+  "developing",
+  "develops",
+  "etc",
+  "first",
+  "given",
+  "hence",
+  "however",
+  "important",
+  "made",
+  "main",
+  "make",
+  "making",
+  "many",
+  "may",
+  "might",
+  "much",
+  "must",
+  "need",
+  "needs",
+  "objective",
+  "objectives",
+  "one",
+  "order",
+  "overall",
+  "part",
+  "parts",
+  "per",
+  "provide",
+  "provided",
+  "provides",
+  "providing",
+  "research",
+  "result",
+  "results",
+  "second",
+  "several",
+  "take",
+  "taking",
+  "therefore",
+  "three",
+  "thus",
+  "two",
+  "upon",
+  "various",
+  "via",
+  "way",
+  "ways",
+  "whether",
+  "will"
+ ],
+ "arms": {
+  "A1": {
+   "by_list_type": {
+    "policy": {
+     "lists": 3,
+     "h1_mean_rho": 0.18151912116865834,
+     "h1_ci95": [
+      -0.06093229103227559,
+      0.457142857142857
+     ],
+     "h2_mean_delta": -0.4819936719468612,
+     "h2_ci95": [
+      -0.8313381450184165,
+      -0.11525706992327461
+     ]
+    },
+    "grant": {
+     "lists": 10,
+     "h1_mean_rho": -0.05930299988965072,
+     "h1_ci95": [
+      -0.20071428571428568,
+      0.09962600367901912
+     ],
+     "h2_mean_delta": -0.039926458727205544,
+     "h2_ci95": [
+      -0.08928601493392352,
+      0.005079009737804333
+     ]
+    },
+    "bridge": {
+     "lists": 2,
+     "h1_mean_rho": 0.10735930735930743,
+     "h1_ci95": [
+      -0.3090909090909091,
+      0.523809523809524
+     ],
+     "h2_mean_delta": 0.0006206974186208913,
+     "h2_ci95": [
+      -0.010220590674302199,
+      0.011461985511543982
+     ]
+    }
+   },
+   "terms_removed_by_fix": [
+    "agriculture research",
+    "aims",
+    "develop",
+    "however",
+    "may",
+    "part",
+    "research",
+    "will"
+   ],
+   "h3_units_removed": [
+    "aims",
+    "develop",
+    "however",
+    "may",
+    "part",
+    "will"
+   ],
+   "h3_units_removed_bridge": []
+  },
+  "A2": {
+   "by_list_type": {
+    "policy": {
+     "lists": 4,
+     "h1_mean_rho": 0.12366888460683759,
+     "h1_ci95": [
+      -0.13978584413286751,
+      0.3993809186903166
+     ],
+     "h2_mean_delta": -0.5271742900794494,
+     "h2_ci95": [
+      -0.8928812971921989,
+      -0.16146728296669982
+     ]
+    },
+    "grant": {
+     "lists": 10,
+     "h1_mean_rho": -0.12392857142857143,
+     "h1_ci95": [
+      -0.26500892857142855,
+      0.018937499999999857
+     ],
+     "h2_mean_delta": -0.007467187043982885,
+     "h2_ci95": [
+      -0.04297111654104224,
+      0.032073857711545674
+     ]
+    },
+    "bridge": {
+     "lists": 3,
+     "h1_mean_rho": 0.05854145854145856,
+     "h1_ci95": [
+      -0.19999999999999998,
+      0.4965034965034965
+     ],
+     "h2_mean_delta": 0.07630404072465369,
+     "h2_ci95": [
+      -0.06316258988468193,
+      0.29999999999999993
+     ]
+    }
+   },
+   "terms_removed_by_fix": [
+    "agriculture research",
+    "aims",
+    "develop",
+    "however",
+    "one",
+    "part",
+    "research",
+    "will"
+   ],
+   "h3_units_removed": [
+    "develop",
+    "however",
+    "part",
+    "research",
+    "will"
+   ],
+   "h3_units_removed_bridge": []
+  }
+ }
+}
