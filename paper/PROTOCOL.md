@@ -1086,14 +1086,13 @@ name, in `xl/workbook.xml`. Raters are named in the author contributions, not
 in the data, so both fields were removed from all three files. Every other part
 of each file is byte for byte unchanged. Ratings and notes read back identical,
 and rescoring with `relevance_score.py` reproduces `RELEVANCE.md` and
-`relevance-result.json` exactly. The checksums change accordingly:
+`relevance-result.json` exactly.
 
-| File | SHA-256 before (`237f199`) | SHA-256 after |
-|---|---|---|
-| `rater1.xlsx` | `d9059ef2aa0fbd3d…` | `e40930e697dde305…` |
-| `rater2-first-return.xlsx` | `d7eadd5ac34d036c…` | `9333ff67c66b3005…` |
-| `rater2.xlsx` | `d7b975bf0cf1d67a…` | `bb1dce3c99601937…` |
-
+The same day, the branch history was rewritten so that no earlier version of
+the files remains in it. Each commit from the one that added the workbooks
+(`237f199`) onward now holds the cleaned files and their checksums, and so has
+a new hash. Nothing else in those commits changed. `SHA256SUMS` beside the
+workbooks is valid in every one of them.
 
 ### B.11 2026-12-02 — co-authors' institutions checked before the case work
 Under B.6, co-authors' institutions are checked before their case work starts.
