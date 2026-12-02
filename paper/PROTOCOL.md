@@ -978,6 +978,21 @@ registered ones, and how many projects each topic matches under both rules.
 direction or loses support under whole-word matching, that is reported as a
 dependence on the matching rule.
 
+**Result (run 2026-12-02 on a GitHub runner, from `0789f8c`; exploratory).**
+`results/exploratory/wholeword/WHOLEWORD.md`:
+- **Every registered conclusion holds.** H1: mean ρ 0.02 [−0.12, 0.18] and
+  −0.01 [−0.14, 0.13], not supported. H2: Δρ −0.10 [−0.19, −0.03] and −0.07
+  [−0.22, 0.04], not supported. H3: P(bridge > single) 0.70 [0.61, 0.79] and
+  0.71 [0.63, 0.79], supported. H4: P(blind > covered) 0.15 [0.06, 0.27] and
+  0.11 [0.03, 0.23], supported. The headline ratio was 1.65 [0.84, 3.13] and
+  1.70 [0.92, 4.54].
+- **Matching changes short prefixes most.** *land* matched 4 589 projects in
+  the A1 window under the registered rule and 1 608 under whole-word matching;
+  *transport* 5 738 and 4 576. The median topic's project count is unchanged,
+  and 57 (A1) and 58 (A2) topics match exactly the same projects.
+- Whole-word matching does not resolve sense: *mining* matches the same 1 020
+  A1 projects under both rules.
+
 ### C.4 2026-12-02 — the registered ranking tests by list type, and the stop-list fix
 **Why.** H1 and H2 pool policy, grant and bridge lists, which the tool orders
 by different rules. And the post-registration stop-list fix
