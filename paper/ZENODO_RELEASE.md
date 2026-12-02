@@ -7,7 +7,8 @@ registered material.
 - Pre-registration: OSF, doi:10.17605/OSF.IO/QC2SP
 - Registered material (corpora, query selections, recorded tool output):
   Zenodo, doi:10.5281/zenodo.24392976, identical to tag `prereg-v1`
-- This release: doi:10.5281/zenodo.24727999
+- This release, all versions: doi:10.5281/zenodo.24727998 (version {VERSION}; results-v1 is
+  doi:10.5281/zenodo.24727999)
 - Source repository: https://github.com/Tobi-Wan-Kenob1/GreenInformationFactory_Prototype
 
 ## Files
