@@ -1094,3 +1094,10 @@ and rescoring with `relevance_score.py` reproduces `RELEVANCE.md` and
 | `rater2-first-return.xlsx` | `d7eadd5ac34d036c…` | `9333ff67c66b3005…` |
 | `rater2.xlsx` | `d7b975bf0cf1d67a…` | `bb1dce3c99601937…` |
 
+
+### B.11 2026-12-02 — co-authors' institutions checked before the case work
+Under B.6, co-authors' institutions are checked before their case work starts.
+The two raters are now co-authors. On 2026-12-02, before any case work, the PI
+checked every co-author's institution against the ten sampled organisations.
+None matched, so the sample stands as drawn. The institutions are not listed
+here; authors and affiliations are given in the paper.
