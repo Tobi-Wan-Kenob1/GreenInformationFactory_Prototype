@@ -1,0 +1,634 @@
+{
+ "arm": "A1",
+ "exploratory": true,
+ "protocol": "Appendix C.2",
+ "seed": 20091235,
+ "groups": {
+  "bridge": {
+   "n": 27,
+   "grant_freq_zero": 0,
+   "median_grant_freq": 33.0,
+   "median_uptake": 0.0927641241427443
+  },
+  "grant-listed": {
+   "n": 50,
+   "grant_freq_zero": 0,
+   "median_grant_freq": 49.0,
+   "median_uptake": 0.08921222757001994
+  },
+  "policy-only": {
+   "n": 49,
+   "grant_freq_zero": 33,
+   "median_grant_freq": 0.0,
+   "median_uptake": 3.319632870925733e-05
+  }
+ },
+ "s1_bridge_vs_grant_listed": {
+  "n": [
+   27,
+   50
+  ],
+  "p": 0.3886294028562723,
+  "superiority": 0.52,
+  "ci95": [
+   0.38074074074074077,
+   0.6585185185185185
+  ],
+  "median": [
+   0.0927641241427443,
+   0.08921222757001994
+  ],
+  "direction_ok": true
+ },
+ "s2_bridge_vs_nonbridge_partial_on_grant_freq": {
+  "n": [
+   27,
+   99
+  ],
+  "spearman_freq_uptake": 0.8011690541890536,
+  "freq_by_class": {
+   "class_1": {
+    "min": 2.0,
+    "median": 33.0,
+    "max": 293.0,
+    "per_tercile": [
+     2,
+     12,
+     13
+    ]
+   },
+   "class_0": {
+    "min": 0.0,
+    "median": 13.0,
+    "max": 202.0,
+    "per_tercile": [
+     40,
+     30,
+     29
+    ]
+   }
+  },
+  "within_tercile_superiority": [
+   0.875,
+   0.6111111111111112,
+   0.5649867374005305
+  ],
+  "overlap_in_every_tercile": true,
+  "partial_r": 0.1903757389207684,
+  "p_one_sided": 0.074992500749925,
+  "ci95": [
+   -0.007578906016594787,
+   0.36996487282387497
+  ],
+  "expected_sign": 1
+ },
+ "s3_bridge_vs_grant_listed_partial_on_grant_freq": {
+  "n": [
+   27,
+   50
+  ],
+  "spearman_freq_uptake": 0.38886954027278775,
+  "freq_by_class": {
+   "class_1": {
+    "min": 2.0,
+    "median": 33.0,
+    "max": 293.0,
+    "per_tercile": [
+     13,
+     5,
+     9
+    ]
+   },
+   "class_0": {
+    "min": 7.0,
+    "median": 49.0,
+    "max": 202.0,
+    "per_tercile": [
+     13,
+     20,
+     17
+    ]
+   }
+  },
+  "within_tercile_superiority": [
+   0.5976331360946746,
+   0.65,
+   0.5294117647058824
+  ],
+  "overlap_in_every_tercile": true,
+  "partial_r": 0.0968367687800837,
+  "p_one_sided": 0.11338866113388661,
+  "ci95": [
+   -0.12817497881932197,
+   0.3116096522675436
+  ],
+  "expected_sign": 1
+ },
+ "s4_grant_listed_vs_policy_only_superiority": 0.9228571428571428,
+ "frequency": {
+  "accountancy data": {
+   "grant": 0,
+   "policy": 9
+  },
+  "agency private": {
+   "grant": 0,
+   "policy": 0
+  },
+  "agreement": {
+   "grant": 2,
+   "policy": 31
+  },
+  "agricultural": {
+   "grant": 70,
+   "policy": 40
+  },
+  "agricultural holdings": {
+   "grant": 0,
+   "policy": 11
+  },
+  "agriculture": {
+   "grant": 293,
+   "policy": 35
+  },
+  "aid referred": {
+   "grant": 0,
+   "policy": 2
+  },
+  "aid system": {
+   "grant": 0,
+   "policy": 11
+  },
+  "aims": {
+   "grant": 58,
+   "policy": 0
+  },
+  "america": {
+   "grant": 10,
+   "policy": 4
+  },
+  "animal husbandry": {
+   "grant": 21,
+   "policy": 0
+  },
+  "application": {
+   "grant": 50,
+   "policy": 46
+  },
+  "area": {
+   "grant": 62,
+   "policy": 8
+  },
+  "areas": {
+   "grant": 43,
+   "policy": 4
+  },
+  "assessment": {
+   "grant": 56,
+   "policy": 0
+  },
+  "biodiversity": {
+   "grant": 26,
+   "policy": 2
+  },
+  "biofuels": {
+   "grant": 35,
+   "policy": 0
+  },
+  "biomass": {
+   "grant": 148,
+   "policy": 0
+  },
+  "business operation": {
+   "grant": 0,
+   "policy": 9
+  },
+  "butter butter": {
+   "grant": 0,
+   "policy": 1
+  },
+  "butter intervention": {
+   "grant": 0,
+   "policy": 0
+  },
+  "carbon": {
+   "grant": 35,
+   "policy": 0
+  },
+  "certification": {
+   "grant": 2,
+   "policy": 2
+  },
+  "change": {
+   "grant": 86,
+   "policy": 0
+  },
+  "changes": {
+   "grant": 74,
+   "policy": 0
+  },
+  "climate": {
+   "grant": 42,
+   "policy": 0
+  },
+  "climatic": {
+   "grant": 56,
+   "policy": 0
+  },
+  "climatic changes": {
+   "grant": 50,
+   "policy": 0
+  },
+  "collection": {
+   "grant": 4,
+   "policy": 12
+  },
+  "collection accountancy": {
+   "grant": 0,
+   "policy": 0
+  },
+  "commerce": {
+   "grant": 13,
+   "policy": 0
+  },
+  "common": {
+   "grant": 27,
+   "policy": 29
+  },
+  "common organisation": {
+   "grant": 0,
+   "policy": 18
+  },
+  "communities": {
+   "grant": 20,
+   "policy": 72
+  },
+  "community": {
+   "grant": 12,
+   "policy": 111
+  },
+  "community position": {
+   "grant": 0,
+   "policy": 4
+  },
+  "control": {
+   "grant": 48,
+   "policy": 7
+  },
+  "coordination": {
+   "grant": 7,
+   "policy": 5
+  },
+  "coordination energy-efficiency": {
+   "grant": 0,
+   "policy": 0
+  },
+  "countries": {
+   "grant": 35,
+   "policy": 8
+  },
+  "currently": {
+   "grant": 18,
+   "policy": 0
+  },
+  "data": {
+   "grant": 134,
+   "policy": 10
+  },
+  "data mining": {
+   "grant": 70,
+   "policy": 0
+  },
+  "data network": {
+   "grant": 2,
+   "policy": 9
+  },
+  "detailed": {
+   "grant": 1,
+   "policy": 18
+  },
+  "determining": {
+   "grant": 1,
+   "policy": 110
+  },
+  "develop": {
+   "grant": 202,
+   "policy": 9
+  },
+  "development": {
+   "grant": 124,
+   "policy": 9
+  },
+  "digital": {
+   "grant": 7,
+   "policy": 0
+  },
+  "ecosystem": {
+   "grant": 100,
+   "policy": 0
+  },
+  "ecosystems": {
+   "grant": 100,
+   "policy": 0
+  },
+  "eec": {
+   "grant": 2,
+   "policy": 38
+  },
+  "efficiency": {
+   "grant": 19,
+   "policy": 3
+  },
+  "energy": {
+   "grant": 95,
+   "policy": 5
+  },
+  "energy consumption": {
+   "grant": 2,
+   "policy": 4
+  },
+  "energy-efficiency labelling": {
+   "grant": 0,
+   "policy": 3
+  },
+  "environmental": {
+   "grant": 91,
+   "policy": 1
+  },
+  "fallow": {
+   "grant": 0,
+   "policy": 6
+  },
+  "fallow land": {
+   "grant": 0,
+   "policy": 0
+  },
+  "farm accountancy": {
+   "grant": 1,
+   "policy": 9
+  },
+  "february determining": {
+   "grant": 0,
+   "policy": 0
+  },
+  "food": {
+   "grant": 74,
+   "policy": 3
+  },
+  "fuel": {
+   "grant": 55,
+   "policy": 0
+  },
+  "fuels": {
+   "grant": 41,
+   "policy": 0
+  },
+  "government": {
+   "grant": 14,
+   "policy": 5
+  },
+  "growth": {
+   "grant": 32,
+   "policy": 0
+  },
+  "health": {
+   "grant": 40,
+   "policy": 4
+  },
+  "however": {
+   "grant": 33,
+   "policy": 0
+  },
+  "impact": {
+   "grant": 81,
+   "policy": 0
+  },
+  "impacts": {
+   "grant": 29,
+   "policy": 0
+  },
+  "incomes agricultural": {
+   "grant": 0,
+   "policy": 0
+  },
+  "increasing": {
+   "grant": 36,
+   "policy": 0
+  },
+  "industrial": {
+   "grant": 38,
+   "policy": 0
+  },
+  "industry": {
+   "grant": 25,
+   "policy": 9
+  },
+  "internet": {
+   "grant": 10,
+   "policy": 0
+  },
+  "intervention agency": {
+   "grant": 0,
+   "policy": 10
+  },
+  "iva": {
+   "grant": 0,
+   "policy": 5
+  },
+  "june": {
+   "grant": 0,
+   "policy": 31
+  },
+  "labelling programmes": {
+   "grant": 0,
+   "policy": 4
+  },
+  "land": {
+   "grant": 76,
+   "policy": 6
+  },
+  "land management": {
+   "grant": 10,
+   "policy": 0
+  },
+  "land set": {
+   "grant": 0,
+   "policy": 6
+  },
+  "management": {
+   "grant": 97,
+   "policy": 11
+  },
+  "management entities": {
+   "grant": 0,
+   "policy": 4
+  },
+  "market milk": {
+   "grant": 0,
+   "policy": 0
+  },
+  "material": {
+   "grant": 43,
+   "policy": 6
+  },
+  "materials agricultural": {
+   "grant": 0,
+   "policy": 5
+  },
+  "may": {
+   "grant": 15,
+   "policy": 30
+  },
+  "measurement": {
+   "grant": 7,
+   "policy": 0
+  },
+  "milk products": {
+   "grant": 0,
+   "policy": 7
+  },
+  "mining": {
+   "grant": 102,
+   "policy": 0
+  },
+  "monitoring": {
+   "grant": 23,
+   "policy": 2
+  },
+  "office": {
+   "grant": 0,
+   "policy": 7
+  },
+  "office equipment": {
+   "grant": 0,
+   "policy": 4
+  },
+  "part": {
+   "grant": 62,
+   "policy": 36
+  },
+  "particular": {
+   "grant": 18,
+   "policy": 26
+  },
+  "plant": {
+   "grant": 122,
+   "policy": 5
+  },
+  "plants": {
+   "grant": 55,
+   "policy": 2
+  },
+  "power": {
+   "grant": 41,
+   "policy": 2
+  },
+  "private stock": {
+   "grant": 0,
+   "policy": 1
+  },
+  "private storage": {
+   "grant": 0,
+   "policy": 1
+  },
+  "processes": {
+   "grant": 62,
+   "policy": 0
+  },
+  "processing": {
+   "grant": 33,
+   "policy": 7
+  },
+  "production": {
+   "grant": 105,
+   "policy": 20
+  },
+  "production raw": {
+   "grant": 0,
+   "policy": 0
+  },
+  "proteins": {
+   "grant": 29,
+   "policy": 0
+  },
+  "raw material": {
+   "grant": 13,
+   "policy": 6
+  },
+  "raw materials": {
+   "grant": 11,
+   "policy": 6
+  },
+  "regard": {
+   "grant": 5,
+   "policy": 89
+  },
+  "regards": {
+   "grant": 1,
+   "policy": 13
+  },
+  "resources": {
+   "grant": 43,
+   "policy": 5
+  },
+  "revision": {
+   "grant": 3,
+   "policy": 4
+  },
+  "sensors": {
+   "grant": 24,
+   "policy": 0
+  },
+  "set aside": {
+   "grant": 0,
+   "policy": 6
+  },
+  "soil": {
+   "grant": 141,
+   "policy": 0
+  },
+  "standard": {
+   "grant": 15,
+   "policy": 6
+  },
+  "standards": {
+   "grant": 10,
+   "policy": 2
+  },
+  "storage": {
+   "grant": 8,
+   "policy": 1
+  },
+  "sustainable": {
+   "grant": 112,
+   "policy": 0
+  },
+  "system": {
+   "grant": 131,
+   "policy": 17
+  },
+  "systems": {
+   "grant": 82,
+   "policy": 1
+  },
+  "transport": {
+   "grant": 23,
+   "policy": 2
+  },
+  "treatment": {
+   "grant": 50,
+   "policy": 1
+  },
+  "treaty": {
+   "grant": 0,
+   "policy": 85
+  },
+  "water": {
+   "grant": 83,
+   "policy": 0
+  },
+  "will": {
+   "grant": 131,
+   "policy": 0
+  }
+ }
+}

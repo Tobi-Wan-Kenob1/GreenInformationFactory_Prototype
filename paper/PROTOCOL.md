@@ -938,6 +938,25 @@ the H3 direction, the bridge label is reported as adding information beyond
 funding-side presence. Mixed results are reported as mixed. The C.1 rule on
 non-overlap applies: if the groups do not overlap in funding-side frequency,
 the effect is reported as not separable.
+
+**Result (run 2026-12-02, from `eec855f`; exploratory).**
+`results/exploratory/SIDES_CONTROL.md`:
+- **Bridge topics did no better than grant-listed topics.** P(bridge >
+  grant-listed) = 0.52 [0.38, 0.66] in A1 and 0.54 [0.42, 0.66] in A2;
+  one-sided p 0.39 and 0.25. Median uptake shares were 0.093 vs 0.089 and
+  0.086 vs 0.067.
+- **Controlling for funding-side frequency, no interval excludes zero.**
+  - Bridge vs all non-bridge topics: partial r 0.19 [−0.01, 0.37] and
+    0.15 [−0.03, 0.32]; p 0.075 and 0.22.
+  - Bridge vs grant-listed topics: 0.10 [−0.13, 0.31] and 0.14 [−0.08, 0.34];
+    p 0.11 and 0.08.
+- **Policy-only topics took up almost nothing** (median share below 0.0002).
+  Grant-listed topics beat them 0.92 and 0.85 of the time.
+- **Reading, by the rule fixed above:** statistics 1–3 are near chance, with
+  every interval spanning zero, in both arms. The H3 advantage is therefore
+  reported as explained by funding-side presence. The point estimates of 2 and
+  3 lean in the H3 direction, so a small contribution of the bridge label
+  cannot be excluded, but these data cannot detect one.
 ### B.4 2026-11-20 — Tier B frame: a deviation, decided before sampling
 **What broke.** Registration §8 builds the frame by accumulating top-ranked
 topics until 200–600 organisations. With topics matched on their term alone,
