@@ -1,0 +1,65 @@
+name: WP4 — Tier B case-work evidence (registers and web)
+
+# Collects the open-source evidence for the ten Tier B dossiers (PROTOCOL.md §9.2):
+# CORDIS address rows, Eurostat regional employment, GLEIF, an EU ETS name scan,
+# web presence and Wayback captures, and the UK company register. Evidence only;
+# the case work is written by hand. Re-runnable: each run commits a dated result.
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/validation-paper
+    paths:
+      - ".github/workflows/wp4-casework-sources.yml"
+
+permissions:
+  contents: write
+
+env:
+  TOOL_COMMIT: "8ff0b3537e5b9e1d938b2e90abc392811ac2c35e"
+
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/validation-paper
+          path: study
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TOOL_COMMIT }}
+          path: tool
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet -e tool numpy requests openpyxl
+      - name: Download the CORDIS archives
+        run: |
+          mkdir -p archives
+          for f in cordis-fp7projects-csv.zip cordis-h2020projects-csv.zip cordis-HORIZONprojects-csv.zip; do
+            for i in 1 2 3 4; do
+              curl -fsSL --retry 3 -o "archives/$f" "https://cordis.europa.eu/data/$f" && break
+              sleep $((i * 20))
+            done
+            test -s "archives/$f"; sha256sum "archives/$f"
+          done
+      - name: Collect the evidence
+        working-directory: study
+        env:
+          PYTHONPATH: paper/analysis
+        run: python paper/analysis/wp4_casework_sources.py --study paper --archives ../archives --out paper/results/casework
+      - name: Commit
+        working-directory: study
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paper/results/casework
+          git commit -m "WP4: case-work evidence from registers and the web" \
+                     -m "Collected by paper/analysis/wp4_casework_sources.py on a GitHub runner." || exit 0
+          for i in 1 2 3 4; do
+            git pull --rebase origin claude/validation-paper && git push origin HEAD:claude/validation-paper && break
+            sleep $((i * 5))
+          done
