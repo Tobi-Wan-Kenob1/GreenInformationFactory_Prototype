@@ -1,0 +1,123 @@
+{
+ "arm": "A2",
+ "seed": 20131231,
+ "draws": 10000,
+ "alpha": 0.05,
+ "primary_measure": "EC contribution share",
+ "lists_used": 17,
+ "lists_shorter_than_min": 13,
+ "tests": {
+  "H1": {
+   "lists": 17,
+   "lists_constant_outcome": 0,
+   "mean_rho": -0.006374390069234736,
+   "ci95": [
+    -0.13967656009505222,
+    0.13176589068151157
+   ],
+   "p": 0.52994700529947,
+   "direction_ok": false,
+   "p_holm": 1.0,
+   "supported": false
+  },
+  "H2": {
+   "lists": 17,
+   "lists_constant_outcome": 0,
+   "lists_undefined": 0,
+   "mean_diff": -0.07267232618176021,
+   "ci95": [
+    -0.21469230659055663,
+    0.039898131117792744
+   ],
+   "p": 0.8408159184081592,
+   "direction_ok": false,
+   "p_holm": 1.0,
+   "supported": false
+  },
+  "H3": {
+   "n": [
+    41,
+    104
+   ],
+   "p": 4.097173338217667e-05,
+   "superiority": 0.7103658536585366,
+   "ci95": [
+    0.626641651031895,
+    0.787998358348968
+   ],
+   "median": [
+    0.07157965222355088,
+    0.008020929125430669
+   ],
+   "direction_ok": true,
+   "p_holm": 0.00012291520014653002,
+   "supported": true
+  },
+  "H4": {
+   "n": [
+    26,
+    16
+   ],
+   "p": 1.6095753045835993e-05,
+   "superiority": 0.11298076923076923,
+   "ci95": [
+    0.028846153846153848,
+    0.22596153846153846
+   ],
+   "median": [
+    0.0032347169420329125,
+    0.051588428108158405
+   ],
+   "direction_ok": true,
+   "neither": 45,
+   "p_holm": 6.438301218334397e-05,
+   "supported": true
+  }
+ },
+ "effect_size_top_decile": {
+  "topics": 127,
+  "top_decile": 23,
+  "median_top": 0.03845776204816694,
+  "median_all": 0.022579279100261553,
+  "ratio": 1.7032325025700867,
+  "ci95": [
+   0.9242879281743195,
+   4.538388098840531
+  ],
+  "bootstrap_undefined": 0
+ },
+ "secondary": {
+  "projects": {
+   "available": true,
+   "lists": 17,
+   "lists_constant_outcome": 0,
+   "mean_rho": -0.03013500037261471
+  },
+  "organisations": {
+   "available": true,
+   "lists": 17,
+   "lists_constant_outcome": 0,
+   "mean_rho": -0.02471970660469815
+  },
+  "acts": {
+   "available": true,
+   "lists": 17,
+   "lists_constant_outcome": 0,
+   "mean_rho": 0.10055950311311461
+  }
+ },
+ "window": {
+  "since": "2014-01-01",
+  "until": "2026-12-31"
+ },
+ "denominator": {
+  "by_programme": {
+   "fp7": 3189,
+   "h2020": 35091,
+   "horizon": 22771
+  },
+  "ec_eur": 135156415568.85,
+  "projects": 61051,
+  "projects_missing_ec": 0
+ }
+}

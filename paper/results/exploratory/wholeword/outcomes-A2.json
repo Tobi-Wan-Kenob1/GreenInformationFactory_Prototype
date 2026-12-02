@@ -1,0 +1,2101 @@
+{
+ "T": "2013-12-31",
+ "acts": {
+  "acts": 150,
+  "earliest": "2014-11-28",
+  "fetched": true,
+  "keywords": [
+   "agriculture",
+   "mining",
+   "bioeconomy",
+   "biomass",
+   "soil",
+   "circular economy",
+   "carbon farming",
+   "raw materials",
+   "land use",
+   "just transition"
+  ],
+  "latest": "2026-11-16",
+  "report": {
+   "dropped_thin": 0,
+   "enriched_text": {
+    "documents": 150,
+    "enriched": 145,
+    "statuses": {
+     "http_404": 4,
+     "no_celex": 1,
+     "ok": 145
+    }
+   },
+   "excluded_routine": true,
+   "min_subjects": 0,
+   "routine_patterns": [
+    "standard import value",
+    "world market price",
+    "export refund",
+    "import duties",
+    "import duty",
+    "representative price",
+    "minimum selling price",
+    "allocation coefficient",
+    "import licence",
+    "export licence",
+    "production levy",
+    "invitation to tender",
+    "corrigendum"
+   ]
+  }
+ },
+ "arm": "A2",
+ "codes": {
+  "barriers:agriculture": {
+   "acts": 21,
+   "ec_eur": 5197813269.23,
+   "organisations": 7183,
+   "projects": 1918,
+   "projects_missing_ec": 0,
+   "share": 0.03845776204816694
+  },
+  "barriers:climate change": {
+   "acts": 1,
+   "ec_eur": 8000925241.82,
+   "organisations": 9073,
+   "projects": 2877,
+   "projects_missing_ec": 0,
+   "share": 0.05919752464687294
+  },
+  "barriers:collection": {
+   "acts": 0,
+   "ec_eur": 3735295341.73,
+   "organisations": 5906,
+   "projects": 1480,
+   "projects_missing_ec": 0,
+   "share": 0.0276368334126707
+  },
+  "barriers:database": {
+   "acts": 0,
+   "ec_eur": 3977666740.97,
+   "organisations": 5923,
+   "projects": 1886,
+   "projects_missing_ec": 0,
+   "share": 0.029430099372114063
+  },
+  "barriers:dataset": {
+   "acts": 0,
+   "ec_eur": 4059239960.03,
+   "organisations": 4342,
+   "projects": 1874,
+   "projects_missing_ec": 0,
+   "share": 0.03003364614950286
+  },
+  "barriers:feedstock": {
+   "acts": 0,
+   "ec_eur": 2494804296.92,
+   "organisations": 2761,
+   "projects": 600,
+   "projects_missing_ec": 0,
+   "share": 0.018458645018216854
+  },
+  "barriers:few studies": {
+   "acts": 0,
+   "ec_eur": 31467046.23,
+   "organisations": 94,
+   "projects": 70,
+   "projects_missing_ec": 0,
+   "share": 0.0002328194788058017
+  },
+  "barriers:funding": {
+   "acts": 0,
+   "ec_eur": 7849012647.27,
+   "organisations": 7690,
+   "projects": 2086,
+   "projects_missing_ec": 0,
+   "share": 0.058073548445590706
+  },
+  "barriers:infrastructure": {
+   "acts": 0,
+   "ec_eur": 19453889475.93,
+   "organisations": 17058,
+   "projects": 4576,
+   "projects_missing_ec": 0,
+   "share": 0.1439361157519008
+  },
+  "barriers:investment": {
+   "acts": 3,
+   "ec_eur": 8058344096.42,
+   "organisations": 10391,
+   "projects": 2596,
+   "projects_missing_ec": 0,
+   "share": 0.05962235727030657
+  },
+  "barriers:land": {
+   "acts": 1,
+   "ec_eur": 3736405513.06,
+   "organisations": 5196,
+   "projects": 1416,
+   "projects_missing_ec": 0,
+   "share": 0.027645047387015367
+  },
+  "barriers:land use": {
+   "acts": 1,
+   "ec_eur": 796303293.62,
+   "organisations": 1605,
+   "projects": 266,
+   "projects_missing_ec": 0,
+   "share": 0.005891716573486334
+  },
+  "barriers:land use conflict": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "barriers:landfills": {
+   "acts": 0,
+   "ec_eur": 382982854.72,
+   "organisations": 801,
+   "projects": 174,
+   "projects_missing_ec": 0,
+   "share": 0.002833626898938473
+  },
+  "barriers:landform": {
+   "acts": 0,
+   "ec_eur": 10551413.86,
+   "organisations": 16,
+   "projects": 13,
+   "projects_missing_ec": 0,
+   "share": 7.806816876276957e-05
+  },
+  "barriers:landsat": {
+   "acts": 0,
+   "ec_eur": 12057992.45,
+   "organisations": 26,
+   "projects": 9,
+   "projects_missing_ec": 0,
+   "share": 8.921509496423083e-05
+  },
+  "barriers:landscape": {
+   "acts": 0,
+   "ec_eur": 5089789718.0,
+   "organisations": 5789,
+   "projects": 1978,
+   "projects_missing_ec": 0,
+   "share": 0.0376585136308769
+  },
+  "barriers:landslides": {
+   "acts": 0,
+   "ec_eur": 156528103.42,
+   "organisations": 398,
+   "projects": 84,
+   "projects_missing_ec": 0,
+   "share": 0.0011581255892382188
+  },
+  "barriers:logistics": {
+   "acts": 0,
+   "ec_eur": 2592572697.1,
+   "organisations": 4110,
+   "projects": 565,
+   "projects_missing_ec": 0,
+   "share": 0.01918201726635254
+  },
+  "barriers:loss of biodiversity": {
+   "acts": 0,
+   "ec_eur": 107707565.12,
+   "organisations": 352,
+   "projects": 43,
+   "projects_missing_ec": 0,
+   "share": 0.0007969104882419193
+  },
+  "barriers:regulation": {
+   "acts": 39,
+   "ec_eur": 6972507027.93,
+   "organisations": 8196,
+   "projects": 3454,
+   "projects_missing_ec": 0,
+   "share": 0.051588428108158405
+  },
+  "barriers:seasonality": {
+   "acts": 0,
+   "ec_eur": 37279568.35,
+   "organisations": 113,
+   "projects": 34,
+   "projects_missing_ec": 0,
+   "share": 0.0002758253701320558
+  },
+  "barriers:standard": {
+   "acts": 3,
+   "ec_eur": 13368067407.86,
+   "organisations": 14267,
+   "projects": 4933,
+   "projects_missing_ec": 0,
+   "share": 0.0989081232407364
+  },
+  "barriers:standardization": {
+   "acts": 0,
+   "ec_eur": 2212191859.37,
+   "organisations": 3859,
+   "projects": 501,
+   "projects_missing_ec": 0,
+   "share": 0.01636764226144402
+  },
+  "barriers:storage": {
+   "acts": 0,
+   "ec_eur": 7233156744.52,
+   "organisations": 7989,
+   "projects": 2478,
+   "projects_missing_ec": 0,
+   "share": 0.05351693231931975
+  },
+  "barriers:transport": {
+   "acts": 0,
+   "ec_eur": 9742379308.71,
+   "organisations": 9828,
+   "projects": 3564,
+   "projects_missing_ec": 0,
+   "share": 0.07208225571613458
+  },
+  "barriers:transportation": {
+   "acts": 0,
+   "ec_eur": 2527024006.79,
+   "organisations": 3757,
+   "projects": 884,
+   "projects_missing_ec": 0,
+   "share": 0.018697033331005357
+  },
+  "barriers:urbanisation": {
+   "acts": 0,
+   "ec_eur": 221924019.21,
+   "organisations": 600,
+   "projects": 98,
+   "projects_missing_ec": 0,
+   "share": 0.0016419791711400466
+  },
+  "barriers:water": {
+   "acts": 0,
+   "ec_eur": 9234370909.58,
+   "organisations": 10364,
+   "projects": 3951,
+   "projects_missing_ec": 0,
+   "share": 0.06832358545995858
+  },
+  "barriers:waterbodies": {
+   "acts": 0,
+   "ec_eur": 50000.0,
+   "organisations": 1,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 3.699417433464674e-07
+  },
+  "barriers:watercourse": {
+   "acts": 0,
+   "ec_eur": 4124165.83,
+   "organisations": 12,
+   "projects": 10,
+   "projects_missing_ec": 0,
+   "share": 3.0514021940002616e-05
+  },
+  "barriers:watershed": {
+   "acts": 0,
+   "ec_eur": 48617477.5,
+   "organisations": 111,
+   "projects": 32,
+   "projects_missing_ec": 0,
+   "share": 0.00035971268766915305
+  },
+  "bio:anaerobic digestion": {
+   "acts": 0,
+   "ec_eur": 190735435.34,
+   "organisations": 482,
+   "projects": 78,
+   "projects_missing_ec": 0,
+   "share": 0.0014112199893525402
+  },
+  "bio:biochar": {
+   "acts": 0,
+   "ec_eur": 260547238.23,
+   "organisations": 539,
+   "projects": 58,
+   "projects_missing_ec": 0,
+   "share": 0.001927745990698271
+  },
+  "bio:bioenergy": {
+   "acts": 2,
+   "ec_eur": 254507025.18,
+   "organisations": 725,
+   "projects": 107,
+   "projects_missing_ec": 0,
+   "share": 0.0018830554517802495
+  },
+  "bio:bioethanol": {
+   "acts": 0,
+   "ec_eur": 229230732.83,
+   "organisations": 282,
+   "projects": 38,
+   "projects_missing_ec": 0,
+   "share": 0.0016960403386343701
+  },
+  "bio:biogas": {
+   "acts": 0,
+   "ec_eur": 585191622.77,
+   "organisations": 1017,
+   "projects": 186,
+   "projects_missing_ec": 0,
+   "share": 0.004329736182385642
+  },
+  "bio:biomethane": {
+   "acts": 0,
+   "ec_eur": 151328334.75,
+   "organisations": 332,
+   "projects": 54,
+   "projects_missing_ec": 0,
+   "share": 0.0011196533595026561
+  },
+  "bio:biorefinery": {
+   "acts": 0,
+   "ec_eur": 965326301.99,
+   "organisations": 1323,
+   "projects": 171,
+   "projects_missing_ec": 0,
+   "share": 0.007142289901127581
+  },
+  "bio:composting": {
+   "acts": 0,
+   "ec_eur": 101925098.8,
+   "organisations": 324,
+   "projects": 33,
+   "projects_missing_ec": 0,
+   "share": 0.0007541269748166586
+  },
+  "bio:digestate": {
+   "acts": 0,
+   "ec_eur": 71043964.45,
+   "organisations": 179,
+   "projects": 30,
+   "projects_missing_ec": 0,
+   "share": 0.0005256425612575491
+  },
+  "bio:lignocellulosic": {
+   "acts": 0,
+   "ec_eur": 400158674.16,
+   "organisations": 550,
+   "projects": 94,
+   "projects_missing_ec": 0,
+   "share": 0.002960707950679228
+  },
+  "bio:pyrolysis": {
+   "acts": 0,
+   "ec_eur": 367200232.68,
+   "organisations": 592,
+   "projects": 105,
+   "projects_missing_ec": 0,
+   "share": 0.0027168538846973535
+  },
+  "ce:recyclable": {
+   "acts": 0,
+   "ec_eur": 801074123.7,
+   "organisations": 1330,
+   "projects": 274,
+   "projects_missing_ec": 0,
+   "share": 0.005927015157426434
+  },
+  "ce:recycling": {
+   "acts": 1,
+   "ec_eur": 3979044924.34,
+   "organisations": 5373,
+   "projects": 1116,
+   "projects_missing_ec": 0,
+   "share": 0.029440296323285042
+  },
+  "ce:reuse": {
+   "acts": 0,
+   "ec_eur": 2327923693.88,
+   "organisations": 4335,
+   "projects": 556,
+   "projects_missing_ec": 0,
+   "share": 0.017223922993830305
+  },
+  "ce:waste management": {
+   "acts": 0,
+   "ec_eur": 939866568.32,
+   "organisations": 2042,
+   "projects": 306,
+   "projects_missing_ec": 0,
+   "share": 0.0069539175359472506
+  },
+  "drivers:behaviours": {
+   "acts": 0,
+   "ec_eur": 1149001668.93,
+   "organisations": 1866,
+   "projects": 575,
+   "projects_missing_ec": 0,
+   "share": 0.008501273610239295
+  },
+  "drivers:collaboration": {
+   "acts": 0,
+   "ec_eur": 15594536387.27,
+   "organisations": 16790,
+   "projects": 5423,
+   "projects_missing_ec": 0,
+   "share": 0.1153813995557317
+  },
+  "drivers:demand": {
+   "acts": 0,
+   "ec_eur": 12497158430.55,
+   "organisations": 14297,
+   "projects": 4671,
+   "projects_missing_ec": 0,
+   "share": 0.09246441153349338
+  },
+  "drivers:efficiency": {
+   "acts": 2,
+   "ec_eur": 17553815384.16,
+   "organisations": 16831,
+   "projects": 6250,
+   "projects_missing_ec": 0,
+   "share": 0.12987778131196379
+  },
+  "drivers:funding": {
+   "acts": 0,
+   "ec_eur": 7849012647.27,
+   "organisations": 7690,
+   "projects": 2086,
+   "projects_missing_ec": 0,
+   "share": 0.058073548445590706
+  },
+  "drivers:funds": {
+   "acts": 0,
+   "ec_eur": 1194955168.32,
+   "organisations": 1610,
+   "projects": 358,
+   "projects_missing_ec": 0,
+   "share": 0.008841275963783443
+  },
+  "drivers:incentives": {
+   "acts": 0,
+   "ec_eur": 1107445027.98,
+   "organisations": 2430,
+   "projects": 380,
+   "projects_missing_ec": 0,
+   "share": 0.008193802886225971
+  },
+  "drivers:innovations": {
+   "acts": 0,
+   "ec_eur": 9594668762.98,
+   "organisations": 11959,
+   "projects": 2277,
+   "projects_missing_ec": 0,
+   "share": 0.0709893697801743
+  },
+  "drivers:investment": {
+   "acts": 3,
+   "ec_eur": 8058344096.42,
+   "organisations": 10391,
+   "projects": 2596,
+   "projects_missing_ec": 0,
+   "share": 0.05962235727030657
+  },
+  "drivers:lca": {
+   "acts": 0,
+   "ec_eur": 1689089050.02,
+   "organisations": 2852,
+   "projects": 312,
+   "projects_missing_ec": 0,
+   "share": 0.012497290956636545
+  },
+  "drivers:machine learning": {
+   "acts": 0,
+   "ec_eur": 5605811136.95,
+   "organisations": 6308,
+   "projects": 2511,
+   "projects_missing_ec": 0,
+   "share": 0.04147647089748651
+  },
+  "drivers:monitoring": {
+   "acts": 3,
+   "ec_eur": 13991401191.79,
+   "organisations": 15505,
+   "projects": 4634,
+   "projects_missing_ec": 0,
+   "share": 0.10352006697501269
+  },
+  "drivers:partnership": {
+   "acts": 2,
+   "ec_eur": 9406070734.67,
+   "organisations": 9564,
+   "projects": 1806,
+   "projects_missing_ec": 0,
+   "share": 0.06959396411248014
+  },
+  "drivers:regulations": {
+   "acts": 39,
+   "ec_eur": 6972507027.93,
+   "organisations": 8196,
+   "projects": 3454,
+   "projects_missing_ec": 0,
+   "share": 0.051588428108158405
+  },
+  "drivers:revegetation": {
+   "acts": 0,
+   "ec_eur": 100000.0,
+   "organisations": 1,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 7.398834866929348e-07
+  },
+  "drivers:risk assessment": {
+   "acts": 0,
+   "ec_eur": 2260970695.89,
+   "organisations": 3397,
+   "projects": 554,
+   "projects_missing_ec": 0,
+   "share": 0.01672854881785644
+  },
+  "drivers:satellite data": {
+   "acts": 0,
+   "ec_eur": 257024249.86,
+   "organisations": 511,
+   "projects": 116,
+   "projects_missing_ec": 0,
+   "share": 0.0019016799815105285
+  },
+  "drivers:spatial analysis": {
+   "acts": 0,
+   "ec_eur": 87711920.78,
+   "organisations": 176,
+   "projects": 73,
+   "projects_missing_ec": 0,
+   "share": 0.0006489660177124089
+  },
+  "drivers:technology": {
+   "acts": 0,
+   "ec_eur": 41483788046.28,
+   "organisations": 29466,
+   "projects": 15565,
+   "projects_missing_ec": 0,
+   "share": 0.30693169740912335
+  },
+  "stakeholders:agency": {
+   "acts": 6,
+   "ec_eur": 1327620318.07,
+   "organisations": 2434,
+   "projects": 733,
+   "projects_missing_ec": 0,
+   "share": 0.009822843499380146
+  },
+  "stakeholders:bank": {
+   "acts": 0,
+   "ec_eur": 374363731.1,
+   "organisations": 813,
+   "projects": 229,
+   "projects_missing_ec": 0,
+   "share": 0.002769855426576443
+  },
+  "stakeholders:communities": {
+   "acts": 0,
+   "ec_eur": 10357941812.06,
+   "organisations": 11738,
+   "projects": 3287,
+   "projects_missing_ec": 0,
+   "share": 0.07663670102869488
+  },
+  "stakeholders:consumers": {
+   "acts": 8,
+   "ec_eur": 5363544695.24,
+   "organisations": 8592,
+   "projects": 1927,
+   "projects_missing_ec": 0,
+   "share": 0.03968398150147565
+  },
+  "stakeholders:farmers": {
+   "acts": 0,
+   "ec_eur": 2740013304.21,
+   "organisations": 4216,
+   "projects": 783,
+   "projects_missing_ec": 0,
+   "share": 0.02027290597103924
+  },
+  "stakeholders:government": {
+   "acts": 2,
+   "ec_eur": 2967374386.6,
+   "organisations": 5102,
+   "projects": 1305,
+   "projects_missing_ec": 0,
+   "share": 0.021955113074809168
+  },
+  "stakeholders:local communities": {
+   "acts": 0,
+   "ec_eur": 973488252.47,
+   "organisations": 2387,
+   "projects": 298,
+   "projects_missing_ec": 0,
+   "share": 0.007202678824921156
+  },
+  "stakeholders:manufacturer": {
+   "acts": 0,
+   "ec_eur": 4036747374.47,
+   "organisations": 5626,
+   "projects": 1322,
+   "projects_missing_ec": 0,
+   "share": 0.029867227223214134
+  },
+  "stakeholders:municipalities": {
+   "acts": 0,
+   "ec_eur": 820381545.51,
+   "organisations": 2245,
+   "projects": 279,
+   "projects_missing_ec": 0,
+   "share": 0.006069867583104773
+  },
+  "stakeholders:municipality": {
+   "acts": 0,
+   "ec_eur": 204775882.96,
+   "organisations": 501,
+   "projects": 54,
+   "projects_missing_ec": 0,
+   "share": 0.0015151029427506915
+  },
+  "stakeholders:policymakers": {
+   "acts": 0,
+   "ec_eur": 6881560729.71,
+   "organisations": 9594,
+   "projects": 2210,
+   "projects_missing_ec": 0,
+   "share": 0.05091553146587011
+  },
+  "stakeholders:producers": {
+   "acts": 0,
+   "ec_eur": 2026179790.84,
+   "organisations": 4000,
+   "projects": 801,
+   "projects_missing_ec": 0,
+   "share": 0.014991369683134605
+  },
+  "stakeholders:regulatory": {
+   "acts": 0,
+   "ec_eur": 9129564746.77,
+   "organisations": 9984,
+   "projects": 2868,
+   "projects_missing_ec": 0,
+   "share": 0.06754814196829088
+  },
+  "stakeholders:retailer": {
+   "acts": 0,
+   "ec_eur": 500021763.43,
+   "organisations": 1272,
+   "projects": 213,
+   "projects_missing_ec": 0,
+   "share": 0.003699578457489382
+  },
+  "stakeholders:scholars": {
+   "acts": 0,
+   "ec_eur": 914634532.59,
+   "organisations": 1055,
+   "projects": 738,
+   "projects_missing_ec": 0,
+   "share": 0.00676722987022452
+  },
+  "stakeholders:suppliers": {
+   "acts": 0,
+   "ec_eur": 2390116221.34,
+   "organisations": 3575,
+   "projects": 525,
+   "projects_missing_ec": 0,
+   "share": 0.017684075234463817
+  },
+  "stakeholders:university": {
+   "acts": 0,
+   "ec_eur": 4382886410.32,
+   "organisations": 5844,
+   "projects": 4084,
+   "projects_missing_ec": 0,
+   "share": 0.032428252790466426
+  },
+  "stakeholders:urban planners": {
+   "acts": 0,
+   "ec_eur": 96116024.16,
+   "organisations": 285,
+   "projects": 26,
+   "projects_missing_ec": 0,
+   "share": 0.0007111465908256315
+  },
+  "stakeholders:user": {
+   "acts": 0,
+   "ec_eur": 21532235256.83,
+   "organisations": 21624,
+   "projects": 6622,
+   "projects_missing_ec": 0,
+   "share": 0.15931345298115923
+  },
+  "stakeholders:utility": {
+   "acts": 0,
+   "ec_eur": 1574388804.69,
+   "organisations": 2309,
+   "projects": 530,
+   "projects_missing_ec": 0,
+   "share": 0.011648642782243592
+  },
+  "stakeholders:workers": {
+   "acts": 0,
+   "ec_eur": 1968027956.48,
+   "organisations": 2960,
+   "projects": 716,
+   "projects_missing_ec": 0,
+   "share": 0.014561113863495938
+  }
+ },
+ "denominator": {
+  "by_programme": {
+   "fp7": 3189,
+   "h2020": 35091,
+   "horizon": 22771
+  },
+  "ec_eur": 135156415568.85,
+  "projects": 61051,
+  "projects_missing_ec": 0
+ },
+ "topics": {
+  "academic institutions": {
+   "acts": 0,
+   "ec_eur": 958655125.61,
+   "organisations": 2596,
+   "projects": 328,
+   "projects_missing_ec": 0,
+   "share": 0.007092930968723802
+  },
+  "accession": {
+   "acts": 5,
+   "ec_eur": 35715457.94,
+   "organisations": 170,
+   "projects": 25,
+   "projects_missing_ec": 0,
+   "share": 0.0002642527754948206
+  },
+  "accountancy data": {
+   "acts": 0,
+   "ec_eur": 4666796.28,
+   "organisations": 16,
+   "projects": 3,
+   "projects_missing_ec": 0,
+   "share": 3.452885503332018e-05
+  },
+  "adapting": {
+   "acts": 0,
+   "ec_eur": 1594045351.59,
+   "organisations": 2552,
+   "projects": 467,
+   "projects_missing_ec": 0,
+   "share": 0.011794078326810743
+  },
+  "add value": {
+   "acts": 0,
+   "ec_eur": 133339544.38,
+   "organisations": 448,
+   "projects": 46,
+   "projects_missing_ec": 0,
+   "share": 0.0009865572700992172
+  },
+  "addresses": {
+   "acts": 0,
+   "ec_eur": 9126491791.41,
+   "organisations": 10456,
+   "projects": 3216,
+   "projects_missing_ec": 0,
+   "share": 0.06752540567902879
+  },
+  "agreement": {
+   "acts": 12,
+   "ec_eur": 2852840404.97,
+   "organisations": 2517,
+   "projects": 474,
+   "projects_missing_ec": 0,
+   "share": 0.021107695058076876
+  },
+  "agricultural": {
+   "acts": 11,
+   "ec_eur": 3051734429.32,
+   "organisations": 4759,
+   "projects": 1275,
+   "projects_missing_ec": 0,
+   "share": 0.022579279100261553
+  },
+  "agricultural holdings": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "agricultural production": {
+   "acts": 4,
+   "ec_eur": 238125209.81,
+   "organisations": 573,
+   "projects": 87,
+   "projects_missing_ec": 0,
+   "share": 0.0017618491050370945
+  },
+  "agriculture": {
+   "acts": 21,
+   "ec_eur": 5197813269.23,
+   "organisations": 7183,
+   "projects": 1918,
+   "projects_missing_ec": 0,
+   "share": 0.03845776204816694
+  },
+  "agriculture animal": {
+   "acts": 0,
+   "ec_eur": 95684018.91,
+   "organisations": 326,
+   "projects": 35,
+   "projects_missing_ec": 0,
+   "share": 0.0007079502553192351
+  },
+  "agriculture food": {
+   "acts": 0,
+   "ec_eur": 6854849.64,
+   "organisations": 23,
+   "projects": 4,
+   "projects_missing_ec": 0,
+   "share": 5.071790052399009e-05
+  },
+  "agriculture research": {
+   "acts": 0,
+   "ec_eur": 2959874.5,
+   "organisations": 22,
+   "projects": 2,
+   "projects_missing_ec": 0,
+   "share": 2.1899622652335072e-05
+  },
+  "aid system": {
+   "acts": 0,
+   "ec_eur": 3486151.92,
+   "organisations": 8,
+   "projects": 3,
+   "projects_missing_ec": 0,
+   "share": 2.579346237710869e-05
+  },
+  "aims": {
+   "acts": 0,
+   "ec_eur": 36582454861.66,
+   "organisations": 28845,
+   "projects": 15852,
+   "projects_missing_ec": 0,
+   "share": 0.2706675425483191
+  },
+  "america": {
+   "acts": 2,
+   "ec_eur": 1035121573.23,
+   "organisations": 2444,
+   "projects": 559,
+   "projects_missing_ec": 0,
+   "share": 0.007658693587524885
+  },
+  "analysis": {
+   "acts": 1,
+   "ec_eur": 20710865141.02,
+   "organisations": 17757,
+   "projects": 11699,
+   "projects_missing_ec": 0,
+   "share": 0.15323627112965038
+  },
+  "analysis mars": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "application": {
+   "acts": 2,
+   "ec_eur": 13457057029.61,
+   "organisations": 14251,
+   "projects": 6165,
+   "projects_missing_ec": 0,
+   "share": 0.09956654275693516
+  },
+  "assessment": {
+   "acts": 1,
+   "ec_eur": 14219952257.91,
+   "organisations": 15758,
+   "projects": 4522,
+   "projects_missing_ec": 0,
+   "share": 0.10521107857189521
+  },
+  "automated collection": {
+   "acts": 0,
+   "ec_eur": 7106898.15,
+   "organisations": 17,
+   "projects": 2,
+   "projects_missing_ec": 0,
+   "share": 5.258276582793568e-05
+  },
+  "available today": {
+   "acts": 0,
+   "ec_eur": 139629555.48,
+   "organisations": 253,
+   "projects": 60,
+   "projects_missing_ec": 0,
+   "share": 0.0010330960235392698
+  },
+  "biofuels": {
+   "acts": 0,
+   "ec_eur": 791408883.89,
+   "organisations": 1210,
+   "projects": 274,
+   "projects_missing_ec": 0,
+   "share": 0.005855503644122972
+  },
+  "biofuels biomass": {
+   "acts": 0,
+   "ec_eur": 92046510.37,
+   "organisations": 134,
+   "projects": 22,
+   "projects_missing_ec": 0,
+   "share": 0.0006810369303047298
+  },
+  "biomass": {
+   "acts": 2,
+   "ec_eur": 2697761047.26,
+   "organisations": 3624,
+   "projects": 879,
+   "projects_missing_ec": 0,
+   "share": 0.019960288499111124
+  },
+  "business intelligence": {
+   "acts": 0,
+   "ec_eur": 132453553.01,
+   "organisations": 380,
+   "projects": 78,
+   "projects_missing_ec": 0,
+   "share": 0.0009800019662590627
+  },
+  "business operation": {
+   "acts": 0,
+   "ec_eur": 11453835.05,
+   "organisations": 58,
+   "projects": 6,
+   "projects_missing_ec": 0,
+   "share": 8.474503412799745e-05
+  },
+  "carbon": {
+   "acts": 0,
+   "ec_eur": 8414662390.15,
+   "organisations": 8832,
+   "projects": 3371,
+   "projects_missing_ec": 0,
+   "share": 0.062258697485680865
+  },
+  "certification": {
+   "acts": 0,
+   "ec_eur": 2701034804.11,
+   "organisations": 3963,
+   "projects": 673,
+   "projects_missing_ec": 0,
+   "share": 0.019984510485438752
+  },
+  "change": {
+   "acts": 1,
+   "ec_eur": 19194030610.63,
+   "organisations": 18103,
+   "projects": 7736,
+   "projects_missing_ec": 0,
+   "share": 0.14201346291883846
+  },
+  "changes": {
+   "acts": 0,
+   "ec_eur": 12648078839.79,
+   "organisations": 11486,
+   "projects": 6512,
+   "projects_missing_ec": 0,
+   "share": 0.09358104671950955
+  },
+  "climate": {
+   "acts": 1,
+   "ec_eur": 16260395221.15,
+   "organisations": 15350,
+   "projects": 5270,
+   "projects_missing_ec": 0,
+   "share": 0.12030797911229596
+  },
+  "climatic": {
+   "acts": 0,
+   "ec_eur": 8431763724.8,
+   "organisations": 10711,
+   "projects": 3078,
+   "projects_missing_ec": 0,
+   "share": 0.06238522743676032
+  },
+  "climatic changes": {
+   "acts": 0,
+   "ec_eur": 4888297229.17,
+   "organisations": 6486,
+   "projects": 1832,
+   "projects_missing_ec": 0,
+   "share": 0.03616770397909712
+  },
+  "collection": {
+   "acts": 0,
+   "ec_eur": 3735295341.73,
+   "organisations": 5906,
+   "projects": 1480,
+   "projects_missing_ec": 0,
+   "share": 0.0276368334126707
+  },
+  "collection accountancy": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "common": {
+   "acts": 9,
+   "ec_eur": 10479971159.09,
+   "organisations": 11389,
+   "projects": 4136,
+   "projects_missing_ec": 0,
+   "share": 0.07753957601628907
+  },
+  "communities": {
+   "acts": 0,
+   "ec_eur": 10357941812.06,
+   "organisations": 11738,
+   "projects": 3287,
+   "projects_missing_ec": 0,
+   "share": 0.07663670102869488
+  },
+  "community": {
+   "acts": 7,
+   "ec_eur": 15201126214.63,
+   "organisations": 14098,
+   "projects": 4870,
+   "projects_missing_ec": 0,
+   "share": 0.11247062265339818
+  },
+  "community position": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "company law": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "competition policy": {
+   "acts": 0,
+   "ec_eur": 15870671.29,
+   "organisations": 12,
+   "projects": 13,
+   "projects_missing_ec": 0,
+   "share": 0.00011742447610202657
+  },
+  "conditions": {
+   "acts": 2,
+   "ec_eur": 14632147880.62,
+   "organisations": 14801,
+   "projects": 7065,
+   "projects_missing_ec": 0,
+   "share": 0.10826084591719763
+  },
+  "consumption": {
+   "acts": 0,
+   "ec_eur": 6462890299.73,
+   "organisations": 8825,
+   "projects": 2758,
+   "projects_missing_ec": 0,
+   "share": 0.04781785809078178
+  },
+  "control": {
+   "acts": 11,
+   "ec_eur": 18744122122.2,
+   "organisations": 14763,
+   "projects": 8460,
+   "projects_missing_ec": 0,
+   "share": 0.1386846643077151
+  },
+  "coordination": {
+   "acts": 3,
+   "ec_eur": 5366056543.01,
+   "organisations": 6920,
+   "projects": 1405,
+   "projects_missing_ec": 0,
+   "share": 0.039702566248336756
+  },
+  "coordination energy-efficiency": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "croatia accession": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "crop": {
+   "acts": 2,
+   "ec_eur": 1733891224.06,
+   "organisations": 2712,
+   "projects": 869,
+   "projects_missing_ec": 0,
+   "share": 0.012828774844037934
+  },
+  "data": {
+   "acts": 1,
+   "ec_eur": 43533645241.13,
+   "organisations": 28270,
+   "projects": 16567,
+   "projects_missing_ec": 0,
+   "share": 0.32209825229460554
+  },
+  "data collection": {
+   "acts": 0,
+   "ec_eur": 1391879541.69,
+   "organisations": 2924,
+   "projects": 542,
+   "projects_missing_ec": 0,
+   "share": 0.010298286883621614
+  },
+  "data mining": {
+   "acts": 0,
+   "ec_eur": 604595775.06,
+   "organisations": 1333,
+   "projects": 234,
+   "projects_missing_ec": 0,
+   "share": 0.004473304300912101
+  },
+  "data network": {
+   "acts": 0,
+   "ec_eur": 87575441.69,
+   "organisations": 261,
+   "projects": 25,
+   "projects_missing_ec": 0,
+   "share": 0.00064795623146271
+  },
+  "data pertinent": {
+   "acts": 0,
+   "ec_eur": 2499999.75,
+   "organisations": 17,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 1.8497085317614653e-05
+  },
+  "data referenced": {
+   "acts": 0,
+   "ec_eur": 3999000.7,
+   "organisations": 11,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 2.9587945812034872e-05
+  },
+  "database": {
+   "acts": 0,
+   "ec_eur": 2118860434.76,
+   "organisations": 3407,
+   "projects": 1084,
+   "projects_missing_ec": 0,
+   "share": 0.015677098462859366
+  },
+  "databases": {
+   "acts": 0,
+   "ec_eur": 3350488015.09,
+   "organisations": 5188,
+   "projects": 1566,
+   "projects_missing_ec": 0,
+   "share": 0.024789707547276798
+  },
+  "databases data": {
+   "acts": 0,
+   "ec_eur": 65348062.97,
+   "organisations": 172,
+   "projects": 26,
+   "projects_missing_ec": 0,
+   "share": 0.0004834995267887306
+  },
+  "datasets": {
+   "acts": 0,
+   "ec_eur": 3407488644.53,
+   "organisations": 3929,
+   "projects": 1367,
+   "projects_missing_ec": 0,
+   "share": 0.025211445791814387
+  },
+  "demand": {
+   "acts": 0,
+   "ec_eur": 9668451191.53,
+   "organisations": 12032,
+   "projects": 3693,
+   "projects_missing_ec": 0,
+   "share": 0.07153527378509678
+  },
+  "demands": {
+   "acts": 0,
+   "ec_eur": 3376049830.8,
+   "organisations": 4918,
+   "projects": 1159,
+   "projects_missing_ec": 0,
+   "share": 0.024978835200613968
+  },
+  "detailed": {
+   "acts": 1,
+   "ec_eur": 4729556741.51,
+   "organisations": 5144,
+   "projects": 2324,
+   "projects_missing_ec": 0,
+   "share": 0.034993209324204945
+  },
+  "determining": {
+   "acts": 19,
+   "ec_eur": 1106176393.17,
+   "organisations": 1320,
+   "projects": 834,
+   "projects_missing_ec": 0,
+   "share": 0.008184416466760344
+  },
+  "develop": {
+   "acts": 4,
+   "ec_eur": 46842739785.4,
+   "organisations": 32656,
+   "projects": 18977,
+   "projects_missing_ec": 0,
+   "share": 0.3465816963867161
+  },
+  "development": {
+   "acts": 4,
+   "ec_eur": 49021596728.32,
+   "organisations": 34355,
+   "projects": 21115,
+   "projects_missing_ec": 0,
+   "share": 0.3627026991060437
+  },
+  "digital": {
+   "acts": 0,
+   "ec_eur": 19886472557.18,
+   "organisations": 20144,
+   "projects": 5434,
+   "projects_missing_ec": 0,
+   "share": 0.14713672653629703
+  },
+  "directives": {
+   "acts": 0,
+   "ec_eur": 349062670.7,
+   "organisations": 1051,
+   "projects": 136,
+   "projects_missing_ec": 0,
+   "share": 0.002582657058718637
+  },
+  "ecosystem": {
+   "acts": 0,
+   "ec_eur": 14028660616.34,
+   "organisations": 14165,
+   "projects": 3051,
+   "projects_missing_ec": 0,
+   "share": 0.10379574330449495
+  },
+  "ecosystems": {
+   "acts": 0,
+   "ec_eur": 8864258188.05,
+   "organisations": 10492,
+   "projects": 2710,
+   "projects_missing_ec": 0,
+   "share": 0.0655851825512083
+  },
+  "eec": {
+   "acts": 1,
+   "ec_eur": 23568270.85,
+   "organisations": 48,
+   "projects": 17,
+   "projects_missing_ec": 0,
+   "share": 0.00017437774411821458
+  },
+  "efficiency": {
+   "acts": 2,
+   "ec_eur": 17553815384.16,
+   "organisations": 16831,
+   "projects": 6250,
+   "projects_missing_ec": 0,
+   "share": 0.12987778131196379
+  },
+  "emissions": {
+   "acts": 2,
+   "ec_eur": 9035284387.51,
+   "organisations": 9737,
+   "projects": 2670,
+   "projects_missing_ec": 0,
+   "share": 0.06685057715893136
+  },
+  "energy": {
+   "acts": 7,
+   "ec_eur": 33476665978.32,
+   "organisations": 24172,
+   "projects": 11808,
+   "projects_missing_ec": 0,
+   "share": 0.24768832346894148
+  },
+  "energy consumption": {
+   "acts": 0,
+   "ec_eur": 2366855218.62,
+   "organisations": 4019,
+   "projects": 1045,
+   "projects_missing_ec": 0,
+   "share": 0.01751197091649934
+  },
+  "energy-efficiency labelling": {
+   "acts": 2,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "environment": {
+   "acts": 7,
+   "ec_eur": 18526855758.34,
+   "organisations": 18285,
+   "projects": 7759,
+   "projects_missing_ec": 0,
+   "share": 0.13707714635937676
+  },
+  "environmental": {
+   "acts": 7,
+   "ec_eur": 21767665651.57,
+   "organisations": 20898,
+   "projects": 7923,
+   "projects_missing_ec": 0,
+   "share": 0.16105536359449646
+  },
+  "exchange": {
+   "acts": 3,
+   "ec_eur": 6502488971.55,
+   "organisations": 10354,
+   "projects": 2588,
+   "projects_missing_ec": 0,
+   "share": 0.0481108421245277
+  },
+  "fallow land": {
+   "acts": 0,
+   "ec_eur": 3941418.75,
+   "organisations": 20,
+   "projects": 2,
+   "projects_missing_ec": 0,
+   "share": 2.9161906472669087e-05
+  },
+  "farm accountancy": {
+   "acts": 0,
+   "ec_eur": 4851872.28,
+   "organisations": 16,
+   "projects": 4,
+   "projects_missing_ec": 0,
+   "share": 3.5898201795151994e-05
+  },
+  "fields free": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "food": {
+   "acts": 8,
+   "ec_eur": 8541671675.02,
+   "organisations": 10488,
+   "projects": 3430,
+   "projects_missing_ec": 0,
+   "share": 0.06319841821100079
+  },
+  "free movement": {
+   "acts": 0,
+   "ec_eur": 43472437.14,
+   "organisations": 111,
+   "projects": 28,
+   "projects_missing_ec": 0,
+   "share": 0.00032164538366182634
+  },
+  "fuels": {
+   "acts": 0,
+   "ec_eur": 5623586666.87,
+   "organisations": 5333,
+   "projects": 1883,
+   "projects_missing_ec": 0,
+   "share": 0.04160798910803675
+  },
+  "goods freedom": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "government": {
+   "acts": 2,
+   "ec_eur": 1896589192.98,
+   "organisations": 3503,
+   "projects": 801,
+   "projects_missing_ec": 0,
+   "share": 0.014032550249261817
+  },
+  "growing": {
+   "acts": 2,
+   "ec_eur": 7274687970.23,
+   "organisations": 9500,
+   "projects": 4098,
+   "projects_missing_ec": 0,
+   "share": 0.05382421500016921
+  },
+  "high": {
+   "acts": 71,
+   "ec_eur": 46586839891.66,
+   "organisations": 29874,
+   "projects": 20118,
+   "projects_missing_ec": 0,
+   "share": 0.3446883353304691
+  },
+  "however": {
+   "acts": 0,
+   "ec_eur": 19566331183.6,
+   "organisations": 14541,
+   "projects": 13555,
+   "projects_missing_ec": 0,
+   "share": 0.14476805337910664
+  },
+  "impact": {
+   "acts": 2,
+   "ec_eur": 35489201105.42,
+   "organisations": 27664,
+   "projects": 13735,
+   "projects_missing_ec": 0,
+   "share": 0.26257873853824903
+  },
+  "impacts": {
+   "acts": 0,
+   "ec_eur": 10334722748.9,
+   "organisations": 12044,
+   "projects": 3474,
+   "projects_missing_ec": 0,
+   "share": 0.07646490701460923
+  },
+  "incomes agricultural": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "increasing": {
+   "acts": 0,
+   "ec_eur": 13261042330.25,
+   "organisations": 15145,
+   "projects": 5619,
+   "projects_missing_ec": 0,
+   "share": 0.0981162623648797
+  },
+  "industry": {
+   "acts": 2,
+   "ec_eur": 30533808452.48,
+   "organisations": 26290,
+   "projects": 9188,
+   "projects_missing_ec": 0,
+   "share": 0.22591460659835105
+  },
+  "information": {
+   "acts": 4,
+   "ec_eur": 18292476472.07,
+   "organisations": 16402,
+   "projects": 8574,
+   "projects_missing_ec": 0,
+   "share": 0.13534301272403626
+  },
+  "innovative": {
+   "acts": 0,
+   "ec_eur": 37999450545.7,
+   "organisations": 32995,
+   "projects": 14262,
+   "projects_missing_ec": 0,
+   "share": 0.2811516596216826
+  },
+  "intervention agency": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "irrigation": {
+   "acts": 0,
+   "ec_eur": 364546037.29,
+   "organisations": 987,
+   "projects": 187,
+   "projects_missing_ec": 0,
+   "share": 0.0026972159313021784
+  },
+  "iva": {
+   "acts": 0,
+   "ec_eur": 200438.72,
+   "organisations": 2,
+   "projects": 2,
+   "projects_missing_ec": 0,
+   "share": 1.4830129902186888e-06
+  },
+  "july": {
+   "acts": 22,
+   "ec_eur": 93704473.12,
+   "organisations": 301,
+   "projects": 69,
+   "projects_missing_ec": 0,
+   "share": 0.0006933039229074999
+  },
+  "june": {
+   "acts": 18,
+   "ec_eur": 325096445.58,
+   "organisations": 329,
+   "projects": 91,
+   "projects_missing_ec": 0,
+   "share": 0.002405334916672103
+  },
+  "key": {
+   "acts": 0,
+   "ec_eur": 36312355220.89,
+   "organisations": 26154,
+   "projects": 14104,
+   "projects_missing_ec": 0,
+   "share": 0.2686691199086449
+  },
+  "knowledge": {
+   "acts": 0,
+   "ec_eur": 31224433469.19,
+   "organisations": 25046,
+   "projects": 13114,
+   "projects_missing_ec": 0,
+   "share": 0.23102442705195866
+  },
+  "labelling": {
+   "acts": 2,
+   "ec_eur": 522257232.46,
+   "organisations": 1083,
+   "projects": 263,
+   "projects_missing_ec": 0,
+   "share": 0.0038640950210310737
+  },
+  "labelling programmes": {
+   "acts": 2,
+   "ec_eur": 1650033.25,
+   "organisations": 11,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 1.220832354169275e-05
+  },
+  "land": {
+   "acts": 1,
+   "ec_eur": 3586629919.57,
+   "organisations": 5055,
+   "projects": 1351,
+   "projects_missing_ec": 0,
+   "share": 0.02653688250368652
+  },
+  "land management": {
+   "acts": 0,
+   "ec_eur": 293330058.42,
+   "organisations": 747,
+   "projects": 78,
+   "projects_missing_ec": 0,
+   "share": 0.0021703006637563186
+  },
+  "land set": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "landscape": {
+   "acts": 0,
+   "ec_eur": 4342797718.71,
+   "organisations": 5104,
+   "projects": 1637,
+   "projects_missing_ec": 0,
+   "share": 0.03213164318121278
+  },
+  "landscape ecology": {
+   "acts": 0,
+   "ec_eur": 66989338.25,
+   "organisations": 146,
+   "projects": 29,
+   "projects_missing_ec": 0,
+   "share": 0.0004956430515566238
+  },
+  "management": {
+   "acts": 5,
+   "ec_eur": 28447867195.65,
+   "organisations": 26222,
+   "projects": 8970,
+   "projects_missing_ec": 0,
+   "share": 0.21048107169695085
+  },
+  "management entities": {
+   "acts": 2,
+   "ec_eur": 6549829.16,
+   "organisations": 25,
+   "projects": 3,
+   "projects_missing_ec": 0,
+   "share": 4.846110436143857e-05
+  },
+  "material": {
+   "acts": 3,
+   "ec_eur": 11810897905.14,
+   "organisations": 11474,
+   "projects": 5332,
+   "projects_missing_ec": 0,
+   "share": 0.08738688323029262
+  },
+  "materials": {
+   "acts": 0,
+   "ec_eur": 19642320234.4,
+   "organisations": 15926,
+   "projects": 8621,
+   "projects_missing_ec": 0,
+   "share": 0.14533028381767057
+  },
+  "materials agricultural": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "mining": {
+   "acts": 4,
+   "ec_eur": 2664347649.73,
+   "organisations": 4013,
+   "projects": 848,
+   "projects_missing_ec": 0,
+   "share": 0.019713068288443585
+  },
+  "mining business": {
+   "acts": 0,
+   "ec_eur": 38582857.0,
+   "organisations": 100,
+   "projects": 11,
+   "projects_missing_ec": 0,
+   "share": 0.00028546818763734906
+  },
+  "monitoring": {
+   "acts": 3,
+   "ec_eur": 13991401191.79,
+   "organisations": 15505,
+   "projects": 4634,
+   "projects_missing_ec": 0,
+   "share": 0.10352006697501269
+  },
+  "movement goods": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "office": {
+   "acts": 3,
+   "ec_eur": 595198545.19,
+   "organisations": 1144,
+   "projects": 301,
+   "projects_missing_ec": 0,
+   "share": 0.004403775748897395
+  },
+  "office equipment": {
+   "acts": 2,
+   "ec_eur": 1447543.75,
+   "organisations": 11,
+   "projects": 1,
+   "projects_missing_ec": 0,
+   "share": 1.071013716890566e-05
+  },
+  "one": {
+   "acts": 3,
+   "ec_eur": 24180536574.7,
+   "organisations": 19886,
+   "projects": 12973,
+   "projects_missing_ec": 0,
+   "share": 0.17890779710995072
+  },
+  "part": {
+   "acts": 130,
+   "ec_eur": 10321647104.86,
+   "organisations": 10121,
+   "projects": 4121,
+   "projects_missing_ec": 0,
+   "share": 0.07636816248357853
+  },
+  "particular": {
+   "acts": 125,
+   "ec_eur": 9642611366.34,
+   "organisations": 9546,
+   "projects": 4942,
+   "projects_missing_ec": 0,
+   "share": 0.07134408918552564
+  },
+  "plant": {
+   "acts": 2,
+   "ec_eur": 7278353365.31,
+   "organisations": 6711,
+   "projects": 2549,
+   "projects_missing_ec": 0,
+   "share": 0.05385133465308819
+  },
+  "policy": {
+   "acts": 75,
+   "ec_eur": 17980420485.62,
+   "organisations": 18719,
+   "projects": 5700,
+   "projects_missing_ec": 0,
+   "share": 0.13303416201105597
+  },
+  "processes": {
+   "acts": 0,
+   "ec_eur": 23321830520.38,
+   "organisations": 19582,
+   "projects": 10509,
+   "projects_missing_ec": 0,
+   "share": 0.17255437281480457
+  },
+  "processing": {
+   "acts": 1,
+   "ec_eur": 12117262522.06,
+   "organisations": 11872,
+   "projects": 4985,
+   "projects_missing_ec": 0,
+   "share": 0.08965362443995377
+  },
+  "production": {
+   "acts": 8,
+   "ec_eur": 22332684339.53,
+   "organisations": 20706,
+   "projects": 8687,
+   "projects_missing_ec": 0,
+   "share": 0.16523584356344156
+  },
+  "production raw": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "quality": {
+   "acts": 2,
+   "ec_eur": 19068102185.13,
+   "organisations": 19925,
+   "projects": 7275,
+   "projects_missing_ec": 0,
+   "share": 0.14108173929351153
+  },
+  "raw material": {
+   "acts": 3,
+   "ec_eur": 1310478389.13,
+   "organisations": 2365,
+   "projects": 396,
+   "projects_missing_ec": 0,
+   "share": 0.009696013197852451
+  },
+  "raw materials": {
+   "acts": 0,
+   "ec_eur": 3018518689.3,
+   "organisations": 4077,
+   "projects": 775,
+   "projects_missing_ec": 0,
+   "share": 0.022333521324870716
+  },
+  "reason": {
+   "acts": 0,
+   "ec_eur": 1061983667.08,
+   "organisations": 1547,
+   "projects": 669,
+   "projects_missing_ec": 0,
+   "share": 0.007857441784100994
+  },
+  "regard": {
+   "acts": 141,
+   "ec_eur": 931625403.0,
+   "organisations": 1640,
+   "projects": 551,
+   "projects_missing_ec": 0,
+   "share": 0.006892942514633505
+  },
+  "regards": {
+   "acts": 6,
+   "ec_eur": 403971803.56,
+   "organisations": 1057,
+   "projects": 194,
+   "projects_missing_ec": 0,
+   "share": 0.0029889206654360612
+  },
+  "research": {
+   "acts": 0,
+   "ec_eur": 56636475460.19,
+   "organisations": 34292,
+   "projects": 26072,
+   "projects_missing_ec": 0,
+   "share": 0.4190439293748422
+  },
+  "resources": {
+   "acts": 1,
+   "ec_eur": 14094273512.63,
+   "organisations": 15060,
+   "projects": 4583,
+   "projects_missing_ec": 0,
+   "share": 0.10428120228928561
+  },
+  "revision": {
+   "acts": 3,
+   "ec_eur": 235598233.1,
+   "organisations": 595,
+   "projects": 101,
+   "projects_missing_ec": 0,
+   "share": 0.001743152421647228
+  },
+  "sensing": {
+   "acts": 0,
+   "ec_eur": 5692998445.27,
+   "organisations": 5922,
+   "projects": 2404,
+   "projects_missing_ec": 0,
+   "share": 0.04212155539423825
+  },
+  "sensors": {
+   "acts": 0,
+   "ec_eur": 9709730430.25,
+   "organisations": 10643,
+   "projects": 4002,
+   "projects_missing_ec": 0,
+   "share": 0.0718406920558186
+  },
+  "set": {
+   "acts": 2,
+   "ec_eur": 16943762873.39,
+   "organisations": 16863,
+   "projects": 6197,
+   "projects_missing_ec": 0,
+   "share": 0.12536410352462093
+  },
+  "set aside": {
+   "acts": 0,
+   "ec_eur": 8337688.16,
+   "organisations": 7,
+   "projects": 6,
+   "projects_missing_ec": 0,
+   "share": 6.1689177867792e-05
+  },
+  "software": {
+   "acts": 0,
+   "ec_eur": 10732205543.86,
+   "organisations": 11728,
+   "projects": 4563,
+   "projects_missing_ec": 0,
+   "share": 0.07940581657696381
+  },
+  "soil": {
+   "acts": 3,
+   "ec_eur": 2528171911.29,
+   "organisations": 3771,
+   "projects": 1049,
+   "projects_missing_ec": 0,
+   "share": 0.018705526486843864
+  },
+  "standard": {
+   "acts": 3,
+   "ec_eur": 6433194048.72,
+   "organisations": 7337,
+   "projects": 3135,
+   "projects_missing_ec": 0,
+   "share": 0.04759814043339192
+  },
+  "standards": {
+   "acts": 0,
+   "ec_eur": 7466591470.9,
+   "organisations": 10055,
+   "projects": 1955,
+   "projects_missing_ec": 0,
+   "share": 0.0552440773120122
+  },
+  "storage": {
+   "acts": 0,
+   "ec_eur": 7233156744.52,
+   "organisations": 7989,
+   "projects": 2478,
+   "projects_missing_ec": 0,
+   "share": 0.05351693231931975
+  },
+  "sustainable": {
+   "acts": 3,
+   "ec_eur": 32164399073.43,
+   "organisations": 29511,
+   "projects": 9187,
+   "projects_missing_ec": 0,
+   "share": 0.2379790773383239
+  },
+  "system": {
+   "acts": 1,
+   "ec_eur": 37467425827.82,
+   "organisations": 27283,
+   "projects": 14704,
+   "projects_missing_ec": 0,
+   "share": 0.2772152965889638
+  },
+  "systems": {
+   "acts": 0,
+   "ec_eur": 41056930732.18,
+   "organisations": 29254,
+   "projects": 15034,
+   "projects_missing_ec": 0,
+   "share": 0.3037734506303565
+  },
+  "taxation": {
+   "acts": 0,
+   "ec_eur": 274214865.45,
+   "organisations": 537,
+   "projects": 205,
+   "projects_missing_ec": 0,
+   "share": 0.0020288705075217997
+  },
+  "technologies": {
+   "acts": 0,
+   "ec_eur": 39041450838.44,
+   "organisations": 29109,
+   "projects": 11403,
+   "projects_missing_ec": 0,
+   "share": 0.28886124771895794
+  },
+  "technology": {
+   "acts": 0,
+   "ec_eur": 41483788046.28,
+   "organisations": 29466,
+   "projects": 15565,
+   "projects_missing_ec": 0,
+   "share": 0.30693169740912335
+  },
+  "thereof whereas": {
+   "acts": 0,
+   "ec_eur": 0,
+   "organisations": 0,
+   "projects": 0,
+   "projects_missing_ec": 0,
+   "share": 0.0
+  },
+  "time": {
+   "acts": 0,
+   "ec_eur": 29253132751.89,
+   "organisations": 21652,
+   "projects": 14687,
+   "projects_missing_ec": 0,
+   "share": 0.2164390985715966
+  },
+  "transport": {
+   "acts": 0,
+   "ec_eur": 9674449222.2,
+   "organisations": 9787,
+   "projects": 3539,
+   "projects_missing_ec": 0,
+   "share": 0.07157965222355088
+  },
+  "transport policy": {
+   "acts": 0,
+   "ec_eur": 15616632.73,
+   "organisations": 54,
+   "projects": 10,
+   "projects_missing_ec": 0,
+   "share": 0.00011554488674675406
+  },
+  "transportation": {
+   "acts": 0,
+   "ec_eur": 2527024006.79,
+   "organisations": 3757,
+   "projects": 884,
+   "projects_missing_ec": 0,
+   "share": 0.018697033331005357
+  },
+  "treatment": {
+   "acts": 0,
+   "ec_eur": 13155542864.96,
+   "organisations": 10721,
+   "projects": 6084,
+   "projects_missing_ec": 0,
+   "share": 0.09733568924264965
+  },
+  "treatment processes": {
+   "acts": 0,
+   "ec_eur": 1346178097.1,
+   "organisations": 2687,
+   "projects": 709,
+   "projects_missing_ec": 0,
+   "share": 0.00996014944192008
+  },
+  "treaty": {
+   "acts": 133,
+   "ec_eur": 62308281.07,
+   "organisations": 210,
+   "projects": 54,
+   "projects_missing_ec": 0,
+   "share": 0.00046100868247914986
+  },
+  "wastewater treatment": {
+   "acts": 0,
+   "ec_eur": 942051478.57,
+   "organisations": 1966,
+   "projects": 471,
+   "projects_missing_ec": 0,
+   "share": 0.006970083326086062
+  },
+  "water": {
+   "acts": 0,
+   "ec_eur": 8607457821.81,
+   "organisations": 9938,
+   "projects": 3751,
+   "projects_missing_ec": 0,
+   "share": 0.06368515904763156
+  },
+  "will": {
+   "acts": 0,
+   "ec_eur": 120684568997.53,
+   "organisations": 59164,
+   "projects": 53829,
+   "projects_missing_ec": 0,
+   "share": 0.8929251969992656
+  },
+  "years": {
+   "acts": 0,
+   "ec_eur": 14854607525.97,
+   "organisations": 13220,
+   "projects": 7307,
+   "projects_missing_ec": 0,
+   "share": 0.10990678809769794
+  }
+ },
+ "window": {
+  "since": "2014-01-01",
+  "until": "2026-12-31"
+ }
+}

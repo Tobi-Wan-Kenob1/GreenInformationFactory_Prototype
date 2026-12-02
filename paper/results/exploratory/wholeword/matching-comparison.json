@@ -1,0 +1,1980 @@
+{
+ "A1": {
+  "accountancy data": {
+   "projects_registered": 4,
+   "projects_wholeword": 3,
+   "share_registered": 2.960563169393717e-05,
+   "share_wholeword": 2.847631674597916e-05
+  },
+  "addresses": {
+   "projects_registered": 3845,
+   "projects_wholeword": 3845,
+   "share_registered": 0.06494786243949188,
+   "share_wholeword": 0.06494786243949188
+  },
+  "agency private": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "agreement": {
+   "projects_registered": 925,
+   "projects_wholeword": 584,
+   "share_registered": 0.023775424283447727,
+   "share_wholeword": 0.01869107461232545
+  },
+  "agricultural": {
+   "projects_registered": 1546,
+   "projects_wholeword": 1529,
+   "share_registered": 0.0214033395069162,
+   "share_wholeword": 0.021290914005332985
+  },
+  "agricultural holdings": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.572208447515416e-05,
+   "share_wholeword": 1.572208447515416e-05
+  },
+  "agriculture": {
+   "projects_registered": 2249,
+   "projects_wholeword": 2249,
+   "share_registered": 0.034915842217461135,
+   "share_wholeword": 0.034915842217461135
+  },
+  "agriculture animal": {
+   "projects_registered": 44,
+   "projects_wholeword": 44,
+   "share_registered": 0.0006783747530058594,
+   "share_wholeword": 0.0006783747530058594
+  },
+  "agriculture research": {
+   "projects_registered": 7,
+   "projects_wholeword": 7,
+   "share_registered": 4.810137612810442e-05,
+   "share_wholeword": 4.810137612810442e-05
+  },
+  "aid referred": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "aid system": {
+   "projects_registered": 7,
+   "projects_wholeword": 3,
+   "share_registered": 3.971829918367347e-05,
+   "share_wholeword": 2.1272144816769974e-05
+  },
+  "aims": {
+   "projects_registered": 19531,
+   "projects_wholeword": 19526,
+   "share_registered": 0.2644630648711219,
+   "share_wholeword": 0.2644001056547289
+  },
+  "america": {
+   "projects_registered": 1209,
+   "projects_wholeword": 725,
+   "share_registered": 0.011491903292341843,
+   "share_wholeword": 0.0076999824071846525
+  },
+  "animal husbandry": {
+   "projects_registered": 353,
+   "projects_wholeword": 353,
+   "share_registered": 0.004360979205018797,
+   "share_wholeword": 0.004360979205018797
+  },
+  "application": {
+   "projects_registered": 18641,
+   "projects_wholeword": 8276,
+   "share_registered": 0.248461203757664,
+   "share_wholeword": 0.10939424813761464
+  },
+  "area": {
+   "projects_registered": 12048,
+   "projects_wholeword": 5731,
+   "share_registered": 0.1744301589552314,
+   "share_wholeword": 0.07691929334268757
+  },
+  "areas": {
+   "projects_registered": 7352,
+   "projects_wholeword": 7342,
+   "share_registered": 0.11312197573696804,
+   "share_wholeword": 0.11303466487827826
+  },
+  "assessment": {
+   "projects_registered": 6221,
+   "projects_wholeword": 5583,
+   "share_registered": 0.11706902198972328,
+   "share_wholeword": 0.10365233936118871
+  },
+  "assessment soil": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "basins ecosystems": {
+   "projects_registered": 4,
+   "projects_wholeword": 4,
+   "share_registered": 0.0001389150576621451,
+   "share_wholeword": 0.0001389150576621451
+  },
+  "biodiversity": {
+   "projects_registered": 1604,
+   "projects_wholeword": 1602,
+   "share_registered": 0.028150048109629587,
+   "share_wholeword": 0.028130438509101963
+  },
+  "biofuels": {
+   "projects_registered": 371,
+   "projects_wholeword": 371,
+   "share_registered": 0.006466626100772568,
+   "share_wholeword": 0.006466626100772568
+  },
+  "biomass": {
+   "projects_registered": 1100,
+   "projects_wholeword": 1089,
+   "share_registered": 0.020148562953704444,
+   "share_wholeword": 0.01991185528415131
+  },
+  "bureaucracy drainage": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "business operation": {
+   "projects_registered": 29,
+   "projects_wholeword": 8,
+   "share_registered": 0.00041766721541559474,
+   "share_wholeword": 0.00010923358602218671
+  },
+  "butter butter": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "butter intervention": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "carbon": {
+   "projects_registered": 4304,
+   "projects_wholeword": 4059,
+   "share_registered": 0.06163821491176926,
+   "share_wholeword": 0.058954579161217505
+  },
+  "certification": {
+   "projects_registered": 858,
+   "projects_wholeword": 789,
+   "share_registered": 0.019506953549490124,
+   "share_wholeword": 0.01860126125929562
+  },
+  "change": {
+   "projects_registered": 14861,
+   "projects_wholeword": 9202,
+   "share_registered": 0.19039281018858897,
+   "share_wholeword": 0.13429774438949557
+  },
+  "changes": {
+   "projects_registered": 8319,
+   "projects_wholeword": 8315,
+   "share_registered": 0.09532337874075744,
+   "share_wholeword": 0.09524621748447044
+  },
+  "characterisation soils": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "climate": {
+   "projects_registered": 6185,
+   "projects_wholeword": 6094,
+   "share_registered": 0.11098454344007117,
+   "share_wholeword": 0.10947213298209252
+  },
+  "climatic": {
+   "projects_registered": 3654,
+   "projects_wholeword": 3644,
+   "share_registered": 0.05869621251870717,
+   "share_wholeword": 0.058642226113948454
+  },
+  "climatic changes": {
+   "projects_registered": 2328,
+   "projects_wholeword": 2328,
+   "share_registered": 0.03592508861481704,
+   "share_wholeword": 0.03592508861481704
+  },
+  "collection": {
+   "projects_registered": 2189,
+   "projects_wholeword": 1813,
+   "share_registered": 0.032220254295317476,
+   "share_wholeword": 0.02790989225869503
+  },
+  "collection accountancy": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "commerce": {
+   "projects_registered": 594,
+   "projects_wholeword": 594,
+   "share_registered": 0.005309901929165322,
+   "share_wholeword": 0.005309901929165322
+  },
+  "common": {
+   "projects_registered": 6647,
+   "projects_wholeword": 5539,
+   "share_registered": 0.0927641241427443,
+   "share_wholeword": 0.08226338033112707
+  },
+  "common organisation": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "communities": {
+   "projects_registered": 3991,
+   "projects_wholeword": 3985,
+   "share_registered": 0.07235521767545329,
+   "share_wholeword": 0.07229750070675742
+  },
+  "community": {
+   "projects_registered": 6199,
+   "projects_wholeword": 6192,
+   "share_registered": 0.11065884909743556,
+   "share_wholeword": 0.11051806381340606
+  },
+  "community position": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "contam databases": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "control": {
+   "projects_registered": 15206,
+   "projects_wholeword": 11127,
+   "share_registered": 0.19704264796800156,
+   "share_wholeword": 0.14713597084147187
+  },
+  "coordination": {
+   "projects_registered": 1943,
+   "projects_wholeword": 1941,
+   "share_registered": 0.039438694502297277,
+   "share_wholeword": 0.039418368468542804
+  },
+  "coordination energy-efficiency": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "countries": {
+   "projects_registered": 7076,
+   "projects_wholeword": 7067,
+   "share_registered": 0.13806109960988316,
+   "share_wholeword": 0.1378875252840959
+  },
+  "crop domestication": {
+   "projects_registered": 11,
+   "projects_wholeword": 11,
+   "share_registered": 0.0001039646074946227,
+   "share_wholeword": 0.0001039646074946227
+  },
+  "currently": {
+   "projects_registered": 7674,
+   "projects_wholeword": 7669,
+   "share_registered": 0.08310107639928244,
+   "share_wholeword": 0.08307622599989238
+  },
+  "currently exist": {
+   "projects_registered": 132,
+   "projects_wholeword": 39,
+   "share_registered": 0.0014969302245042085,
+   "share_wholeword": 0.0004642746723625277
+  },
+  "data": {
+   "projects_registered": 22020,
+   "projects_wholeword": 20168,
+   "share_registered": 0.3332375369169054,
+   "share_wholeword": 0.31163836925157035
+  },
+  "data mining": {
+   "projects_registered": 291,
+   "projects_wholeword": 291,
+   "share_registered": 0.004952587170895247,
+   "share_wholeword": 0.004952587170895247
+  },
+  "data network": {
+   "projects_registered": 82,
+   "projects_wholeword": 29,
+   "share_registered": 0.0032406135840136597,
+   "share_wholeword": 0.0005562020775788341
+  },
+  "databases": {
+   "projects_registered": 1940,
+   "projects_wholeword": 1940,
+   "share_registered": 0.02529582059296162,
+   "share_wholeword": 0.02529582059296162
+  },
+  "databases bureaucracy": {
+   "projects_registered": 2,
+   "projects_wholeword": 2,
+   "share_registered": 2.2556088460190388e-05,
+   "share_wholeword": 2.2556088460190388e-05
+  },
+  "databases data": {
+   "projects_registered": 33,
+   "projects_wholeword": 33,
+   "share_registered": 0.0005233153072061307,
+   "share_wholeword": 0.0005233153072061307
+  },
+  "dataset crop": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "declining organic": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "demand": {
+   "projects_registered": 6348,
+   "projects_wholeword": 4377,
+   "share_registered": 0.1007467498057323,
+   "share_wholeword": 0.0693177531227302
+  },
+  "demands": {
+   "projects_registered": 1467,
+   "projects_wholeword": 1464,
+   "share_registered": 0.025336208077457557,
+   "share_wholeword": 0.025295548963781434
+  },
+  "detailed": {
+   "projects_registered": 3095,
+   "projects_wholeword": 3089,
+   "share_registered": 0.03606282187797099,
+   "share_wholeword": 0.03603847675732225
+  },
+  "determining": {
+   "projects_registered": 1101,
+   "projects_wholeword": 1099,
+   "share_registered": 0.00911837754963567,
+   "share_wholeword": 0.009108977398198085
+  },
+  "develop": {
+   "projects_registered": 53314,
+   "projects_wholeword": 24032,
+   "share_registered": 0.7324836841500902,
+   "share_wholeword": 0.3538868787183697
+  },
+  "development": {
+   "projects_registered": 29588,
+   "projects_wholeword": 27309,
+   "share_registered": 0.4107964357659586,
+   "share_wholeword": 0.37667286869886724
+  },
+  "digital": {
+   "projects_registered": 6214,
+   "projects_wholeword": 5852,
+   "share_registered": 0.1352774859267892,
+   "share_wholeword": 0.12706947452040254
+  },
+  "drainage basins": {
+   "projects_registered": 89,
+   "projects_wholeword": 89,
+   "share_registered": 0.0012651346366753277,
+   "share_wholeword": 0.0012651346366753277
+  },
+  "ecosystem": {
+   "projects_registered": 5186,
+   "projects_wholeword": 3376,
+   "share_registered": 0.12156049005053693,
+   "share_wholeword": 0.09098014158002864
+  },
+  "ecosystems": {
+   "projects_registered": 3311,
+   "projects_wholeword": 3310,
+   "share_registered": 0.06227870482387166,
+   "share_wholeword": 0.06222931639085056
+  },
+  "eec": {
+   "projects_registered": 44,
+   "projects_wholeword": 27,
+   "share_registered": 0.0009179776384360006,
+   "share_wholeword": 0.00030546953205327725
+  },
+  "efficiency": {
+   "projects_registered": 7730,
+   "projects_wholeword": 7718,
+   "share_registered": 0.12992568568784402,
+   "share_wholeword": 0.12975328622749316
+  },
+  "energy": {
+   "projects_registered": 14460,
+   "projects_wholeword": 14446,
+   "share_registered": 0.24103879590341007,
+   "share_wholeword": 0.2408308358447889
+  },
+  "energy consumption": {
+   "projects_registered": 1333,
+   "projects_wholeword": 1319,
+   "share_registered": 0.018909120419728538,
+   "share_wholeword": 0.018637609244704728
+  },
+  "energy-efficiency labelling": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "environmental": {
+   "projects_registered": 10670,
+   "projects_wholeword": 9746,
+   "share_registered": 0.17134927555785973,
+   "share_wholeword": 0.15722623813655004
+  },
+  "fallow": {
+   "projects_registered": 3,
+   "projects_wholeword": 2,
+   "share_registered": 2.5433748565313724e-05,
+   "share_wholeword": 2.4050136757531923e-05
+  },
+  "fallow land": {
+   "projects_registered": 2,
+   "projects_wholeword": 2,
+   "share_registered": 2.4050136757531923e-05,
+   "share_wholeword": 2.4050136757531923e-05
+  },
+  "farm accountancy": {
+   "projects_registered": 4,
+   "projects_wholeword": 4,
+   "share_registered": 2.960563169393717e-05,
+   "share_wholeword": 2.960563169393717e-05
+  },
+  "february determining": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "food": {
+   "projects_registered": 4203,
+   "projects_wholeword": 4119,
+   "share_registered": 0.061373132713983175,
+   "share_wholeword": 0.06055508443203562
+  },
+  "fuel": {
+   "projects_registered": 3522,
+   "projects_wholeword": 2331,
+   "share_registered": 0.06439678521964132,
+   "share_wholeword": 0.04504078908723313
+  },
+  "fuels": {
+   "projects_registered": 2234,
+   "projects_wholeword": 2231,
+   "share_registered": 0.03947300863155018,
+   "share_wholeword": 0.03942973655836552
+  },
+  "government": {
+   "projects_registered": 2006,
+   "projects_wholeword": 1054,
+   "share_registered": 0.02758262601656933,
+   "share_wholeword": 0.015175557160801038
+  },
+  "growing": {
+   "projects_registered": 4984,
+   "projects_wholeword": 4972,
+   "share_registered": 0.05394308766621411,
+   "share_wholeword": 0.0537866868876843
+  },
+  "growth": {
+   "projects_registered": 6572,
+   "projects_wholeword": 6555,
+   "share_registered": 0.07131716706662711,
+   "share_wholeword": 0.07112613954650769
+  },
+  "health": {
+   "projects_registered": 12352,
+   "projects_wholeword": 9533,
+   "share_registered": 0.20057871281325207,
+   "share_wholeword": 0.16047659148670285
+  },
+  "however": {
+   "projects_registered": 16455,
+   "projects_wholeword": 16455,
+   "share_registered": 0.14503243908886299,
+   "share_wholeword": 0.14503243908886299
+  },
+  "hydrology": {
+   "projects_registered": 416,
+   "projects_wholeword": 416,
+   "share_registered": 0.005257723836580469,
+   "share_wholeword": 0.005257723836580469
+  },
+  "impact": {
+   "projects_registered": 20041,
+   "projects_wholeword": 16706,
+   "share_registered": 0.3113138817258028,
+   "share_wholeword": 0.2551274009861961
+  },
+  "impacts": {
+   "projects_registered": 4123,
+   "projects_wholeword": 4119,
+   "share_registered": 0.07202718983171315,
+   "share_wholeword": 0.07201866380217786
+  },
+  "incomes agricultural": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "increasing": {
+   "projects_registered": 9301,
+   "projects_wholeword": 6954,
+   "share_registered": 0.12303995263251195,
+   "share_wholeword": 0.09744427254290987
+  },
+  "industrial": {
+   "projects_registered": 9926,
+   "projects_wholeword": 9094,
+   "share_registered": 0.18392928062191874,
+   "share_wholeword": 0.1716542976629043
+  },
+  "industry": {
+   "projects_registered": 11305,
+   "projects_wholeword": 11285,
+   "share_registered": 0.22276352924646464,
+   "share_wholeword": 0.22221445954941757
+  },
+  "information": {
+   "projects_registered": 11562,
+   "projects_wholeword": 11500,
+   "share_registered": 0.1475136559796532,
+   "share_wholeword": 0.14683125564946883
+  },
+  "innovative": {
+   "projects_registered": 17101,
+   "projects_wholeword": 16945,
+   "share_registered": 0.2769272890322526,
+   "share_wholeword": 0.2757211211655984
+  },
+  "integrated": {
+   "projects_registered": 9532,
+   "projects_wholeword": 9530,
+   "share_registered": 0.20074170600220528,
+   "share_wholeword": 0.2007043071361994
+  },
+  "internet": {
+   "projects_registered": 2379,
+   "projects_wholeword": 2374,
+   "share_registered": 0.03936366842894887,
+   "share_wholeword": 0.03934251985483592
+  },
+  "intervention agency": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "irrigation": {
+   "projects_registered": 218,
+   "projects_wholeword": 218,
+   "share_registered": 0.0026593906857209767,
+   "share_wholeword": 0.0026593906857209767
+  },
+  "iva": {
+   "projects_registered": 20,
+   "projects_wholeword": 2,
+   "share_registered": 0.00011338569637618344,
+   "share_wholeword": 1.2230567045190642e-06
+  },
+  "june": {
+   "projects_registered": 114,
+   "projects_wholeword": 114,
+   "share_registered": 0.002154734257202691,
+   "share_wholeword": 0.002154734257202691
+  },
+  "labelling programmes": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.006833524526539e-05,
+   "share_wholeword": 1.006833524526539e-05
+  },
+  "land": {
+   "projects_registered": 4589,
+   "projects_wholeword": 1608,
+   "share_registered": 0.07020285715997164,
+   "share_wholeword": 0.02576676706059146
+  },
+  "land management": {
+   "projects_registered": 96,
+   "projects_wholeword": 96,
+   "share_registered": 0.002068704979867383,
+   "share_wholeword": 0.002068704979867383
+  },
+  "land set": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "landscape": {
+   "projects_registered": 2224,
+   "projects_wholeword": 1857,
+   "share_registered": 0.03346586454801541,
+   "share_wholeword": 0.02851937974981899
+  },
+  "management": {
+   "projects_registered": 11050,
+   "projects_wholeword": 11037,
+   "share_registered": 0.21009268559011549,
+   "share_wholeword": 0.20992905898829037
+  },
+  "management entities": {
+   "projects_registered": 4,
+   "projects_wholeword": 4,
+   "share_registered": 4.123774455845234e-05,
+   "share_wholeword": 4.123774455845234e-05
+  },
+  "market milk": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 3.319632870925733e-05,
+   "share_wholeword": 3.319632870925733e-05
+  },
+  "material": {
+   "projects_registered": 14560,
+   "projects_wholeword": 6659,
+   "share_registered": 0.19256862943775718,
+   "share_wholeword": 0.08711763065961649
+  },
+  "materials agricultural": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 7.27773421961529e-06,
+   "share_wholeword": 7.27773421961529e-06
+  },
+  "may": {
+   "projects_registered": 6915,
+   "projects_wholeword": 6779,
+   "share_registered": 0.06282706961240843,
+   "share_wholeword": 0.061388151715575
+  },
+  "measurement": {
+   "projects_registered": 4173,
+   "projects_wholeword": 1965,
+   "share_registered": 0.04182120411047081,
+   "share_wholeword": 0.021009798352471375
+  },
+  "milk products": {
+   "projects_registered": 6,
+   "projects_wholeword": 6,
+   "share_registered": 6.017589261346789e-05,
+   "share_wholeword": 6.017589261346789e-05
+  },
+  "mining": {
+   "projects_registered": 1020,
+   "projects_wholeword": 1020,
+   "share_registered": 0.01906373065981618,
+   "share_wholeword": 0.01906373065981618
+  },
+  "monitoring": {
+   "projects_registered": 5774,
+   "projects_wholeword": 5768,
+   "share_registered": 0.10377437907936161,
+   "share_wholeword": 0.10352563632281425
+  },
+  "office": {
+   "projects_registered": 646,
+   "projects_wholeword": 377,
+   "share_registered": 0.008867632900933621,
+   "share_wholeword": 0.004910834813460491
+  },
+  "office equipment": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 8.832764889549125e-06,
+   "share_wholeword": 8.832764889549125e-06
+  },
+  "part": {
+   "projects_registered": 33133,
+   "projects_wholeword": 5467,
+   "share_registered": 0.49105102632642,
+   "share_wholeword": 0.0771697211072359
+  },
+  "particular": {
+   "projects_registered": 10640,
+   "projects_wholeword": 6908,
+   "share_registered": 0.11548331947562475,
+   "share_wholeword": 0.0764859177781091
+  },
+  "plant": {
+   "projects_registered": 4420,
+   "projects_wholeword": 3213,
+   "share_registered": 0.06656487581607495,
+   "share_wholeword": 0.05178530158449496
+  },
+  "plants": {
+   "projects_registered": 2452,
+   "projects_wholeword": 2448,
+   "share_registered": 0.0308088104742078,
+   "share_wholeword": 0.03075588747071424
+  },
+  "pollution": {
+   "projects_registered": 1850,
+   "projects_wholeword": 1845,
+   "share_registered": 0.027691578351449787,
+   "share_wholeword": 0.027603819018116368
+  },
+  "power": {
+   "projects_registered": 10616,
+   "projects_wholeword": 7088,
+   "share_registered": 0.16196403982972196,
+   "share_wholeword": 0.11593753456994252
+  },
+  "private stock": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "private storage": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.0541034364528204e-06,
+   "share_wholeword": 1.0541034364528204e-06
+  },
+  "processes": {
+   "projects_registered": 13548,
+   "projects_wholeword": 13532,
+   "share_registered": 0.1764967416080669,
+   "share_wholeword": 0.17615001143292205
+  },
+  "processing": {
+   "projects_registered": 6418,
+   "projects_wholeword": 6415,
+   "share_registered": 0.09210846700405291,
+   "share_wholeword": 0.09206987948945942
+  },
+  "production": {
+   "projects_registered": 10813,
+   "projects_wholeword": 10735,
+   "share_registered": 0.165513168517446,
+   "share_wholeword": 0.16499544499060323
+  },
+  "production raw": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "proteins": {
+   "projects_registered": 4912,
+   "projects_wholeword": 4911,
+   "share_registered": 0.04091626859699765,
+   "share_wholeword": 0.04091596350207774
+  },
+  "raw material": {
+   "projects_registered": 1205,
+   "projects_wholeword": 465,
+   "share_registered": 0.0260598526328436,
+   "share_wholeword": 0.00896971951513747
+  },
+  "raw materials": {
+   "projects_registered": 873,
+   "projects_wholeword": 873,
+   "share_registered": 0.02025728323546346,
+   "share_wholeword": 0.02025728323546346
+  },
+  "regard": {
+   "projects_registered": 3700,
+   "projects_wholeword": 754,
+   "share_registered": 0.04219557569077025,
+   "share_wholeword": 0.007646250234971751
+  },
+  "regards": {
+   "projects_registered": 271,
+   "projects_wholeword": 271,
+   "share_registered": 0.0032984278958675503,
+   "share_wholeword": 0.0032984278958675503
+  },
+  "renewable": {
+   "projects_registered": 3426,
+   "projects_wholeword": 3301,
+   "share_registered": 0.06546318336330537,
+   "share_wholeword": 0.06216639624082468
+  },
+  "renewable energy": {
+   "projects_registered": 2304,
+   "projects_wholeword": 2303,
+   "share_registered": 0.04245704479848918,
+   "share_wholeword": 0.04244386469794891
+  },
+  "research": {
+   "projects_registered": 36663,
+   "projects_wholeword": 34183,
+   "share_registered": 0.4563995500075768,
+   "share_wholeword": 0.43115695690180145
+  },
+  "resources": {
+   "projects_registered": 5812,
+   "projects_wholeword": 5808,
+   "share_registered": 0.10577890729889153,
+   "share_wholeword": 0.10563334726020542
+  },
+  "revision": {
+   "projects_registered": 175,
+   "projects_wholeword": 138,
+   "share_registered": 0.002218442734730874,
+   "share_wholeword": 0.0019031674761761153
+  },
+  "sensors": {
+   "projects_registered": 4975,
+   "projects_wholeword": 4974,
+   "share_registered": 0.07311149294364942,
+   "share_wholeword": 0.07306750416277454
+  },
+  "set aside": {
+   "projects_registered": 6,
+   "projects_wholeword": 6,
+   "share_registered": 5.087572602876939e-05,
+   "share_wholeword": 5.087572602876939e-05
+  },
+  "software": {
+   "projects_registered": 5547,
+   "projects_wholeword": 5542,
+   "share_registered": 0.079615796671812,
+   "share_wholeword": 0.07958072952832933
+  },
+  "soil": {
+   "projects_registered": 1387,
+   "projects_wholeword": 1249,
+   "share_registered": 0.019627519916394855,
+   "share_wholeword": 0.017167767362525437
+  },
+  "standard": {
+   "projects_registered": 7725,
+   "projects_wholeword": 3859,
+   "share_registered": 0.14137538794058188,
+   "share_wholeword": 0.04906059137581978
+  },
+  "standards": {
+   "projects_registered": 2510,
+   "projects_wholeword": 2505,
+   "share_registered": 0.05568219528131022,
+   "share_wholeword": 0.055575513120507264
+  },
+  "storage": {
+   "projects_registered": 3071,
+   "projects_wholeword": 3056,
+   "share_registered": 0.053794529736166004,
+   "share_wholeword": 0.05353729671886263
+  },
+  "supply": {
+   "projects_registered": 3597,
+   "projects_wholeword": 3453,
+   "share_registered": 0.07343129135258568,
+   "share_wholeword": 0.07174047483664953
+  },
+  "sustainable": {
+   "projects_registered": 10536,
+   "projects_wholeword": 10529,
+   "share_registered": 0.21960371052131294,
+   "share_wholeword": 0.21893311390969533
+  },
+  "system": {
+   "projects_registered": 33798,
+   "projects_wholeword": 18805,
+   "share_registered": 0.4989717627579843,
+   "share_wholeword": 0.2793118099000322
+  },
+  "systems": {
+   "projects_registered": 19546,
+   "projects_wholeword": 19531,
+   "share_registered": 0.31039813327102656,
+   "share_wholeword": 0.3101273514650711
+  },
+  "technologies": {
+   "projects_registered": 14159,
+   "projects_wholeword": 14145,
+   "share_registered": 0.2860515319982852,
+   "share_wholeword": 0.2857274689056206
+  },
+  "technology": {
+   "projects_registered": 19156,
+   "projects_wholeword": 19144,
+   "share_registered": 0.30320237956478124,
+   "share_wholeword": 0.3030148887373136
+  },
+  "transport": {
+   "projects_registered": 5738,
+   "projects_wholeword": 4576,
+   "share_registered": 0.08746313473723676,
+   "share_wholeword": 0.07204247596019941
+  },
+  "treatment": {
+   "projects_registered": 8638,
+   "projects_wholeword": 7461,
+   "share_registered": 0.11445782130379764,
+   "share_wholeword": 0.10080786672725893
+  },
+  "treatment processes": {
+   "projects_registered": 877,
+   "projects_wholeword": 877,
+   "share_registered": 0.010144346844156575,
+   "share_wholeword": 0.010144346844156575
+  },
+  "treaty": {
+   "projects_registered": 83,
+   "projects_wholeword": 81,
+   "share_registered": 0.0006406357553455738,
+   "share_wholeword": 0.0006280552517495205
+  },
+  "understanding": {
+   "projects_registered": 17782,
+   "projects_wholeword": 17592,
+   "share_registered": 0.17332970217008178,
+   "share_wholeword": 0.17191491084177504
+  },
+  "wastewater treatment": {
+   "projects_registered": 580,
+   "projects_wholeword": 580,
+   "share_registered": 0.006942732841426945,
+   "share_wholeword": 0.006942732841426945
+  },
+  "water": {
+   "projects_registered": 5109,
+   "projects_wholeword": 4636,
+   "share_registered": 0.0710972776275537,
+   "share_wholeword": 0.06220476051252273
+  },
+  "will": {
+   "projects_registered": 68088,
+   "projects_wholeword": 68007,
+   "share_registered": 0.8979985863647811,
+   "share_wholeword": 0.8972415997646062
+  }
+ },
+ "A2": {
+  "academic institutions": {
+   "projects_registered": 328,
+   "projects_wholeword": 328,
+   "share_registered": 0.007092930968723802,
+   "share_wholeword": 0.007092930968723802
+  },
+  "accession": {
+   "projects_registered": 53,
+   "projects_wholeword": 25,
+   "share_registered": 0.0007685086402508816,
+   "share_wholeword": 0.0002642527754948206
+  },
+  "accountancy data": {
+   "projects_registered": 4,
+   "projects_wholeword": 3,
+   "share_registered": 3.5898201795151994e-05,
+   "share_wholeword": 3.452885503332018e-05
+  },
+  "adapting": {
+   "projects_registered": 467,
+   "projects_wholeword": 467,
+   "share_registered": 0.011794078326810743,
+   "share_wholeword": 0.011794078326810743
+  },
+  "add value": {
+   "projects_registered": 47,
+   "projects_wholeword": 46,
+   "share_registered": 0.0010084118800899305,
+   "share_wholeword": 0.0009865572700992172
+  },
+  "addresses": {
+   "projects_registered": 3216,
+   "projects_wholeword": 3216,
+   "share_registered": 0.06752540567902879,
+   "share_wholeword": 0.06752540567902879
+  },
+  "agreement": {
+   "projects_registered": 753,
+   "projects_wholeword": 474,
+   "share_registered": 0.026314030613354633,
+   "share_wholeword": 0.021107695058076876
+  },
+  "agricultural": {
+   "projects_registered": 1290,
+   "projects_wholeword": 1275,
+   "share_registered": 0.02271259373149207,
+   "share_wholeword": 0.022579279100261553
+  },
+  "agricultural holdings": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "agricultural production": {
+   "projects_registered": 87,
+   "projects_wholeword": 87,
+   "share_registered": 0.0017618491050370945,
+   "share_wholeword": 0.0017618491050370945
+  },
+  "agriculture": {
+   "projects_registered": 1918,
+   "projects_wholeword": 1918,
+   "share_registered": 0.03845776204816694,
+   "share_wholeword": 0.03845776204816694
+  },
+  "agriculture animal": {
+   "projects_registered": 35,
+   "projects_wholeword": 35,
+   "share_registered": 0.0007079502553192351,
+   "share_wholeword": 0.0007079502553192351
+  },
+  "agriculture food": {
+   "projects_registered": 4,
+   "projects_wholeword": 4,
+   "share_registered": 5.071790052399009e-05,
+   "share_wholeword": 5.071790052399009e-05
+  },
+  "agriculture research": {
+   "projects_registered": 2,
+   "projects_wholeword": 2,
+   "share_registered": 2.1899622652335072e-05,
+   "share_wholeword": 2.1899622652335072e-05
+  },
+  "aid system": {
+   "projects_registered": 5,
+   "projects_wholeword": 3,
+   "share_registered": 3.1264053742587384e-05,
+   "share_wholeword": 2.579346237710869e-05
+  },
+  "aims": {
+   "projects_registered": 15857,
+   "projects_wholeword": 15852,
+   "share_registered": 0.2707438835187907,
+   "share_wholeword": 0.2706675425483191
+  },
+  "america": {
+   "projects_registered": 933,
+   "projects_wholeword": 559,
+   "share_registered": 0.011181932296807057,
+   "share_wholeword": 0.007658693587524885
+  },
+  "analysis": {
+   "projects_registered": 11709,
+   "projects_wholeword": 11699,
+   "share_registered": 0.15335585074295974,
+   "share_wholeword": 0.15323627112965038
+  },
+  "analysis mars": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "application": {
+   "projects_registered": 14256,
+   "projects_wholeword": 6165,
+   "share_registered": 0.2356219598644759,
+   "share_wholeword": 0.09956654275693516
+  },
+  "assessment": {
+   "projects_registered": 5070,
+   "projects_wholeword": 4522,
+   "share_registered": 0.11906714115374144,
+   "share_wholeword": 0.10521107857189521
+  },
+  "automated collection": {
+   "projects_registered": 2,
+   "projects_wholeword": 2,
+   "share_registered": 5.258276582793568e-05,
+   "share_wholeword": 5.258276582793568e-05
+  },
+  "available today": {
+   "projects_registered": 60,
+   "projects_wholeword": 60,
+   "share_registered": 0.0010330960235392698,
+   "share_wholeword": 0.0010330960235392698
+  },
+  "biofuels": {
+   "projects_registered": 274,
+   "projects_wholeword": 274,
+   "share_registered": 0.005855503644122972,
+   "share_wholeword": 0.005855503644122972
+  },
+  "biofuels biomass": {
+   "projects_registered": 22,
+   "projects_wholeword": 22,
+   "share_registered": 0.0006810369303047298,
+   "share_wholeword": 0.0006810369303047298
+  },
+  "biomass": {
+   "projects_registered": 890,
+   "projects_wholeword": 879,
+   "share_registered": 0.020247307529001262,
+   "share_wholeword": 0.019960288499111124
+  },
+  "business intelligence": {
+   "projects_registered": 78,
+   "projects_wholeword": 78,
+   "share_registered": 0.0009800019662590627,
+   "share_wholeword": 0.0009800019662590627
+  },
+  "business operation": {
+   "projects_registered": 23,
+   "projects_wholeword": 6,
+   "share_registered": 0.00034923184401820264,
+   "share_wholeword": 8.474503412799745e-05
+  },
+  "carbon": {
+   "projects_registered": 3575,
+   "projects_wholeword": 3371,
+   "share_registered": 0.0651894814881481,
+   "share_wholeword": 0.062258697485680865
+  },
+  "certification": {
+   "projects_registered": 741,
+   "projects_wholeword": 673,
+   "share_registered": 0.021051251479073305,
+   "share_wholeword": 0.019984510485438752
+  },
+  "change": {
+   "projects_registered": 12204,
+   "projects_wholeword": 7736,
+   "share_registered": 0.1969582091449401,
+   "share_wholeword": 0.14201346291883846
+  },
+  "changes": {
+   "projects_registered": 6516,
+   "projects_wholeword": 6512,
+   "share_registered": 0.09367460832216656,
+   "share_wholeword": 0.09358104671950955
+  },
+  "climate": {
+   "projects_registered": 5345,
+   "projects_wholeword": 5270,
+   "share_registered": 0.12181542068909787,
+   "share_wholeword": 0.12030797911229596
+  },
+  "climatic": {
+   "projects_registered": 3087,
+   "projects_wholeword": 3078,
+   "share_registered": 0.06244994857340176,
+   "share_wholeword": 0.06238522743676032
+  },
+  "climatic changes": {
+   "projects_registered": 1832,
+   "projects_wholeword": 1832,
+   "share_registered": 0.03616770397909712,
+   "share_wholeword": 0.03616770397909712
+  },
+  "collection": {
+   "projects_registered": 1771,
+   "projects_wholeword": 1480,
+   "share_registered": 0.03160770469947695,
+   "share_wholeword": 0.0276368334126707
+  },
+  "collection accountancy": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "common": {
+   "projects_registered": 5013,
+   "projects_wholeword": 4136,
+   "share_registered": 0.08763324305353785,
+   "share_wholeword": 0.07753957601628907
+  },
+  "communities": {
+   "projects_registered": 3291,
+   "projects_wholeword": 3287,
+   "share_registered": 0.0766875299471823,
+   "share_wholeword": 0.07663670102869488
+  },
+  "community": {
+   "projects_registered": 4875,
+   "projects_wholeword": 4870,
+   "share_registered": 0.11260991005504142,
+   "share_wholeword": 0.11247062265339818
+  },
+  "community position": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "company law": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "competition policy": {
+   "projects_registered": 13,
+   "projects_wholeword": 13,
+   "share_registered": 0.00011742447610202657,
+   "share_wholeword": 0.00011742447610202657
+  },
+  "conditions": {
+   "projects_registered": 7069,
+   "projects_wholeword": 7065,
+   "share_registered": 0.10830692744964865,
+   "share_wholeword": 0.10826084591719763
+  },
+  "consumption": {
+   "projects_registered": 2784,
+   "projects_wholeword": 2758,
+   "share_registered": 0.048438148396403966,
+   "share_wholeword": 0.04781785809078178
+  },
+  "control": {
+   "projects_registered": 11622,
+   "projects_wholeword": 8460,
+   "share_registered": 0.18651707309208937,
+   "share_wholeword": 0.1386846643077151
+  },
+  "coordination": {
+   "projects_registered": 1407,
+   "projects_wholeword": 1405,
+   "share_registered": 0.039727212507161984,
+   "share_wholeword": 0.039702566248336756
+  },
+  "coordination energy-efficiency": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "croatia accession": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "crop": {
+   "projects_registered": 1292,
+   "projects_wholeword": 869,
+   "share_registered": 0.02070143107690442,
+   "share_wholeword": 0.012828774844037934
+  },
+  "data": {
+   "projects_registered": 18156,
+   "projects_wholeword": 16567,
+   "share_registered": 0.34454515330223495,
+   "share_wholeword": 0.32209825229460554
+  },
+  "data collection": {
+   "projects_registered": 560,
+   "projects_wholeword": 542,
+   "share_registered": 0.010836560831208953,
+   "share_wholeword": 0.010298286883621614
+  },
+  "data mining": {
+   "projects_registered": 234,
+   "projects_wholeword": 234,
+   "share_registered": 0.004473304300912101,
+   "share_wholeword": 0.004473304300912101
+  },
+  "data network": {
+   "projects_registered": 72,
+   "projects_wholeword": 25,
+   "share_registered": 0.003819967735212652,
+   "share_wholeword": 0.00064795623146271
+  },
+  "data pertinent": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.8497085317614653e-05,
+   "share_wholeword": 1.8497085317614653e-05
+  },
+  "data referenced": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 2.9587945812034872e-05,
+   "share_wholeword": 2.9587945812034872e-05
+  },
+  "database": {
+   "projects_registered": 1888,
+   "projects_wholeword": 1084,
+   "share_registered": 0.02947398956944604,
+   "share_wholeword": 0.015677098462859366
+  },
+  "databases": {
+   "projects_registered": 1566,
+   "projects_wholeword": 1566,
+   "share_registered": 0.024789707547276798,
+   "share_wholeword": 0.024789707547276798
+  },
+  "databases data": {
+   "projects_registered": 26,
+   "projects_wholeword": 26,
+   "share_registered": 0.0004834995267887306,
+   "share_wholeword": 0.0004834995267887306
+  },
+  "datasets": {
+   "projects_registered": 1368,
+   "projects_wholeword": 1367,
+   "share_registered": 0.02526668552622564,
+   "share_wholeword": 0.025211445791814387
+  },
+  "demand": {
+   "projects_registered": 5238,
+   "projects_wholeword": 3693,
+   "share_registered": 0.10169785454822233,
+   "share_wholeword": 0.07153527378509678
+  },
+  "demands": {
+   "projects_registered": 1162,
+   "projects_wholeword": 1159,
+   "share_registered": 0.025028136262068987,
+   "share_wholeword": 0.024978835200613968
+  },
+  "detailed": {
+   "projects_registered": 2329,
+   "projects_wholeword": 2324,
+   "share_registered": 0.035021530531924826,
+   "share_wholeword": 0.034993209324204945
+  },
+  "determining": {
+   "projects_registered": 836,
+   "projects_wholeword": 834,
+   "share_registered": 0.00819581458643906,
+   "share_wholeword": 0.008184416466760344
+  },
+  "develop": {
+   "projects_registered": 42138,
+   "projects_wholeword": 18977,
+   "share_registered": 0.7231103706258313,
+   "share_wholeword": 0.3465816963867161
+  },
+  "development": {
+   "projects_registered": 22889,
+   "projects_wholeword": 21115,
+   "share_registered": 0.3980881310814405,
+   "share_wholeword": 0.3627026991060437
+  },
+  "digital": {
+   "projects_registered": 5788,
+   "projects_wholeword": 5434,
+   "share_registered": 0.15694412170500627,
+   "share_wholeword": 0.14713672653629703
+  },
+  "directives": {
+   "projects_registered": 136,
+   "projects_wholeword": 136,
+   "share_registered": 0.002582657058718637,
+   "share_wholeword": 0.002582657058718637
+  },
+  "ecosystem": {
+   "projects_registered": 4542,
+   "projects_wholeword": 3051,
+   "share_registered": 0.13655688813290595,
+   "share_wholeword": 0.10379574330449495
+  },
+  "ecosystems": {
+   "projects_registered": 2711,
+   "projects_wholeword": 2710,
+   "share_registered": 0.06564506831731075,
+   "share_wholeword": 0.0655851825512083
+  },
+  "eec": {
+   "projects_registered": 29,
+   "projects_wholeword": 17,
+   "share_registered": 0.0008606197690315805,
+   "share_wholeword": 0.00017437774411821458
+  },
+  "efficiency": {
+   "projects_registered": 6258,
+   "projects_wholeword": 6250,
+   "share_registered": 0.1300198649837538,
+   "share_wholeword": 0.12987778131196379
+  },
+  "emissions": {
+   "projects_registered": 2675,
+   "projects_wholeword": 2670,
+   "share_registered": 0.06689210228725309,
+   "share_wholeword": 0.06685057715893136
+  },
+  "energy": {
+   "projects_registered": 11819,
+   "projects_wholeword": 11808,
+   "share_registered": 0.24790992659635458,
+   "share_wholeword": 0.24768832346894148
+  },
+  "energy consumption": {
+   "projects_registered": 1056,
+   "projects_wholeword": 1045,
+   "share_registered": 0.017784996660447118,
+   "share_wholeword": 0.01751197091649934
+  },
+  "energy-efficiency labelling": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "environment": {
+   "projects_registered": 16620,
+   "projects_wholeword": 7759,
+   "share_registered": 0.31531392378307516,
+   "share_wholeword": 0.13707714635937676
+  },
+  "environmental": {
+   "projects_registered": 8668,
+   "projects_wholeword": 7923,
+   "share_registered": 0.17531722235567435,
+   "share_wholeword": 0.16105536359449646
+  },
+  "exchange": {
+   "projects_registered": 3217,
+   "projects_wholeword": 2588,
+   "share_registered": 0.05809948796903281,
+   "share_wholeword": 0.0481108421245277
+  },
+  "fallow land": {
+   "projects_registered": 2,
+   "projects_wholeword": 2,
+   "share_registered": 2.9161906472669087e-05,
+   "share_wholeword": 2.9161906472669087e-05
+  },
+  "farm accountancy": {
+   "projects_registered": 4,
+   "projects_wholeword": 4,
+   "share_registered": 3.5898201795151994e-05,
+   "share_wholeword": 3.5898201795151994e-05
+  },
+  "fields free": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "food": {
+   "projects_registered": 3500,
+   "projects_wholeword": 3430,
+   "share_registered": 0.06398646417679323,
+   "share_wholeword": 0.06319841821100079
+  },
+  "free movement": {
+   "projects_registered": 30,
+   "projects_wholeword": 28,
+   "share_registered": 0.00032331902822429825,
+   "share_wholeword": 0.00032164538366182634
+  },
+  "fuels": {
+   "projects_registered": 1885,
+   "projects_wholeword": 1883,
+   "share_registered": 0.04164868259252176,
+   "share_wholeword": 0.04160798910803675
+  },
+  "goods freedom": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "government": {
+   "projects_registered": 1575,
+   "projects_wholeword": 801,
+   "share_registered": 0.02696402003871971,
+   "share_wholeword": 0.014032550249261817
+  },
+  "growing": {
+   "projects_registered": 4109,
+   "projects_wholeword": 4098,
+   "share_registered": 0.05400348727324645,
+   "share_wholeword": 0.05382421500016921
+  },
+  "high": {
+   "projects_registered": 28252,
+   "projects_wholeword": 20118,
+   "share_registered": 0.46761976928845367,
+   "share_wholeword": 0.3446883353304691
+  },
+  "however": {
+   "projects_registered": 13555,
+   "projects_wholeword": 13555,
+   "share_registered": 0.14476805337910664,
+   "share_wholeword": 0.14476805337910664
+  },
+  "impact": {
+   "projects_registered": 16594,
+   "projects_wholeword": 13735,
+   "share_registered": 0.32311811276966956,
+   "share_wholeword": 0.26257873853824903
+  },
+  "impacts": {
+   "projects_registered": 3478,
+   "projects_wholeword": 3474,
+   "share_registered": 0.07647524522093203,
+   "share_wholeword": 0.07646490701460923
+  },
+  "incomes agricultural": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "increasing": {
+   "projects_registered": 7502,
+   "projects_wholeword": 5619,
+   "share_registered": 0.1226861263690665,
+   "share_wholeword": 0.0981162623648797
+  },
+  "industry": {
+   "projects_registered": 9205,
+   "projects_wholeword": 9188,
+   "share_registered": 0.2264678510628131,
+   "share_wholeword": 0.22591460659835105
+  },
+  "information": {
+   "projects_registered": 8614,
+   "projects_wholeword": 8574,
+   "share_registered": 0.13586659744816615,
+   "share_wholeword": 0.13534301272403626
+  },
+  "innovative": {
+   "projects_registered": 14396,
+   "projects_wholeword": 14262,
+   "share_registered": 0.2823598689577523,
+   "share_wholeword": 0.2811516596216826
+  },
+  "intervention agency": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "irrigation": {
+   "projects_registered": 187,
+   "projects_wholeword": 187,
+   "share_registered": 0.0026972159313021784,
+   "share_wholeword": 0.0026972159313021784
+  },
+  "iva": {
+   "projects_registered": 18,
+   "projects_wholeword": 2,
+   "share_registered": 0.0001361572022500521,
+   "share_wholeword": 1.4830129902186888e-06
+  },
+  "july": {
+   "projects_registered": 69,
+   "projects_wholeword": 69,
+   "share_registered": 0.0006933039229074999,
+   "share_wholeword": 0.0006933039229074999
+  },
+  "june": {
+   "projects_registered": 91,
+   "projects_wholeword": 91,
+   "share_registered": 0.002405334916672103,
+   "share_wholeword": 0.002405334916672103
+  },
+  "key": {
+   "projects_registered": 14293,
+   "projects_wholeword": 14104,
+   "share_registered": 0.27036628012907965,
+   "share_wholeword": 0.2686691199086449
+  },
+  "knowledge": {
+   "projects_registered": 13164,
+   "projects_wholeword": 13114,
+   "share_registered": 0.23164448873239965,
+   "share_wholeword": 0.23102442705195866
+  },
+  "labelling": {
+   "projects_registered": 264,
+   "projects_wholeword": 263,
+   "share_registered": 0.0038655016401634313,
+   "share_wholeword": 0.0038640950210310737
+  },
+  "labelling programmes": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.220832354169275e-05,
+   "share_wholeword": 1.220832354169275e-05
+  },
+  "land": {
+   "projects_registered": 3958,
+   "projects_wholeword": 1351,
+   "share_registered": 0.07583121327991287,
+   "share_wholeword": 0.02653688250368652
+  },
+  "land management": {
+   "projects_registered": 78,
+   "projects_wholeword": 78,
+   "share_registered": 0.0021703006637563186,
+   "share_wholeword": 0.0021703006637563186
+  },
+  "land set": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "landscape": {
+   "projects_registered": 1979,
+   "projects_wholeword": 1637,
+   "share_registered": 0.0376622095986036,
+   "share_wholeword": 0.03213164318121278
+  },
+  "landscape ecology": {
+   "projects_registered": 29,
+   "projects_wholeword": 29,
+   "share_registered": 0.0004956430515566238,
+   "share_wholeword": 0.0004956430515566238
+  },
+  "management": {
+   "projects_registered": 8977,
+   "projects_wholeword": 8970,
+   "share_registered": 0.21059005826660795,
+   "share_wholeword": 0.21048107169695085
+  },
+  "management entities": {
+   "projects_registered": 3,
+   "projects_wholeword": 3,
+   "share_registered": 4.846110436143857e-05,
+   "share_wholeword": 4.846110436143857e-05
+  },
+  "material": {
+   "projects_registered": 11597,
+   "projects_wholeword": 5332,
+   "share_registered": 0.19255634687805473,
+   "share_wholeword": 0.08738688323029262
+  },
+  "materials": {
+   "projects_registered": 8630,
+   "projects_wholeword": 8621,
+   "share_registered": 0.14549097372409187,
+   "share_wholeword": 0.14533028381767057
+  },
+  "materials agricultural": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "mining": {
+   "projects_registered": 848,
+   "projects_wholeword": 848,
+   "share_registered": 0.019713068288443585,
+   "share_wholeword": 0.019713068288443585
+  },
+  "mining business": {
+   "projects_registered": 11,
+   "projects_wholeword": 11,
+   "share_registered": 0.00028546818763734906,
+   "share_wholeword": 0.00028546818763734906
+  },
+  "monitoring": {
+   "projects_registered": 4638,
+   "projects_wholeword": 4634,
+   "share_registered": 0.10379205353506817,
+   "share_wholeword": 0.10352006697501269
+  },
+  "movement goods": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "office": {
+   "projects_registered": 524,
+   "projects_wholeword": 301,
+   "share_registered": 0.0084884682092325,
+   "share_wholeword": 0.004403775748897395
+  },
+  "office equipment": {
+   "projects_registered": 1,
+   "projects_wholeword": 1,
+   "share_registered": 1.071013716890566e-05,
+   "share_wholeword": 1.071013716890566e-05
+  },
+  "one": {
+   "projects_registered": 13921,
+   "projects_wholeword": 12973,
+   "share_registered": 0.1950084359221088,
+   "share_wholeword": 0.17890779710995072
+  },
+  "part": {
+   "projects_registered": 25587,
+   "projects_wholeword": 4121,
+   "share_registered": 0.48546492306623606,
+   "share_wholeword": 0.07636816248357853
+  },
+  "particular": {
+   "projects_registered": 7954,
+   "projects_wholeword": 4942,
+   "share_registered": 0.10941589330686796,
+   "share_wholeword": 0.07134408918552564
+  },
+  "plant": {
+   "projects_registered": 3526,
+   "projects_wholeword": 2549,
+   "share_registered": 0.0690256461686614,
+   "share_wholeword": 0.05385133465308819
+  },
+  "policy": {
+   "projects_registered": 6189,
+   "projects_wholeword": 5700,
+   "share_registered": 0.14347550996365177,
+   "share_wholeword": 0.13303416201105597
+  },
+  "processes": {
+   "projects_registered": 10522,
+   "projects_wholeword": 10509,
+   "share_registered": 0.17294171782591378,
+   "share_wholeword": 0.17255437281480457
+  },
+  "processing": {
+   "projects_registered": 4987,
+   "projects_wholeword": 4985,
+   "share_registered": 0.08968191651905269,
+   "share_wholeword": 0.08965362443995377
+  },
+  "production": {
+   "projects_registered": 8747,
+   "projects_wholeword": 8687,
+   "share_registered": 0.16574454208685704,
+   "share_wholeword": 0.16523584356344156
+  },
+  "production raw": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "quality": {
+   "projects_registered": 7283,
+   "projects_wholeword": 7275,
+   "share_registered": 0.14116709356878915,
+   "share_wholeword": 0.14108173929351153
+  },
+  "raw material": {
+   "projects_registered": 1053,
+   "projects_wholeword": 396,
+   "share_registered": 0.028427049046982143,
+   "share_wholeword": 0.009696013197852451
+  },
+  "raw materials": {
+   "projects_registered": 775,
+   "projects_wholeword": 775,
+   "share_registered": 0.022333521324870716,
+   "share_wholeword": 0.022333521324870716
+  },
+  "reason": {
+   "projects_registered": 1864,
+   "projects_wholeword": 669,
+   "share_registered": 0.026431613805784775,
+   "share_wholeword": 0.007857441784100994
+  },
+  "regard": {
+   "projects_registered": 2805,
+   "projects_wholeword": 551,
+   "share_registered": 0.04009234139188637,
+   "share_wholeword": 0.006892942514633505
+  },
+  "regards": {
+   "projects_registered": 194,
+   "projects_wholeword": 194,
+   "share_registered": 0.0029889206654360612,
+   "share_wholeword": 0.0029889206654360612
+  },
+  "research": {
+   "projects_registered": 28140,
+   "projects_wholeword": 26072,
+   "share_registered": 0.4442870895055724,
+   "share_wholeword": 0.4190439293748422
+  },
+  "resources": {
+   "projects_registered": 4585,
+   "projects_wholeword": 4583,
+   "share_registered": 0.10433650128821619,
+   "share_wholeword": 0.10428120228928561
+  },
+  "revision": {
+   "projects_registered": 134,
+   "projects_wholeword": 101,
+   "share_registered": 0.0020462536142734225,
+   "share_wholeword": 0.001743152421647228
+  },
+  "sensing": {
+   "projects_registered": 2407,
+   "projects_wholeword": 2404,
+   "share_registered": 0.04213844519092597,
+   "share_wholeword": 0.04212155539423825
+  },
+  "sensors": {
+   "projects_registered": 4003,
+   "projects_wholeword": 4002,
+   "share_registered": 0.071894030493211,
+   "share_wholeword": 0.0718406920558186
+  },
+  "set": {
+   "projects_registered": 10567,
+   "projects_wholeword": 6197,
+   "share_registered": 0.2006004170421985,
+   "share_wholeword": 0.12536410352462093
+  },
+  "set aside": {
+   "projects_registered": 6,
+   "projects_wholeword": 6,
+   "share_registered": 6.1689177867792e-05,
+   "share_wholeword": 6.1689177867792e-05
+  },
+  "software": {
+   "projects_registered": 4567,
+   "projects_wholeword": 4563,
+   "share_registered": 0.07944669286912315,
+   "share_wholeword": 0.07940581657696381
+  },
+  "soil": {
+   "projects_registered": 1153,
+   "projects_wholeword": 1049,
+   "share_registered": 0.021415596505483945,
+   "share_wholeword": 0.018705526486843864
+  },
+  "standard": {
+   "projects_registered": 6225,
+   "projects_wholeword": 3135,
+   "share_registered": 0.14046287388325368,
+   "share_wholeword": 0.04759814043339192
+  },
+  "standards": {
+   "projects_registered": 1959,
+   "projects_wholeword": 1955,
+   "share_registered": 0.055336909063262725,
+   "share_wholeword": 0.0552440773120122
+  },
+  "storage": {
+   "projects_registered": 2487,
+   "projects_wholeword": 2478,
+   "share_registered": 0.05375520353866557,
+   "share_wholeword": 0.05351693231931975
+  },
+  "sustainable": {
+   "projects_registered": 9194,
+   "projects_wholeword": 9187,
+   "share_registered": 0.2387922068380036,
+   "share_wholeword": 0.2379790773383239
+  },
+  "system": {
+   "projects_registered": 26527,
+   "projects_wholeword": 14704,
+   "share_registered": 0.496377942306959,
+   "share_wholeword": 0.2772152965889638
+  },
+  "systems": {
+   "projects_registered": 15044,
+   "projects_wholeword": 15034,
+   "share_registered": 0.30398165912627995,
+   "share_wholeword": 0.3037734506303565
+  },
+  "taxation": {
+   "projects_registered": 205,
+   "projects_wholeword": 205,
+   "share_registered": 0.0020288705075217997,
+   "share_wholeword": 0.0020288705075217997
+  },
+  "technologies": {
+   "projects_registered": 11412,
+   "projects_wholeword": 11403,
+   "share_registered": 0.28900089915822225,
+   "share_wholeword": 0.28886124771895794
+  },
+  "technology": {
+   "projects_registered": 15573,
+   "projects_wholeword": 15565,
+   "share_registered": 0.30704993516078866,
+   "share_wholeword": 0.30693169740912335
+  },
+  "thereof whereas": {
+   "projects_registered": 0,
+   "projects_wholeword": 0,
+   "share_registered": 0.0,
+   "share_wholeword": 0.0
+  },
+  "time": {
+   "projects_registered": 17419,
+   "projects_wholeword": 14687,
+   "share_registered": 0.26058523797998107,
+   "share_wholeword": 0.2164390985715966
+  },
+  "transport": {
+   "projects_registered": 4438,
+   "projects_wholeword": 3539,
+   "share_registered": 0.08579802816080755,
+   "share_wholeword": 0.07157965222355088
+  },
+  "transport policy": {
+   "projects_registered": 10,
+   "projects_wholeword": 10,
+   "share_registered": 0.00011554488674675406,
+   "share_wholeword": 0.00011554488674675406
+  },
+  "transportation": {
+   "projects_registered": 888,
+   "projects_wholeword": 884,
+   "share_registered": 0.018820772396070166,
+   "share_wholeword": 0.018697033331005357
+  },
+  "treatment": {
+   "projects_registered": 7066,
+   "projects_wholeword": 6084,
+   "share_registered": 0.11084487584999862,
+   "share_wholeword": 0.09733568924264965
+  },
+  "treatment processes": {
+   "projects_registered": 709,
+   "projects_wholeword": 709,
+   "share_registered": 0.00996014944192008,
+   "share_wholeword": 0.00996014944192008
+  },
+  "treaty": {
+   "projects_registered": 55,
+   "projects_wholeword": 54,
+   "share_registered": 0.0004751007697247587,
+   "share_wholeword": 0.00046100868247914986
+  },
+  "wastewater treatment": {
+   "projects_registered": 471,
+   "projects_wholeword": 471,
+   "share_registered": 0.006970083326086062,
+   "share_wholeword": 0.006970083326086062
+  },
+  "water": {
+   "projects_registered": 4140,
+   "projects_wholeword": 3751,
+   "share_registered": 0.07332942906081485,
+   "share_wholeword": 0.06368515904763156
+  },
+  "will": {
+   "projects_registered": 53898,
+   "projects_wholeword": 53829,
+   "share_registered": 0.8934443918025211,
+   "share_wholeword": 0.8929251969992656
+  },
+  "years": {
+   "projects_registered": 7318,
+   "projects_wholeword": 7307,
+   "share_registered": 0.11000464454198387,
+   "share_wholeword": 0.10990678809769794
+  }
+ }
+}
