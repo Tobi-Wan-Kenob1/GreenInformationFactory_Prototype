@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-02T05:57:11+00:00",
+ "retrieved": "2026-12-02T05:59:08+00:00",
  "cases": {
   "A1-1": {
    "case": "A1-1",
@@ -12202,7 +12202,12 @@
      "copyright_years": [
       2025
      ],
-     "last_modified": "Wed, 02 Dec 2026 05:57:14 GMT",
+     "last_modified": "Wed, 02 Dec 2026 05:59:12 GMT",
+     "years_in_text": [
+      2024,
+      2025,
+      2026
+     ],
      "excerpts": []
     },
     {
@@ -12215,7 +12220,14 @@
       2017,
       2025
      ],
-     "last_modified": "Wed, 02 Dec 2026 05:57:16 GMT",
+     "last_modified": "Wed, 02 Dec 2026 05:59:14 GMT",
+     "years_in_text": [
+      2017,
+      2024,
+      2025,
+      2026,
+      2027
+     ],
      "excerpts": []
     }
    ]
@@ -12248,8 +12260,136 @@
      "contentUpdateDate": "2017-05-29 15:04:21"
     }
    ],
-   "nuts2": [],
-   "eurostat": [],
+   "nuts2": [
+    "PT18",
+    "PT1C",
+    "PT1D"
+   ],
+   "eurostat": [
+    {
+     "geo": "PT18",
+     "unit": "thousand persons employed",
+     "series": {}
+    },
+    {
+     "geo": "PT1C",
+     "unit": "thousand persons employed",
+     "series": {
+      "A": {
+       "2000": 54.37,
+       "2001": 56.29,
+       "2002": 58.35,
+       "2003": 60.03,
+       "2004": 58.69,
+       "2005": 58.73,
+       "2006": 59.65,
+       "2007": 58.16,
+       "2008": 57.86,
+       "2009": 56.03,
+       "2010": 50.69,
+       "2011": 49.45,
+       "2012": 49.52,
+       "2013": 46.31,
+       "2014": 46.02,
+       "2015": 45.32,
+       "2016": 45.62,
+       "2017": 46.87,
+       "2018": 47.05,
+       "2019": 45.51,
+       "2020": 47.75,
+       "2021": 49.15,
+       "2022": 51.99,
+       "2023": 55.16
+      },
+      "TOTAL": {
+       "2000": 229.45,
+       "2001": 232.3,
+       "2002": 238.28,
+       "2003": 238.26,
+       "2004": 235.11,
+       "2005": 237.06,
+       "2006": 236.93,
+       "2007": 236.56,
+       "2008": 236.71,
+       "2009": 227.85,
+       "2010": 218.75,
+       "2011": 216.36,
+       "2012": 209.51,
+       "2013": 201.27,
+       "2014": 205.51,
+       "2015": 206.25,
+       "2016": 207.52,
+       "2017": 212.47,
+       "2018": 216.39,
+       "2019": 216.43,
+       "2020": 215.13,
+       "2021": 221.22,
+       "2022": 230.29,
+       "2023": 235.52,
+       "2024": 233.31
+      }
+     }
+    },
+    {
+     "geo": "PT1D",
+     "unit": "thousand persons employed",
+     "series": {
+      "A": {
+       "2000": 129.86,
+       "2001": 130.76,
+       "2002": 128.11,
+       "2003": 124.9,
+       "2004": 111.09,
+       "2005": 101.81,
+       "2006": 102.87,
+       "2007": 103.22,
+       "2008": 103.56,
+       "2009": 101.24,
+       "2010": 94.27,
+       "2011": 86.61,
+       "2012": 84.7,
+       "2013": 74.95,
+       "2014": 67.23,
+       "2015": 60.43,
+       "2016": 54.08,
+       "2017": 53.51,
+       "2018": 47.95,
+       "2019": 39.95,
+       "2020": 37.34,
+       "2021": 37.73,
+       "2022": 32.86,
+       "2023": 33.16
+      },
+      "TOTAL": {
+       "2000": 440.07,
+       "2001": 445.5,
+       "2002": 447.13,
+       "2003": 446.68,
+       "2004": 430.67,
+       "2005": 415.23,
+       "2006": 418.89,
+       "2007": 419.59,
+       "2008": 417.48,
+       "2009": 405.15,
+       "2010": 393.54,
+       "2011": 378.44,
+       "2012": 358.3,
+       "2013": 338.04,
+       "2014": 338.67,
+       "2015": 337.27,
+       "2016": 334.75,
+       "2017": 343.56,
+       "2018": 343.9,
+       "2019": 339.73,
+       "2020": 334.54,
+       "2021": 340.77,
+       "2022": 347.94,
+       "2023": 352.89,
+       "2024": 353.14
+      }
+     }
+    }
+   ],
    "gleif": [
     {
      "query": {
@@ -12269,6 +12409,7 @@
      "description": null,
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [],
      "excerpts": []
     }
    ],
@@ -12312,8 +12453,76 @@
      "contentUpdateDate": "2017-12-11 09:48:09"
     }
    ],
-   "nuts2": [],
-   "eurostat": [],
+   "nuts2": [
+    "NL31",
+    "NL35"
+   ],
+   "eurostat": [
+    {
+     "geo": "NL31",
+     "unit": "thousand persons employed",
+     "series": {}
+    },
+    {
+     "geo": "NL35",
+     "unit": "thousand persons employed",
+     "series": {
+      "A": {
+       "2000": 7.2,
+       "2001": 7.5,
+       "2002": 7.7,
+       "2003": 7.6,
+       "2004": 7.4,
+       "2005": 7.4,
+       "2006": 7.2,
+       "2007": 7.1,
+       "2008": 7.3,
+       "2009": 7.2,
+       "2010": 7,
+       "2011": 6.8,
+       "2012": 7.2,
+       "2013": 6.7,
+       "2014": 7.6,
+       "2015": 6.8,
+       "2016": 6.9,
+       "2017": 6.9,
+       "2018": 6.9,
+       "2019": 7.3,
+       "2020": 6.9,
+       "2021": 6.7,
+       "2022": 7.67,
+       "2023": 7.4
+      },
+      "TOTAL": {
+       "2000": 704.6,
+       "2001": 741.3,
+       "2002": 738.3,
+       "2003": 722.7,
+       "2004": 710.6,
+       "2005": 718.1,
+       "2006": 738.1,
+       "2007": 764.6,
+       "2008": 773.1,
+       "2009": 779.7,
+       "2010": 747.3,
+       "2011": 751.1,
+       "2012": 751.3,
+       "2013": 749.6,
+       "2014": 748.8,
+       "2015": 746.9,
+       "2016": 755.3,
+       "2017": 783.7,
+       "2018": 808.1,
+       "2019": 826.3,
+       "2020": 829.2,
+       "2021": 848.9,
+       "2022": 875.24,
+       "2023": 891.8,
+       "2024": 903.1
+      }
+     }
+    }
+   ],
    "gleif": [
     {
      "query": {
@@ -12333,6 +12542,7 @@
      "description": null,
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [],
      "excerpts": []
     },
     {
@@ -12343,6 +12553,7 @@
      "description": null,
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [],
      "excerpts": []
     },
     {
@@ -12355,6 +12566,14 @@
       2026
      ],
      "last_modified": null,
+     "years_in_text": [
+      2004,
+      2021,
+      2022,
+      2023,
+      2024,
+      2026
+     ],
      "excerpts": [
       "tand (BV) NL 67658407 Bemuurde Weerd Oz 12, 3514 AN Utrecht Follow-up B.V. Boerenverstand Follow-up Company information Status Active KVK number 67658407 VAT Number NL 857114773 B01 Established 01-06-2004 Last balance sheet year 2024 Company size",
       "ty € 988.724 18% € 838.973 36% € 616.016 20% € 514.604 Debts € 751.428 4% € 721.289 -12% € 816.595 448% € 149.068 Other Employees 8 7 4 0 Frequently asked questions What is the KVK number of B.V. Boerenverstand? The KVK number of B.V. Boerenverstand",
@@ -12426,6 +12645,7 @@
       2011
      ],
      "last_modified": null,
+     "years_in_text": [],
      "excerpts": []
     }
    ],
@@ -12533,6 +12753,9 @@
       2026
      ],
      "last_modified": null,
+     "years_in_text": [
+      2026
+     ],
      "excerpts": [
       "or different fields of action. What’s your challenge? Digital transformation In an increasingly interconnected and interactive world, we design solutions by developing and integrating the most suitable technologies required regarding digital proc",
       "sustainable production and consumption models for our society and our planet. View more 74 SME Clients 156 Income 1,512 Employees 10,700 Client companies TALENT We can do so much together Does Research and Technology excite you? Would you like to pa"
@@ -16874,6 +17097,11 @@
      "description": null,
      "copyright_years": [],
      "last_modified": "Wed, 02 Dec 2026 04:21:44 GMT",
+     "years_in_text": [
+      2025,
+      2026,
+      2027
+     ],
      "excerpts": [
       "tiva e Link utili Nucleo di Valutazione Audit della Qualità di Ateneo Opinioni degli studenti sulla didattica (OPIS) Diffusione della Cultura della Qualità Futuro studente Studente Laureato Docente Imprese Personale T. A. https://www.facebook.com"
      ]
@@ -16886,6 +17114,11 @@
      "description": null,
      "copyright_years": [],
      "last_modified": "Wed, 02 Dec 2026 04:22:35 GMT",
+     "years_in_text": [
+      2025,
+      2026,
+      2027
+     ],
      "excerpts": [
       "ents, Schools and Faculties Strategic Planning Organisation Bilancio di genere e Gender Equality Plan Calls Marco Biagi Foundation Unimore Centres Brief History of the University University Museums and Botanical Garden University Library System",
       "ing (OPIS) Dissemination of the Culture of Quality Prospective students Student Graduate Professor Companies University Staff https://www.facebook.com/unimore.it Image https://twitter.com/unimore_univ?lang=it Image https://www.instagram.com/unim",
@@ -17008,6 +17241,13 @@
       2026
      ],
      "last_modified": null,
+     "years_in_text": [
+      2017,
+      2021,
+      2022,
+      2026,
+      2027
+     ],
      "excerpts": []
     }
    ]
@@ -17171,6 +17411,10 @@
      "description": "As a remote radiology specialist, we connect people, technology, and expert knowledge to power better diagnostics and healthier futures.",
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [
+      2004,
+      2026
+     ],
      "excerpts": []
     },
     {
@@ -17325,6 +17569,9 @@
       2024
      ],
      "last_modified": "Tue, 09 Jan 2024 15:31:56 GMT",
+     "years_in_text": [
+      2024
+     ],
      "excerpts": [
       "en Inventur Forsteinrichtung Pia HochprÃ¤zises GPS integriert in FwMobile Aktuelles Firmeninfo Partnerfirmen Referenzen Mitarbeiter Impressum / Kontakt Datenschutz SoftwarelÃ¶sungen fÃ¼r die Holz- und Forstwirtschaft Â·Â·Â· Erfassung und Visualisierun",
       "Stichproben Inventur Forsteinrichtung Pia HochprÃ¤zises GPS integriert in FwMobile Firmeninfo Partnerfirmen Referenzen Mitarbeiter Impressum / Kontakt Datenschutz forst ware Informationssysteme GmbH Von-Lassbergstrasse 35 D-88709 Meersburg Tel.: +49"
@@ -17340,6 +17587,9 @@
       2024
      ],
      "last_modified": "Tue, 09 Jan 2024 15:31:56 GMT",
+     "years_in_text": [
+      2024
+     ],
      "excerpts": [
       "en Inventur Forsteinrichtung Pia HochprÃ¤zises GPS integriert in FwMobile Aktuelles Firmeninfo Partnerfirmen Referenzen Mitarbeiter Impressum / Kontakt Datenschutz SoftwarelÃ¶sungen fÃ¼r die Holz- und Forstwirtschaft Â·Â·Â· Erfassung und Visualisierun",
       "Stichproben Inventur Forsteinrichtung Pia HochprÃ¤zises GPS integriert in FwMobile Firmeninfo Partnerfirmen Referenzen Mitarbeiter Impressum / Kontakt Datenschutz forst ware Informationssysteme GmbH Von-Lassbergstrasse 35 D-88709 Meersburg Tel.: +49"
@@ -18048,6 +18298,10 @@
      "description": null,
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [
+      2024,
+      2026
+     ],
      "excerpts": []
     },
     {
@@ -18058,18 +18312,2944 @@
      "description": null,
      "copyright_years": [],
      "last_modified": null,
+     "years_in_text": [
+      2026
+     ],
      "excerpts": [
-      "n and management RES-MAB / Empowering change / Embracing Resilience LIFE GoProFor MED / Improvement of the conservation status of forest habitats in the Mediterranean Biogeographical Region applying restoration and conservation techniques and Clo"
+      "forestal per a la prevenció de grans incendis forestals a Catalunya LIFE GoProFor MED / Improvement of the conservation status of forest habitats in the Mediterranean Biogeographical Region applying restoration and conservation techniques and Clo"
      ]
     }
    ]
   }
  },
+ "projects": {
+  "fp7:286807": {
+   "acronym": "EFFIDRIP",
+   "title": "Enabling next generation commercial service-oriented, automatic irrigation management systems for high efficient use of water, fertilizers and energy in drip irrigated tree crops",
+   "startDate": "2012-01-01",
+   "endDate": "2014-12-31",
+   "status": "CLOSED",
+   "topics": "SME-2011-2"
+  },
+  "fp7:312185": {
+   "acronym": "FOODMETRES",
+   "title": "Food Planning and Innovation for Sustainable Metropolitan Regions",
+   "startDate": "2012-10-01",
+   "endDate": "2015-09-30",
+   "status": "CLOSED",
+   "topics": "KBBE.2012.1.4-06"
+  },
+  "fp7:260111": {
+   "acronym": "KAP",
+   "title": "Knowledge, Awareness and Prediction of Man, Machine, Material and Method in Manufacturing",
+   "startDate": "2010-09-01",
+   "endDate": "2013-12-31",
+   "status": "CLOSED",
+   "topics": "FoF.ICT.2010.10.1"
+  },
+  "fp7:600074": {
+   "acronym": "NRG4CAST",
+   "title": "Energy Forecasting",
+   "startDate": "2012-12-01",
+   "endDate": "2015-11-30",
+   "status": "CLOSED",
+   "topics": "EEB-ICT-2011.6.5"
+  },
+  "fp7:282882": {
+   "acronym": "EcoWater",
+   "title": "Meso-level eco-efficiency indicators to assess technologies and their uptake in water use sectors",
+   "startDate": "2011-11-01",
+   "endDate": "2014-12-31",
+   "status": "CLOSED",
+   "topics": "ENV.2011.3.1.9-2"
+  },
+  "h2020:643706": {
+   "acronym": "PD_manager",
+   "title": "mhealth platform for Parkinson’s disease management",
+   "startDate": "2015-01-01",
+   "endDate": "2018-03-31",
+   "status": "CLOSED",
+   "topics": "PHC-26-2014"
+  },
+  "h2020:646457": {
+   "acronym": "SECURECHAIN",
+   "title": "Securing future-proof environmentally compatible bioenergy chains",
+   "startDate": "2015-04-01",
+   "endDate": "2018-07-31",
+   "status": "CLOSED",
+   "topics": "LCE-14-2014"
+  },
+  "h2020:690797": {
+   "acronym": "AEOLIX",
+   "title": "Architecture for EurOpean Logistics Information eXchange",
+   "startDate": "2016-09-01",
+   "endDate": "2019-08-31",
+   "status": "CLOSED",
+   "topics": "MG-6.3-2015"
+  },
+  "h2020:727883": {
+   "acronym": "Forwarder2020",
+   "title": "Smart Forwarder for sustainable and efficient forest operation and management",
+   "startDate": "2016-10-01",
+   "endDate": "2019-09-30",
+   "status": "CLOSED",
+   "topics": "BB-04-2016"
+  },
+  "he:101069644": {
+   "acronym": "LiCORNE",
+   "title": "Lithium recovery and battery-grade materials production from European resources",
+   "startDate": "2022-10-01",
+   "endDate": "2027-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D2-01-01"
+  },
+  "he:101057844": {
+   "acronym": "ENVIROMED",
+   "title": "Next generation toolbox for greener pharmaceuticals design & manufacturing towards reduced environmental impact",
+   "startDate": "2022-06-01",
+   "endDate": "2025-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-HLTH-2021-IND-07-01"
+  },
+  "he:101058079": {
+   "acronym": "L2D2",
+   "title": "Laser digital transfer of 2D materials enabled photonics: from the lab 2 the fab",
+   "startDate": "2022-10-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2021-TRANSITIONOPEN-01"
+  },
+  "he:101058279": {
+   "acronym": "SIMPLI-DEMO",
+   "title": "Demonstration of Sonication and Microwave Processing of Essential Chemicals",
+   "startDate": "2022-10-01",
+   "endDate": "2026-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-09"
+  },
+  "he:101058245": {
+   "acronym": "IRISS",
+   "title": "The InteRnatIonal ecosystem for accelerating the transition to Safe-and-Sustainable-by-design materials, products and processes",
+   "startDate": "2022-06-01",
+   "endDate": "2025-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-08"
+  },
+  "he:101058426": {
+   "acronym": "SYMSITES",
+   "title": "Industrial Urban symbiosis and its social, economic and environmental impact on different European regions",
+   "startDate": "2022-06-01",
+   "endDate": "2026-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-TWIN-TRANSITION-01-14"
+  },
+  "he:101058877": {
+   "acronym": "SRMS",
+   "title": "Investigation of mechanical properties, reversing energy absorption, ultrasound monitoring and identification of progressive failure behavior of 4D printed meta structures",
+   "startDate": "2022-09-01",
+   "endDate": "2025-01-31",
+   "status": "TERMINATED",
+   "topics": "HORIZON-MSCA-2021-PF-01-01"
+  },
+  "he:101058696": {
+   "acronym": "HEPHAESTUS",
+   "title": "Heavy and Extractive industry wastes PHAsing out through ESG Tailings Upcycling Synergy",
+   "startDate": "2022-06-01",
+   "endDate": "2027-07-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-TWIN-TRANSITION-01-20"
+  },
+  "he:101056781": {
+   "acronym": "SCAPE",
+   "title": "Switching-Cell-Array-based Power Electronics conversion for future electric vehicles",
+   "startDate": "2022-07-01",
+   "endDate": "2027-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D5-01-02"
+  },
+  "he:101056831": {
+   "acronym": "NH3CRAFT",
+   "title": "Safe and efficient storage of ammonia within ships",
+   "startDate": "2022-06-01",
+   "endDate": "2025-05-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-CL5-2021-D5-01-07"
+  },
+  "he:101061141": {
+   "acronym": "MARIE",
+   "title": "My Awesome Research Is for Everyone!",
+   "startDate": "2022-04-01",
+   "endDate": "2024-01-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-MSCA-2022-CITIZENS-01-01"
+  },
+  "he:101064988": {
+   "acronym": "SINFONICA",
+   "title": "Social INnovation to FOster iNclusIve Cooperative, connected and Automated mobility",
+   "startDate": "2022-09-01",
+   "endDate": "2025-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D6-01-05"
+  },
+  "he:101070155": {
+   "acronym": "XR4Human",
+   "title": "The Equitable, Inclusive, and Human-Centered XR Project",
+   "startDate": "2022-11-01",
+   "endDate": "2025-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-HUMAN-01-28"
+  },
+  "he:101069658": {
+   "acronym": "DigiBUILD",
+   "title": "High-Quality Data-Driven Services for a Digital Built Environment towards a Climate-Neutral Building Stock",
+   "startDate": "2022-06-01",
+   "endDate": "2025-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D4-01-03"
+  },
+  "he:101070351": {
+   "acronym": "SERMAS",
+   "title": "Socially-acceptable Extended Reality Models and Systems",
+   "startDate": "2022-10-01",
+   "endDate": "2025-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-HUMAN-01-13"
+  },
+  "he:101069937": {
+   "acronym": "HS4U",
+   "title": "Healthy Ship 4U",
+   "startDate": "2022-09-01",
+   "endDate": "2025-08-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-CL5-2021-D6-01-12"
+  },
+  "he:101046946": {
+   "acronym": "RESORB",
+   "title": "On-Demand Bioresorbable OptoElectronic System for In-Vivo and In-Situ Monitoring of Chemotherapeutic Drugs",
+   "startDate": "2022-04-01",
+   "endDate": "2025-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2021-PATHFINDEROPEN-01-01"
+  },
+  "he:101058089": {
+   "acronym": "EuReComp",
+   "title": "European recycling and circularity in large composite components",
+   "startDate": "2022-04-01",
+   "endDate": "2026-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-01"
+  },
+  "he:101058450": {
+   "acronym": "MOZART",
+   "title": "METAL MATRIX NANO-COMPOSITE COATINGS UTILIZATION AS ALTERNATIVE TO HARD CHROMIUM",
+   "startDate": "2022-06-01",
+   "endDate": "2026-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-12"
+  },
+  "he:101064443": {
+   "acronym": "COSMOS",
+   "title": "Curved Optoelectronic System to Monitor Ocular Signals",
+   "startDate": "2022-09-01",
+   "endDate": "2024-08-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-MSCA-2021-PF-01-01"
+  },
+  "he:101069941": {
+   "acronym": "PLOTO",
+   "title": "Deployment and Assessment of Predictive modelling, environmentally sustainable and emerging digital technologies and tools for improving the resilience of IWW against Climate change and other extremes",
+   "startDate": "2022-09-01",
+   "endDate": "2026-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D6-01-09"
+  },
+  "he:101070487": {
+   "acronym": "NEPHELE",
+   "title": "A LIGHTWEIGHT SOFTWARE STACK AND SYNERGETIC META-ORCHESTRATION FRAMEWORK FOR THE NEXT GENERATION COMPUTE CONTINUUM",
+   "startDate": "2022-09-01",
+   "endDate": "2025-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-DATA-01-05"
+  },
+  "he:101079119": {
+   "acronym": "PRIMESOFT",
+   "title": "Development of innovative priming technologies safeguarding yield security in soft fruit crops through a cutting-edge technological approach",
+   "startDate": "2022-11-01",
+   "endDate": "2025-10-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-WIDERA-2021-ACCESS-03-01"
+  },
+  "he:101079398": {
+   "acronym": "NEPTUN",
+   "title": "New approach to innovative technologies in manufacturing",
+   "startDate": "2022-11-01",
+   "endDate": "2025-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2021-ACCESS-03-01"
+  },
+  "he:101058409": {
+   "acronym": "OPeraTIC",
+   "title": "Boosting the adoption of Ultrashort Pulsed Laser large scale structuring with an agile, dexterous and efficient manufacturing platform",
+   "startDate": "2022-10-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-TWIN-TRANSITION-01-03"
+  },
+  "he:101056732": {
+   "acronym": "NEXTAIR",
+   "title": "NEXTAIR - multi-disciplinary digital - enablers for NEXT-generation AIRcraft design and operations",
+   "startDate": "2022-09-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D5-01-06"
+  },
+  "he:101042625": {
+   "acronym": "UnaWireD",
+   "title": "Anosognosia and delusions in the diseased brain",
+   "startDate": "2022-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "ERC-2021-STG"
+  },
+  "he:101066322": {
+   "acronym": "WeWriTe",
+   "title": "What is a well written text? Holistic and analytic assessment of text quality in L1 and L2 Italian",
+   "startDate": "2023-02-01",
+   "endDate": "2028-01-31",
+   "status": "TERMINATED",
+   "topics": "HORIZON-MSCA-2021-PF-01-01"
+  },
+  "he:101077049": {
+   "acronym": "CONDUCTOR",
+   "title": "Fleet and traffic management systems for conducting future cooperative mobility",
+   "startDate": "2022-11-01",
+   "endDate": "2025-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-01-04"
+  },
+  "he:101076963": {
+   "acronym": "PHOEBE",
+   "title": "Predictive ApproacHes fOr SafEr UrBan Environments",
+   "startDate": "2022-11-01",
+   "endDate": "2026-07-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-01-06"
+  },
+  "he:101069831": {
+   "acronym": "ENERSHARE",
+   "title": "European commoN EneRgy dataSpace framework enabling  data sHaring-driven Across- and beyond- eneRgy sErvices",
+   "startDate": "2022-07-01",
+   "endDate": "2025-06-30",
+   "status": "CLOSED",
+   "topics": "HORIZON-CL5-2021-D3-01-01"
+  },
+  "he:101073238": {
+   "acronym": "REGENERATE-IT",
+   "title": "Learning from animals how to regenerate: multidisciplinary training programme in regenerative biology",
+   "startDate": "2023-03-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-DN-01-01"
+  },
+  "he:101072851": {
+   "acronym": "MFLOPS",
+   "title": "Multiphase Flow Optimisation Strategies with Industrial Applications",
+   "startDate": "2023-01-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-DN-01-01"
+  },
+  "he:101070908": {
+   "acronym": "CROSSBRAIN",
+   "title": "Distributed and federated cross-modality actuation through advanced nanomaterials and neuromorphic learning",
+   "startDate": "2022-11-01",
+   "endDate": "2027-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2021-PATHFINDERCHALLENGES-01-02"
+  },
+  "he:101059498": {
+   "acronym": "eco2adapt",
+   "title": "Ecosystem-based Adaptation and Changemaking to Shape, Protect and Maintain the Resilience of Tomorrow’s Forests",
+   "startDate": "2022-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2021-CLIMATE-01-10"
+  },
+  "he:101058587": {
+   "acronym": "irecs",
+   "title": "improving Research Ethics Expertise and Competences to Ensure Reliability and Trust in Science",
+   "startDate": "2022-10-01",
+   "endDate": "2025-12-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-WIDERA-2021-ERA-01-91"
+  },
+  "he:101057253": {
+   "acronym": "POIESIS",
+   "title": "Probing the impact of integrity and integration on societal trust in science",
+   "startDate": "2022-09-01",
+   "endDate": "2025-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2021-ERA-01-44"
+  },
+  "he:101056801": {
+   "acronym": "ZHENIT",
+   "title": "Zero waste Heat vessel towards relevant ENergy savings also thanks to IT technologies",
+   "startDate": "2022-06-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D5-01-10"
+  },
+  "he:101079125": {
+   "acronym": "TWEET-IE",
+   "title": "Twin Wind tunnels for Energy and the EnvironmenT - Innovations and Excellence",
+   "startDate": "2022-11-01",
+   "endDate": "2025-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2021-ACCESS-03-01"
+  },
+  "he:101076983": {
+   "acronym": "OCEAN",
+   "title": "Operator-Centered Enhancement of Awareness in Navigation",
+   "startDate": "2022-10-01",
+   "endDate": "2025-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-01-08"
+  },
+  "he:101072578": {
+   "acronym": "BLESSED",
+   "title": "Bridging Models at Different Scales To Design New Generation Fuel Cells for Electrified Mobility",
+   "startDate": "2023-02-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-DN-01-01"
+  },
+  "he:101059824": {
+   "acronym": "VALPRO Path",
+   "title": "new VALue landscapes for plant PROtein Pathways",
+   "startDate": "2022-09-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2021-FARM2FORK-01-02"
+  },
+  "he:101056306": {
+   "acronym": "IAM COMPACT",
+   "title": "Expanding Integrated Assessment Modelling: Comprehensive and Comprehensible Science for Sustainable, Co-Created Climate Action",
+   "startDate": "2022-09-01",
+   "endDate": "2025-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D1-01-04"
+  },
+  "he:101080029": {
+   "acronym": "FORTESIE",
+   "title": "CBDC powered Smart PerFORrmance contracTs for Efficiency, Sustainable, Inclusive, Energy use",
+   "startDate": "2022-09-01",
+   "endDate": "2026-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D4-02-01"
+  },
+  "he:101058670": {
+   "acronym": "PRecycling",
+   "title": "Plastics Recycling from and for home appliances, toys and textile",
+   "startDate": "2022-04-01",
+   "endDate": "2026-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-10"
+  },
+  "he:101060874": {
+   "acronym": "Water4All",
+   "title": "Water4All – Water Security for the Planet",
+   "startDate": "2022-06-01",
+   "endDate": "2031-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2021-CLIMATE-01-02"
+  },
+  "he:101060645": {
+   "acronym": "BEATLES",
+   "title": "Co-creating Behavioural Change Towards Climate-Smart Food Systems",
+   "startDate": "2022-07-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2021-FARM2FORK-01-08"
+  },
+  "he:101070617": {
+   "acronym": "ELSA",
+   "title": "European Lighthouse on Secure and Safe AI",
+   "startDate": "2022-09-01",
+   "endDate": "2026-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-HUMAN-01-03"
+  },
+  "he:101069764": {
+   "acronym": "HEALTHY SAILING",
+   "title": "Prevention, mitigation, management of infectious diseases on cruise ships and passenger ferries",
+   "startDate": "2022-09-01",
+   "endDate": "2026-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D6-01-12"
+  },
+  "he:101079951": {
+   "acronym": "REHOUSE",
+   "title": "Renovation packagEs for HOlistic improvement of EU’s bUildingS Efficiency, maximizing RES generation and cost-effectiveness",
+   "startDate": "2022-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D4-02-02"
+  },
+  "he:101058174": {
+   "acronym": "TRINEFLEX",
+   "title": "Transformation of energy intensive process industries through integration of energy, process, and feedstock flexibility",
+   "startDate": "2022-09-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-TWIN-TRANSITION-01-21"
+  },
+  "he:101065747": {
+   "acronym": "FiRe2C",
+   "title": "Full-field experimental and numerical investigation of novel fire resistant fibre reinforced concrete for tunnel lining",
+   "startDate": "2022-10-01",
+   "endDate": "2024-09-30",
+   "status": "CLOSED",
+   "topics": "HORIZON-MSCA-2021-PF-01-01"
+  },
+  "he:101082224": {
+   "acronym": "DEFINITE-CCRI",
+   "title": "Deal Engine, with finance, investment and technical expertise for the Circular Cities and Regions Initiative",
+   "startDate": "2022-11-01",
+   "endDate": "2025-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-CIRCBIO-01-01"
+  },
+  "he:101069740": {
+   "acronym": "DECAGONE",
+   "title": "DEmonstrator of industrial CArbon-free power Generation from Orc-based waste-heat-to-Energy systems",
+   "startDate": "2022-06-01",
+   "endDate": "2026-05-31",
+   "status": "TERMINATED",
+   "topics": "HORIZON-CL5-2021-D4-01-05"
+  },
+  "he:101068156": {
+   "acronym": "BLISS",
+   "title": "Beta-Lactamase Inhibitors Synthesised through in Situ click chemistry",
+   "startDate": "2022-10-16",
+   "endDate": "2024-10-15",
+   "status": "CLOSED",
+   "topics": "HORIZON-MSCA-2021-PF-01-01"
+  },
+  "he:101086261": {
+   "acronym": "FEEDACTIV",
+   "title": "Development of functional fish feed based on bioactive compounds of marine and herbal origin.",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-SE-01-01"
+  },
+  "he:101081788": {
+   "acronym": "EUFORE",
+   "title": "European FOREST Research and Innovation Ecosystem",
+   "startDate": "2022-11-01",
+   "endDate": "2026-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-CIRCBIO-01-06"
+  },
+  "he:101081807": {
+   "acronym": "UPWATER",
+   "title": "Understanding groundwater Pollution to protect and enhance WATERquality",
+   "startDate": "2022-11-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-ZEROPOLLUTION-01-01"
+  },
+  "he:101083748": {
+   "acronym": "HERMES",
+   "title": "Highly Efficient Super Critical ZERO eMission Energy System",
+   "startDate": "2022-11-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D3-03-02"
+  },
+  "he:101084265": {
+   "acronym": "WATSON",
+   "title": "A holistic frameWork with Anticounterfeit and inTelligence-based technologieS that will assist food chain stakehOlders in rapidly identifying and preveNting the spread of fraudulent practices.",
+   "startDate": "2023-03-01",
+   "endDate": "2026-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-FARM2FORK-01-11"
+  },
+  "he:101082035": {
+   "acronym": "ToDrinQ",
+   "title": "TOolkit for aDaptable, Resilient INstallations securing high Quality drinking water",
+   "startDate": "2022-12-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-ZEROPOLLUTION-01-04"
+  },
+  "he:101086386": {
+   "acronym": "EO-PERSIST",
+   "title": "A CLOUD-BASED REMOTE SENSING DATA SYSTEM FOR PROMOTING RESEARCH AND SOCIOECONOMIC STUDIES IN ARCTIC ENVIRONMENTS",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-SE-01-01"
+  },
+  "he:101084066": {
+   "acronym": "CarbonNeutralLNG",
+   "title": "Truly Carbon Neutral electricity enhanced Synthesis of Liquefied Natural Gas (LNG) from biomass",
+   "startDate": "2022-11-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D3-03-03"
+  },
+  "he:101084220": {
+   "acronym": "COEVOLVERS",
+   "title": "Coevolutionary approach to unlock the transformative potential of nature-based solutions for more inclusive and resilient communities",
+   "startDate": "2022-11-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-COMMUNITIES-01-05"
+  },
+  "he:101086600": {
+   "acronym": "ResAlliance",
+   "title": "Landscape resilience knowledge alliance for agriculture and forestry in the Mediterranean basin",
+   "startDate": "2022-12-01",
+   "endDate": "2025-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-GOVERNANCE-01-12"
+  },
+  "he:101084405": {
+   "acronym": "CRONUS",
+   "title": "Capture and Reuse Of biogenic gases for Negative-emission - sustainable biofUelS",
+   "startDate": "2022-12-01",
+   "endDate": "2026-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D3-03-09"
+  },
+  "he:101052200": {
+   "acronym": "EUROfusion",
+   "title": "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium",
+   "startDate": "2021-01-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "EURATOM-2021-ADHOC-IBA"
+  },
+  "he:101086416": {
+   "acronym": "FIRE-ADAPT",
+   "title": "The Role of Integrated Fire Management on Climate Change Adaptation for Ecosystem Services in Tropical and Subtropical Regions",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2021-SE-01-01"
+  },
+  "he:101091780": {
+   "acronym": "DaCapo",
+   "title": "Digital assets and tools for Circular value chains and manufacturing products",
+   "startDate": "2023-01-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-TWIN-TRANSITION-01-07"
+  },
+  "he:101092211": {
+   "acronym": "CoBRAIN",
+   "title": "Integrated Computational-Experimental material Engineering of Thermal Spray coatings",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-19"
+  },
+  "he:101091801": {
+   "acronym": "DigInTraCE",
+   "title": "A Digital value chain Integration Traceability framework for process industries for Circularity and low Emissions by waste reduction and use of secondary raw materials",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-01"
+  },
+  "he:101091783": {
+   "acronym": "MARS",
+   "title": "Manufacturing Architecture for Resilience and Sustainability",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-TWIN-TRANSITION-01-03"
+  },
+  "he:101091496": {
+   "acronym": "DiMAT",
+   "title": "Digital Modelling and Simulation for Design, Processing and Manufacturing of Advanced Materials",
+   "startDate": "2023-01-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-25"
+  },
+  "he:101091936": {
+   "acronym": "HAlMan",
+   "title": "Sustainable Hydrogen and Aluminothermic Reduction Process for Manganese, its alloys and Critical Raw Materials Production",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-07"
+  },
+  "he:101082575": {
+   "acronym": "BUILDSPACE",
+   "title": "Enabling Innovative Space-driven Services for Energy Efficient Buildings and Climate Resilient Cities",
+   "startDate": "2023-02-01",
+   "endDate": "2026-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EUSPA-2021-SPACE-02-51"
+  },
+  "he:101092347": {
+   "acronym": "Convert2Green",
+   "title": "Converting Facilities Network for accelerating uptake of climate neutral materials in innovative products",
+   "startDate": "2023-01-01",
+   "endDate": "2026-03-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-20"
+  },
+  "he:101093964": {
+   "acronym": "REMEDIES",
+   "title": "Co-creating strong uptake of REMEDIES for the future of our oceans through deploying plastic litter valorisation and prevention pathways",
+   "startDate": "2022-12-15",
+   "endDate": "2026-12-14",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2021-OCEAN-03-01"
+  },
+  "he:101093150": {
+   "acronym": "LIBRA",
+   "title": "LIGHT BASED MULTISENSING DEVICE FOR SCREENING OF PATHOGENS AND NUTRIENTS IN BIOREACTORS",
+   "startDate": "2023-01-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-DIGITAL-EMERGING-01-03"
+  },
+  "he:101092365": {
+   "acronym": "NETHELIX",
+   "title": "Intelligent digital toolbox towards more sustainable and safer extraction of mineral resources",
+   "startDate": "2023-01-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-06"
+  },
+  "he:101096658": {
+   "acronym": "A-IQ Ready",
+   "title": "Artificial Intelligence using Quantum measured Information for realtime distributed systems at the edge",
+   "startDate": "2023-01-01",
+   "endDate": "2026-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-KDT-JU-2021-2-RIA"
+  },
+  "he:101091906": {
+   "acronym": "SUSPENS",
+   "title": "Sustainable structural sandwiches and hollow composites parts for automotive, boat and aerospace markets",
+   "startDate": "2023-01-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-11"
+  },
+  "he:101091774": {
+   "acronym": "MatEl",
+   "title": "PZT and Graphene MATerials innovations for advanced opto-Electronic applications in AR and biosensing",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-10"
+  },
+  "he:101101517": {
+   "acronym": "H2REF-DEMO",
+   "title": "Hydraulic compression for high capacity hydrogen refuelling station Demonstration",
+   "startDate": "2023-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2022-02-08"
+  },
+  "he:101096437": {
+   "acronym": "Blades2Build",
+   "title": "RECYCLE, REPURPOSE AND REUSE END-OF-LIFE WIND BLADE COMPOSITES – A COUPLED PRE- AND CO-PROCESSING DEMONSTRATION PLANT",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-01-02"
+  },
+  "he:101096787": {
+   "acronym": "i-STENTORE",
+   "title": "innovative Energy Storage TEchnologies TOwards increased Renewables integration and Efficient Operation",
+   "startDate": "2023-01-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-01-11"
+  },
+  "he:101096673": {
+   "acronym": "Orcelle",
+   "title": "Wind as main propulsion by ORCELLE",
+   "startDate": "2023-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D5-01-03"
+  },
+  "he:101096068": {
+   "acronym": "RETROFIT55",
+   "title": "RETROFIT SOLUTIONS TO ACHIEVE 55% GHG REDUCTION BY 2030",
+   "startDate": "2023-01-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D5-01-04"
+  },
+  "he:101095253": {
+   "acronym": "THETIDA",
+   "title": "Technologies and methods for improved resilience and sustainable preservation of underwater and coastal cultural heritage to cope with climate change, natural hazards and environmental pollution",
+   "startDate": "2023-05-01",
+   "endDate": "2026-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL2-2022-HERITAGE-01-08"
+  },
+  "he:101093374": {
+   "acronym": "MaX",
+   "title": "MAterials design at the eXascale",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EUROHPC-JU-2021-COE-01-01"
+  },
+  "he:101094818": {
+   "acronym": "TRIQUETRA",
+   "title": "Toolbox for assessing and mitigating Climate Change risks and natural hazards threatening cultural heritage",
+   "startDate": "2023-01-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL2-2022-HERITAGE-01-08"
+  },
+  "he:101094287": {
+   "acronym": "BIOINDUSTRY 4.0",
+   "title": "RI services to promote deep digitalization of Industrial Biotechnology - towards smart biomanufacturing",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-INFRA-2022-TECH-01-01"
+  },
+  "he:101058422": {
+   "acronym": "SUPREME",
+   "title": "SUstainable nanoPaRticles Enabled antiMicrobial surfacE coatings",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2021-RESILIENCE-01-20"
+  },
+  "he:101056723": {
+   "acronym": "SHIP-AH2OY",
+   "title": "Development and demonstration of zero-emission propulsion technology on board ships using green hydrogen from liquid organic hydrogen carrier in combination with fuel cells at MW-scale",
+   "startDate": "2023-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2021-D5-01-08"
+  },
+  "he:101095882": {
+   "acronym": "EBRT2030",
+   "title": "European Bus Rapid Transit of 2030: electrified, automated, connected",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D5-01-10"
+  },
+  "he:101096923": {
+   "acronym": "SEAMLESS",
+   "title": "Safe, Efficient and Autonomous: Multimodal Library of European Shortsea and inland Solutions",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D5-01-05"
+  },
+  "he:101092339": {
+   "acronym": "Exploit4InnoMat",
+   "title": "An Open Innovation Ecosystem for exploitation of materials for building envelopes towards zero energy buildings",
+   "startDate": "2023-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-RESILIENCE-01-20"
+  },
+  "he:101097560": {
+   "acronym": "CLEVER",
+   "title": "Collaborative edge-cLoud continuum and Embedded AI for a Visionary industry of thE futuRe",
+   "startDate": "2023-01-01",
+   "endDate": "2025-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-KDT-JU-2021-2-RIA-Focus-Topic-1"
+  },
+  "he:101099125": {
+   "acronym": "3D-BRICKS",
+   "title": "3D Biofabricated high-perfoRmance dna-carbon nanotube dIgital electroniCKS",
+   "startDate": "2023-05-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2022-PATHFINDEROPEN-01-01"
+  },
+  "he:101112407": {
+   "acronym": "ROBOCOOP-EU",
+   "title": "circulaR bioecOnomy Business mOdels owned by agroCOOPeratives",
+   "startDate": "2023-06-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2022-IA-02"
+  },
+  "he:101112859": {
+   "acronym": "NATALIE",
+   "title": "Accelerating and mainstreaming transformative NATure-bAsed solutions to enhance resiLIEence to climate change for diverse bio-geographical European regions",
+   "startDate": "2023-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2022-CLIMA-01-06"
+  },
+  "he:101110628": {
+   "acronym": "CripRJ",
+   "title": "Advancing Crip Reproductive Justice: Understanding women with intellectual disabilities' experiences of reproductive control in Spain",
+   "startDate": "2023-10-16",
+   "endDate": "2026-04-15",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-PF-01-01"
+  },
+  "he:101115492": {
+   "acronym": "STIMULUS",
+   "title": "Speckle Technology and Digital Biomarkers of Microvascular Function for Monitoring  Cardiovascular Diseases",
+   "startDate": "2023-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2022-PATHFINDERCHALLENGES-01-04"
+  },
+  "he:101115601": {
+   "acronym": "PUSH-CCC",
+   "title": "PUSHING THE LIMITS OF LARGE-SCALE ENERGY STORAGE: OPTIMIZED COMBINED CYCLE CAES",
+   "startDate": "2023-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2022-PATHFINDERCHALLENGES-01-02"
+  },
+  "he:101118270": {
+   "acronym": "PYSOLO",
+   "title": "PYrolysis of biomass by concentrated SOLar pOwer",
+   "startDate": "2023-07-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-02-04"
+  },
+  "he:101112220": {
+   "acronym": "EPHYRA",
+   "title": "Establishing European Production of Hydrogen from RenewAble energy and integration into an industrial environment",
+   "startDate": "2023-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2022-01-08"
+  },
+  "he:101120075": {
+   "acronym": "NESTOR",
+   "title": "CROSS-SECTORAL ALLIANCE AS THE KEY FOR INNOVATION-DRIVEN BUSINESS SUCCESS OF ESTONIAN AND GREEK REPRODUCTIVE HEALTHCARE",
+   "startDate": "2023-09-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2022-TALENTS-03-01"
+  },
+  "he:101103966": {
+   "acronym": "TechUPGRADE",
+   "title": "Thermochemical Heat Recovery and Upgrade for Industrial Processes (TechUPGRADE)",
+   "startDate": "2023-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D4-01-04"
+  },
+  "he:101108520": {
+   "acronym": "BookSHUK",
+   "title": "The International Market of Jewish Manuscripts and Books (1900-1948)",
+   "startDate": "2024-09-01",
+   "endDate": "2027-08-31",
+   "status": "TERMINATED",
+   "topics": "HORIZON-MSCA-2022-PF-01-01"
+  },
+  "he:101102294": {
+   "acronym": "SafeCom",
+   "title": "Deep Learning-based delamination assessment of complex composite structures from UGW responses under varying environment",
+   "startDate": "2024-02-01",
+   "endDate": "2026-02-28",
+   "status": "CLOSED",
+   "topics": "HORIZON-MSCA-2022-PF-01-01"
+  },
+  "he:101120240": {
+   "acronym": "ML4Q",
+   "title": "Machine Learning for Quantum",
+   "startDate": "2024-02-01",
+   "endDate": "2028-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-DN-01-01"
+  },
+  "he:101112056": {
+   "acronym": "TRIERES",
+   "title": "Towards the development of a hydRogen valley demonstratIng applications in an intEgRated EcoSystem in Greece",
+   "startDate": "2023-07-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2022-06-02"
+  },
+  "he:101080874": {
+   "acronym": "CoMPaSS-NMD",
+   "title": "Computational Models for new Patients Stratification Strategies of Neuromuscular Disorders",
+   "startDate": "2023-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-HLTH-2022-TOOL-12-01-two-stage"
+  },
+  "he:101103740": {
+   "acronym": "KEYSTONE",
+   "title": "KNOWLEDGEABLE COMPREHENSIVE AND FULLY INTEGRATED SMART SOLUTION FOR RESILIENT, SUSTAINABLE AND OPTIMIZED TRANSPORT OPERATIONS",
+   "startDate": "2023-06-01",
+   "endDate": "2026-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-02-03"
+  },
+  "he:101104278": {
+   "acronym": "TRACE",
+   "title": "Integration and Harmonization of Logistics Operations",
+   "startDate": "2023-06-01",
+   "endDate": "2026-07-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-02-01"
+  },
+  "he:101100458": {
+   "acronym": "GAEA",
+   "title": "Green Alternatives for European Autonomy Challenge",
+   "startDate": "2023-06-01",
+   "endDate": "2025-12-31",
+   "status": "CLOSED",
+   "topics": "HORIZON-EIE-2022-SCALEUP-01-01"
+  },
+  "he:101118915": {
+   "acronym": "TIMES",
+   "title": "Time-resolved sImulations of ultrafast phenoMena in quantum matErialS",
+   "startDate": "2024-03-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-DN-01-01"
+  },
+  "he:101119590": {
+   "acronym": "IVORY",
+   "title": "AI for Vision Zero in Road Safety",
+   "startDate": "2023-11-01",
+   "endDate": "2027-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-DN-01-01"
+  },
+  "he:101120014": {
+   "acronym": "SCALE",
+   "title": "Industry empowerment to Multiphase fluid dynamics simulations using Artificial intelligence and Statistical methods on modern hardware architectures at Scale",
+   "startDate": "2023-10-01",
+   "endDate": "2028-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-DN-01-01"
+  },
+  "he:101104566": {
+   "acronym": "AROUSE",
+   "title": "Assessing the impact of climate fluctuations on hibernation phenology using novel dental biomarkers",
+   "startDate": "2023-08-01",
+   "endDate": "2025-07-31",
+   "status": "TERMINATED",
+   "topics": "HORIZON-MSCA-2022-PF-01-01"
+  },
+  "he:101112306": {
+   "acronym": "EcoMobility",
+   "title": "Intelligent, Safe and secure connected Electrical Mobility solutions: Towards European Green Deal and Seamless Mobility",
+   "startDate": "2023-05-01",
+   "endDate": "2026-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-KDT-JU-2022-2-RIA-Topic-1"
+  },
+  "he:101120165": {
+   "acronym": "Natural Traces",
+   "title": "Natural Traces in forensic investigations - how the analysis of non-human evidence can solve crime",
+   "startDate": "2024-03-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2022-DN-01-01"
+  },
+  "he:101092176": {
+   "acronym": "WASABI",
+   "title": "White-label shop for digital intelligent assistance and human-AI collaboration in manufacturing",
+   "startDate": "2023-03-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-TWIN-TRANSITION-01-06"
+  },
+  "he:101082051": {
+   "acronym": "SINTETIC",
+   "title": "Single item identification for forest production, protection and management",
+   "startDate": "2023-06-01",
+   "endDate": "2027-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2022-CIRCBIO-02-06-two-stage"
+  },
+  "he:101103808": {
+   "acronym": "ACUMEN",
+   "title": "Ai-aided deCision tool for seamless mUltiModal nEtwork and traffic managemeNt",
+   "startDate": "2023-06-01",
+   "endDate": "2026-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-02-05"
+  },
+  "he:101112731": {
+   "acronym": "CARDIMED",
+   "title": "Climate Adaptation and Resilience Demonstrated In the MEDiterranean region",
+   "startDate": "2023-09-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2022-CLIMA-01-06"
+  },
+  "he:101120651": {
+   "acronym": "Next-2Digits",
+   "title": "The next generation of sensors and imagers enabled by 2D materials digital integration",
+   "startDate": "2023-10-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-DIGITAL-EMERGING-02-17"
+  },
+  "he:101111972": {
+   "acronym": "LH2CRAFT",
+   "title": "Safe and Efficient Marine Transportation of Liquid Hydrogen",
+   "startDate": "2023-06-01",
+   "endDate": "2027-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2022-02-06"
+  },
+  "he:101104141": {
+   "acronym": "BuildON",
+   "title": "Affordable and digital solutions to Build the next generatiON of smart EU buildings",
+   "startDate": "2023-05-01",
+   "endDate": "2026-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D4-01-03"
+  },
+  "he:101103646": {
+   "acronym": "SUM",
+   "title": "SEAMLESS SHARED URBAN MOBILITY",
+   "startDate": "2023-06-01",
+   "endDate": "2026-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D6-02-04"
+  },
+  "he:101120990": {
+   "acronym": "SOPRANO",
+   "title": "Socially-Acceptable and Trustworthy Human-Robot Teaming for Agile Industries",
+   "startDate": "2023-10-01",
+   "endDate": "2027-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-DIGITAL-EMERGING-02-07"
+  },
+  "he:101120237": {
+   "acronym": "ELIAS",
+   "title": "European Lighthouse of AI for Sustainability",
+   "startDate": "2023-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-HUMAN-02-02"
+  },
+  "he:101120726": {
+   "acronym": "dAIEDGE",
+   "title": "A network of excellence for distributed, trustworthy, efficient and scalable AI at the Edge",
+   "startDate": "2023-09-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2022-HUMAN-02-02"
+  },
+  "he:101103998": {
+   "acronym": "DEDALUS",
+   "title": "Data-driven Residential Energy Carrier-agnostic Demand Response Tools and Multi-value Services",
+   "startDate": "2023-05-01",
+   "endDate": "2026-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D4-01-01"
+  },
+  "he:101122256": {
+   "acronym": "SUDOCO",
+   "title": "Sustainable resilient data-enabled offshore wind farm and control co-design",
+   "startDate": "2023-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-03-04"
+  },
+  "he:101096354": {
+   "acronym": "ENPOWER",
+   "title": "Energy Activated Citizens and Data-Driven Energy-Secure Communities for a Consumer-Centric Energy System",
+   "startDate": "2023-09-01",
+   "endDate": "2026-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-01-08"
+  },
+  "he:101122151": {
+   "acronym": "FuelGae",
+   "title": "Sustainable On-site and Innovative Technologies for Advanced Transport BioFuels from MιcroalGae",
+   "startDate": "2023-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2022-D3-03-07"
+  },
+  "he:101125120": {
+   "acronym": "HE_EUSST_SP_TOP4",
+   "title": "SST Sensors and Processing. Horizon Europe TOP4",
+   "startDate": "2023-07-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-SSA-SST-SP-ART195"
+  },
+  "he:101129952": {
+   "acronym": "BEALIVE",
+   "title": "Bioinspired  Electroactive  Aeronautical  multiscale LIVE-skin",
+   "startDate": "2023-12-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2023-PATHFINDEROPEN-01-01"
+  },
+  "he:101080189": {
+   "acronym": "ARISTOTELES",
+   "title": "Applying ARtificial Intelligence to Define clinical trajectorieS for personalized predicTiOn and early deTEctiOn of comorbidiTy and muLtimorbidiTy pattErnS",
+   "startDate": "2023-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-HLTH-2022-STAYHLTH-01-04-two-stage"
+  },
+  "he:101130954": {
+   "acronym": "HiCon",
+   "title": "Highly Efficient Reactor for Conversion of CO2 and H2O to Carbon Neutral Fuels and Chemicals",
+   "startDate": "2023-11-01",
+   "endDate": "2027-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2023-PATHFINDEROPEN-01-01"
+  },
+  "he:101131706": {
+   "acronym": "RE4GREEN",
+   "title": "Research Ethics and integrity for the GREEN transition",
+   "startDate": "2024-02-01",
+   "endDate": "2027-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2023-ERA-01-11"
+  },
+  "he:101135398": {
+   "acronym": "FIXIT",
+   "title": "Scaled FerroelectrIc X-bars for AI-driven sensors and actuaTors",
+   "startDate": "2023-11-01",
+   "endDate": "2027-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-DIGITAL-EMERGING-01-11"
+  },
+  "he:101135927": {
+   "acronym": "NOUS",
+   "title": "A catalyst for EuropeaN ClOUd Services in the era of data spaces, high-performance and edge computing",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-DATA-01-02"
+  },
+  "he:101135358": {
+   "acronym": "Edge SpAIce",
+   "title": "Unleashing AI potential to foster space accessibility and novel Earth Observation services creation.",
+   "startDate": "2023-12-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-SPACE-01-11"
+  },
+  "he:101086804": {
+   "acronym": "BlackHoleWeather",
+   "title": "BLACK HOLE FEEDING AND FEEDBACK UNIFICATION",
+   "startDate": "2024-05-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "ERC-2022-COG"
+  },
+  "he:101135239": {
+   "acronym": "BOOST-IN",
+   "title": "Boosting the uptake of inovative solutions in the context of water and circular economy",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-CircBio-01-3"
+  },
+  "he:101135948": {
+   "acronym": "PROSPECTS 5.0",
+   "title": "PROGRESS TOWARDS INDUSTRY 5-0: A SMART STUDY ON ANALYSIS AND IDENTIFICATION OF PRACTICES, DRIVERS, SUCCESS FACTORS AND OBSTACLES OF TRANSITIONS TOWARDS INDUSTRY 5.0.",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-HUMAN-01-52"
+  },
+  "he:101136598": {
+   "acronym": "RECREATE",
+   "title": "Reliability and effectiveness of integrated alternative water resources management for regional climate change adaptation",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-CLIMATE-01-2"
+  },
+  "he:101136987": {
+   "acronym": "AWARD",
+   "title": "Alternative Water Resources and Deliberation process to renew water supply strategic planing",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-CLIMATE-01-2"
+  },
+  "he:101137464": {
+   "acronym": "ORTHO-ALLO-UNION",
+   "title": "ORTHOpaedic treatment with ALLOgenic combined ATMP in long bone fracture delayed UNION and non-union (ORTHO-ALLO-UNION).",
+   "startDate": "2023-12-01",
+   "endDate": "2028-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-HLTH-2023-TOOL-05-01"
+  },
+  "he:101137613": {
+   "acronym": "CHIASMA",
+   "title": "Accessible Innovative Methods for the Safety & Sustainability Assessment of Chemicals & Materials",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-21"
+  },
+  "he:101137742": {
+   "acronym": "INSIGHT",
+   "title": "Integrated Models for the Development and Assessment of High Impact Chemicals and Materials",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-22"
+  },
+  "he:101137988": {
+   "acronym": "HyAcademy.EU",
+   "title": "The European Hydrogen Academy",
+   "startDate": "2024-01-01",
+   "endDate": "2028-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2023-05-02"
+  },
+  "he:101138476": {
+   "acronym": "METAWAVE",
+   "title": "High-temperature heating processes with breakthrough microwave and digital technologies for increased energy efficiency",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-TWIN-TRANSITION-01-31"
+  },
+  "he:101138397": {
+   "acronym": "M2DESCO",
+   "title": "Computational Multi-Models Enabled Design of Safe & Sustainable Multi-Component High-Entropy Coatings",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-23"
+  },
+  "he:101138721": {
+   "acronym": "ZEV-UP",
+   "title": "Frugal Zero-Emission Vehicles for the Urban Passenger challenge",
+   "startDate": "2024-01-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-03"
+  },
+  "he:101138730": {
+   "acronym": "ESY",
+   "title": "ECOSHIPYARD",
+   "startDate": "2024-01-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-15"
+  },
+  "he:101138789": {
+   "acronym": "W2W",
+   "title": "A Wood-to-Wood Cascade Upcycling Valorisation Approach",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-TWIN-TRANSITION-01-42"
+  },
+  "he:101137629": {
+   "acronym": "NICOLHy",
+   "title": "Novel Insulation Concepts For LH2 Storage Tanks",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2023-02-03"
+  },
+  "he:101138242": {
+   "acronym": "GreeNest",
+   "title": "NEST InGrained ecosystem foR zEro EmissioN buildings",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D4-01-01"
+  },
+  "he:101138747": {
+   "acronym": "RecAL",
+   "title": "Recycling technologies for circular ALuminium",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-TWIN-TRANSITION-01-42"
+  },
+  "he:101139678": {
+   "acronym": "metaCCAZE",
+   "title": "Flexibly adapted MetaInnovations, use cases, collaborative business and governance models to accelerate deployment of smart and shared Zero Emission mobility for passengers and freight",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2023-CIT-01-01"
+  },
+  "he:101139198": {
+   "acronym": "iTrust6G",
+   "title": "Intelligent Trust and Security Orchestration for 6G Distributed Cloud Environments",
+   "startDate": "2024-01-01",
+   "endDate": "2026-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-SNS-2023-STREAM-B-01-04"
+  },
+  "he:101139527": {
+   "acronym": "EXPEDITE",
+   "title": "Enabling Positive Energy Districts through a Planning and Management Digital Twin",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2023-CIT-01-02"
+  },
+  "he:101130544": {
+   "acronym": "ThinkingEarth",
+   "title": "Copernicus Foundation Models for a Thinking Earth",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EUSPA-2022-SPACE-02-55"
+  },
+  "he:101135571": {
+   "acronym": "AttoSwitch",
+   "title": "Dirac cold-source transistor technologies towards attojoule switching",
+   "startDate": "2024-01-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-DIGITAL-EMERGING-01-11"
+  },
+  "he:101137054": {
+   "acronym": "KitNewCare",
+   "title": "Developing a framework/model to environmentally sustainable and climate neutral health and care systems using the Kidney care pathway",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-HLTH-2023-CARE-04-03"
+  },
+  "he:101137809": {
+   "acronym": "PINK",
+   "title": "Provision of Integrated Computational Approaches for Addressing New Markets Goals for the Introduction of Safe-and-Sustainable-by-Design Chemicals and Materials",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-23"
+  },
+  "he:101138060": {
+   "acronym": "SCRREEN3",
+   "title": "Solutions for CRitical Raw materials - a European Expert Network 3",
+   "startDate": "2024-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-07"
+  },
+  "he:101135159": {
+   "acronym": "INTERCEDE",
+   "title": "InceNtivising fuTurE foRest eCosystem sErvices anD incomes in Europe",
+   "startDate": "2024-03-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-CircBio-01-13"
+  },
+  "he:101136257": {
+   "acronym": "AUTOFLEX",
+   "title": "AUTOnomous small and FLEXible vessels",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-16"
+  },
+  "he:101138583": {
+   "acronym": "MISSION",
+   "title": "MARITIME JUST-IN-TIME OPTIMIZATION INTEROPERABLE PORT CALL AND VOYAGE OPTIMIZATION TOOL",
+   "startDate": "2024-01-01",
+   "endDate": "2027-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-13"
+  },
+  "he:101138411": {
+   "acronym": "SAFeCRAFT",
+   "title": "Safe and Efficient Use of Sustainable Fuels in Maritime Transport Applications",
+   "startDate": "2023-12-01",
+   "endDate": "2027-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-12"
+  },
+  "he:101138694": {
+   "acronym": "BlueBARGE",
+   "title": "Blue Bunkering of Anchored ships with Renewable Generated Electricity",
+   "startDate": "2024-01-01",
+   "endDate": "2026-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D5-01-14"
+  },
+  "he:101138002": {
+   "acronym": "HyCoFlex",
+   "title": "Hydrogen for Cogeneration in Flexible operation",
+   "startDate": "2024-02-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2023-04-03"
+  },
+  "he:101151367": {
+   "acronym": "CHIMERA",
+   "title": "Characterising Heterostructures and Integrated Methodologies for Electronic Real-time Analysis in 2D Materials",
+   "startDate": "2024-05-01",
+   "endDate": "2026-04-30",
+   "status": "TERMINATED",
+   "topics": "HORIZON-MSCA-2023-PF-01-01"
+  },
+  "he:101147484": {
+   "acronym": "Diversify - CCAM",
+   "title": "DIVERSIFY CCAM BY INTEGRATING THE EUROPEAN CULTURAL AND REGIONAL VARIATIONS IN THE DESIGN AND IMPLEMENTATION OF CITIZEN-FRIENDLY SYSTEMS TO FOSTER MOBILITY EQUITY",
+   "startDate": "2024-06-01",
+   "endDate": "2027-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D6-01-04"
+  },
+  "he:101135775": {
+   "acronym": "PANDORA",
+   "title": "A Comprehensive Framework enabling the Delivery of Trustworthy Datasets for Efficient AIoT Operation",
+   "startDate": "2024-04-01",
+   "endDate": "2027-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-HUMAN-01-01"
+  },
+  "he:101152753": {
+   "acronym": "BAN-BOOT",
+   "title": "Boronic Acids as a New Strategy to Boost beta-Lactam Antibiotics for the Treatment of Tubercolosis",
+   "startDate": "2024-05-16",
+   "endDate": "2026-05-15",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-PF-01-01"
+  },
+  "he:101162161": {
+   "acronym": "Science Odyssey",
+   "title": "Science Odyssey: Research Missions Under Starry Skies",
+   "startDate": "2024-04-01",
+   "endDate": "2026-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-CITIZENS-01-01"
+  },
+  "he:101147509": {
+   "acronym": "STAR-track",
+   "title": "Support and networks To Accelerate the construction and Renovation innovation track to market",
+   "startDate": "2024-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D4-02-04"
+  },
+  "he:101147397": {
+   "acronym": "CulturalRoad",
+   "title": "Cocreate, Embrace",
+   "startDate": "2024-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D6-01-04"
+  },
+  "he:101147693": {
+   "acronym": "AUTOMOTIF",
+   "title": "AUTOMATION TOWARDS MULTIMODAL TRANSPORTATION AND INTEGRATION OF FREIGHT",
+   "startDate": "2024-06-01",
+   "endDate": "2027-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D6-01-07"
+  },
+  "he:101130095": {
+   "acronym": "MagNEO",
+   "title": "MagNEO: Advanced additively manufactured permanent Magnets for New Energy and MObility Applications",
+   "startDate": "2024-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-37"
+  },
+  "he:101147576": {
+   "acronym": "FlexGeo",
+   "title": "Shaping the future of flexible geothermal energy",
+   "startDate": "2024-06-01",
+   "endDate": "2028-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D3-02-06"
+  },
+  "he:101147226": {
+   "acronym": "REWIND",
+   "title": "Efficient decommissioning, repurposing and recycling to increase the circularity of end-of-life wind energy systems.",
+   "startDate": "2024-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D3-02-15"
+  },
+  "he:101129911": {
+   "acronym": "SUBBIMATT",
+   "title": "Sustainable, Biobased and Bio-Inspired Materials for Smart Technical Textiles",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-32"
+  },
+  "he:101130516": {
+   "acronym": "SENSOPAD",
+   "title": "Sensing ENdometriosiS On Portable Auxiliary Devices",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-33"
+  },
+  "he:101130192": {
+   "acronym": "UltraSense",
+   "title": "ULTRA-SOUND COMBINED WITH BIA AND GRAPHENE FET-ENHANCED WEARABLE SENSING FOR DECENTRAL HEALTH-MONITORING",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-RESILIENCE-01-33"
+  },
+  "he:101147881": {
+   "acronym": "inclusiveSpaces",
+   "title": "INCLUSIVESPACES: DESIGNS, TOOLS & FRAMEWORKS FOR CREATING AN ACCESSIBLE & INCLUSIVE BUILT ENVIRONMENT FOR ALL, FOR NOW & FOR THE FUTURE",
+   "startDate": "2024-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D4-02-05"
+  },
+  "he:101157493": {
+   "acronym": "Sun-Bio",
+   "title": "SUSTAINABLE AND NATURE INCLUSIVE OFFSHORE ENERGY WITH THE PARALLEL BIODIVERSITY FLOURISHING, PROTECTION AND MONITORING",
+   "startDate": "2024-06-01",
+   "endDate": "2027-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2023-OCEAN-01-06"
+  },
+  "he:101147412": {
+   "acronym": "SIRCULAR",
+   "title": "Sustainable and Integrated people centRiC solUtions for buiLding decArbonisation and circularity",
+   "startDate": "2024-06-01",
+   "endDate": "2027-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D4-02-03"
+  },
+  "he:101159570": {
+   "acronym": "TwInn4MicroUp",
+   "title": "Twinning Innovation Hub for Microbial Platforms in Plastic Upcycling",
+   "startDate": "2024-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2023-ACCESS-02-02"
+  },
+  "he:101147819": {
+   "acronym": "FRODDO",
+   "title": "Federated cybeR-physical infrastructure for ODD cOntinuity",
+   "startDate": "2024-06-01",
+   "endDate": "2027-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D6-01-03"
+  },
+  "he:101149788": {
+   "acronym": "NEREUS-Shipping",
+   "title": "Intelligent and self-adaptive decision support system for optimization considering sustainable value creation and life-cycle approaches in Shipping",
+   "startDate": "2025-01-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-PF-01-01"
+  },
+  "he:101157430": {
+   "acronym": "IASIS",
+   "title": "Curing contaminated and saline land with Industrial crops and producing biomass for high-value applications",
+   "startDate": "2024-10-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2023-R-01"
+  },
+  "he:101157636": {
+   "acronym": "LANDFEED",
+   "title": "UNLOCKING EFFICIENT BIO-BASED FERTILISERS FOR SOIL SUSTAINABILITY FROM UNDERUTILISED SIDE STREAMS",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2023-IA-02"
+  },
+  "he:101157528": {
+   "acronym": "FLEXIZYME",
+   "title": "Construction of a FLEXIble and adaptable enZYMatic biotechnological platform for sustainablE industrial production of bio-based fatty amines from side stream materials",
+   "startDate": "2024-06-01",
+   "endDate": "2028-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2023-R-03"
+  },
+  "he:101159723": {
+   "acronym": "MeDiTwin",
+   "title": "Mediterranean Digital Twin Network for Understanding Climate Extremes",
+   "startDate": "2024-09-01",
+   "endDate": "2027-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2023-ACCESS-02-02"
+  },
+  "he:101146652": {
+   "acronym": "IMPROVA",
+   "title": "INJURY MITIGATION TO PROMOTE VISION-ZERO ACHIEVEMENT",
+   "startDate": "2024-06-01",
+   "endDate": "2028-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2023-D6-01-12"
+  },
+  "he:101157327": {
+   "acronym": "SEACURE",
+   "title": "Innovative solutions to prevent, reduce and remediate nutrient pollution along the land-river-sea system in the Mediterranean basin",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2023-OCEAN-SOIL-01-01"
+  },
+  "he:101164596": {
+   "acronym": "APRENDE",
+   "title": "Addressing PRiorities of Evaluated Nuclear Data in Europe",
+   "startDate": "2024-10-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EURATOM-2023-NRT-01-06"
+  },
+  "he:101138330": {
+   "acronym": "CIRCULess",
+   "title": "UpCycling mIneral and timbeR-based waste from Construction & manUfacturing process industries through eco-design, advanced logistics, quality control and digital solutions",
+   "startDate": "2024-07-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2023-TWIN-TRANSITION-01-42"
+  },
+  "he:101180605": {
+   "acronym": "DisCH4rg3D",
+   "title": "Intensification of methane upgrading into ethylene via additive manufacturing of nanosecond pulsed plasma reactor",
+   "startDate": "2024-07-01",
+   "endDate": "2026-06-30",
+   "status": "TERMINATED",
+   "topics": "HORIZON-WIDERA-2023-TALENTS-02-01"
+  },
+  "he:101139996": {
+   "acronym": "ShapeFuture",
+   "title": "Ensuring European ECS Value Chain Sovereignty through Shaping the Future of ECS for Automotive Applications",
+   "startDate": "2024-05-01",
+   "endDate": "2027-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-KDT-JU-2023-2-RIA-Topic-1"
+  },
+  "he:101139789": {
+   "acronym": "HAL4SDV",
+   "title": "Hardware Abstraction Layer for a European Software Defined Vehicle approach",
+   "startDate": "2024-04-01",
+   "endDate": "2027-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-KDT-JU-2023-2-RIA-Focus-Topic-2"
+  },
+  "he:101166718": {
+   "acronym": "EURAD-2",
+   "title": "European Partnership on Radioactive Waste Management - 2",
+   "startDate": "2024-10-01",
+   "endDate": "2029-09-30",
+   "status": "SIGNED",
+   "topics": "EURATOM-2023-RADIOWASTE-IBA"
+  },
+  "he:101168425": {
+   "acronym": "Dust-DN",
+   "title": "Doctoral Network on Atmospheric Dust",
+   "startDate": "2024-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-DN-01-01"
+  },
+  "he:101168673": {
+   "acronym": "TWEED",
+   "title": "Training Wind Energy Experts on Digitalisation",
+   "startDate": "2024-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-DN-01-01"
+  },
+  "he:101168618": {
+   "acronym": "SPOILCONTROL",
+   "title": "Improvement of the quality and safety of fermented beverages through the management and control of spoilage microorganisms",
+   "startDate": "2025-02-01",
+   "endDate": "2029-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-DN-01-01"
+  },
+  "he:101169429": {
+   "acronym": "FOURIER",
+   "title": "InnOvative ArtiFicial IntelligencE methodologIes for monitoRing and maintaining large scale complex infrastrUctures and obtaining greener, more Resilient and smart societies",
+   "startDate": "2024-12-01",
+   "endDate": "2028-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-DN-01-01"
+  },
+  "he:101181936": {
+   "acronym": "FertiCovery",
+   "title": "BEST AVAILABLE TECHNIQUES TO RECOVER OR RECYLE FERTILISING PRODUCTS FROM SECONDARY RAW MATERIALS",
+   "startDate": "2025-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-ZEROPOLLUTION-01-2"
+  },
+  "he:101135402": {
+   "acronym": "Mobiles",
+   "title": "MONITORING AND DETECTION OF BIOTIC AND ABIOTIC POLLUTANTS BY ELECTRONIC, PLANTS AND MICROORGANISMS BASED SENSORS",
+   "startDate": "2024-09-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-ZEROPOLLUTION-01-6"
+  },
+  "he:101172657": {
+   "acronym": "MoWiLife",
+   "title": "Condition Monitoring and Wide Bandgap Power Electronics - Leading Innovations for the European Energy Sector",
+   "startDate": "2024-10-01",
+   "endDate": "2027-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-01-14"
+  },
+  "he:101161114": {
+   "acronym": "ELEGANCE",
+   "title": "Green SELf-Powered NEuromorphic Processing EnGines with Integrated VisuAl and FuNCtional SEnsing",
+   "startDate": "2024-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2023-PATHFINDERCHALLENGES-01-04"
+  },
+  "he:101172887": {
+   "acronym": "EnerTEF",
+   "title": "Common European-scale Energy Artificial Intelligence Federated Testing and Experimentation Facility",
+   "startDate": "2024-11-01",
+   "endDate": "2027-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-01-11"
+  },
+  "he:101177842": {
+   "acronym": "UniMaaS",
+   "title": "Unified Modeling and Automated Scheduling for Manufacturing as a Service",
+   "startDate": "2025-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-TWIN-TRANSITION-01-03"
+  },
+  "he:101135403": {
+   "acronym": "CIRSEAU",
+   "title": "CIRSEAU. BUILDING A WATER-SMART ECONOMY AND SOCIETY",
+   "startDate": "2024-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2023-CircBio-01-3"
+  },
+  "he:101182768": {
+   "acronym": "ADAPT4CE",
+   "title": "Adaptive Digital Systems for Sustainable Construction and Material Management in the Circular Economy",
+   "startDate": "2025-01-01",
+   "endDate": "2028-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-SE-01-01"
+  },
+  "he:101178059": {
+   "acronym": "Theseus",
+   "title": "A First of a kind Hub for circularity demonstrator for Attica and peripheral regions",
+   "startDate": "2024-12-01",
+   "endDate": "2029-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-TWIN-TRANSITION-01-38"
+  },
+  "he:101178403": {
+   "acronym": "PRIM-ROCK",
+   "title": "PRocess Innovations for the Mineral industry focusing on ROasting and Calcination Kiln technologies and supported by novel pre- and post-processing",
+   "startDate": "2024-10-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-TWIN-TRANSITION-01-41"
+  },
+  "he:101178074": {
+   "acronym": "Alchemissts",
+   "title": "Alternative Chemicals and Materials integrating Safety, Sustainability, new Production technologies and Socio-economic aspects",
+   "startDate": "2024-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-RESILIENCE-01-24"
+  },
+  "he:101178798": {
+   "acronym": "United Circles",
+   "title": "UNITED CIRCLES: Networked industrial-urban symbiosis value chain demonstrators for biomaterials, C&DW, circular water loops & WWTPs, driven by Hubs 4 Circularity",
+   "startDate": "2024-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-TWIN-TRANSITION-01-38"
+  },
+  "he:101182261": {
+   "acronym": "REDESIGN",
+   "title": "tRansformativE fooD valuE Systems reshapInG resilient urban laNdscapes",
+   "startDate": "2025-02-01",
+   "endDate": "2028-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-COMMUNITIES-01-1"
+  },
+  "he:101188172": {
+   "acronym": "TRUSTparency",
+   "title": "Increasing reproducibility through the co-creation of interventions that support a transparent and trustworthy research ecosystem",
+   "startDate": "2025-02-01",
+   "endDate": "2028-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2024-ERA-01-09"
+  },
+  "he:101180994": {
+   "acronym": "MOIRAI",
+   "title": "Multiscale Ocean models and Information for climate Risk Assessment and Impact mitigation",
+   "startDate": "2024-11-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-CLIMATE-01-6"
+  },
+  "he:101184151": {
+   "acronym": "WaterWise Hub",
+   "title": "THE WATERWISE HUB: AN EXCELLENCE HUB ON WATER IN THE CIRCULAR ECONOMY",
+   "startDate": "2025-01-01",
+   "endDate": "2028-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2023-ACCESS-07-01"
+  },
+  "he:101186662": {
+   "acronym": "Excel4Pro",
+   "title": "Strengthening the Capacity of Excellence Hubs of Türkiye, Greece, and Ukraine to Support Innovation Ecosystem of Novel Foods Based on Plant Proteins",
+   "startDate": "2025-01-01",
+   "endDate": "2028-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2023-ACCESS-07-01"
+  },
+  "he:101182324": {
+   "acronym": "PROTEIN4IMPACT",
+   "title": "IMPACT OF ALTERNATIVE PROTEIN SOURCES TO IMPROVE NUTRITION",
+   "startDate": "2025-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-FARM2FORK-01-7"
+  },
+  "he:101182929": {
+   "acronym": "AQUAPACK",
+   "title": "Sustainable packaging solutions for food and cosmetics based on aquatic biomass and side-streams",
+   "startDate": "2025-07-01",
+   "endDate": "2029-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2023-SE-01-01"
+  },
+  "he:101191903": {
+   "acronym": "SPRINT",
+   "title": "Sustainable European sodium-ion batteries for stationary applications featuring improved PRocesses, Inherently safe and Non-Toxic materials",
+   "startDate": "2025-01-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D2-01-02"
+  },
+  "he:101192583": {
+   "acronym": "TwinShip",
+   "title": "TWINSHIP – INTEGRATED DIGITAL TWIN FRAMEWORK TO ENABLE GREEN SHIP OPERATIONS TOWARDS ZERO EMISSION VESSELS",
+   "startDate": "2025-02-01",
+   "endDate": "2028-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D5-01-15"
+  },
+  "he:101192661": {
+   "acronym": "FLEETfor55",
+   "title": "State-of-the-art sustainable energy efficiency technologies roadmap for waterborne transport towards the fit-for-55 guidance compliance",
+   "startDate": "2025-01-01",
+   "endDate": "2028-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D5-01-12"
+  },
+  "he:101185759": {
+   "acronym": "SafeTouch",
+   "title": "Self-disinfecting, smart microfilms for healthcare & community acquired infections",
+   "startDate": "2025-01-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2024-PATHFINDEROPEN-01-01"
+  },
+  "he:101203314": {
+   "acronym": "Roads4All",
+   "title": "Co-creating safer Living Roads for all through a holistic, multi-level, participatory approach to cultural transformation",
+   "startDate": "2025-07-01",
+   "endDate": "2028-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-12"
+  },
+  "he:101206130": {
+   "acronym": "UltraLife",
+   "title": "Development of a physics-informed data-driven remaining useful life prediction framework for CFRP composite structures using ultrasonic guided waves",
+   "startDate": "2025-10-15",
+   "endDate": "2027-10-14",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101205297": {
+   "acronym": "RAVIOLI",
+   "title": "Retrieval-Augmented VIsion-Language Models for Open-vocabulary LocalizatIon",
+   "startDate": "2025-09-01",
+   "endDate": "2027-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101209381": {
+   "acronym": "COOLBattery",
+   "title": "Revolutionary Cooling Technology for Optimizing High-Energy Battery Performance",
+   "startDate": "2025-08-01",
+   "endDate": "2027-07-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101203880": {
+   "acronym": "FORESEEN",
+   "title": "Fostering the transitiOn foR sustainablE and circular bio-fuelS: an Eco-labEl and moNitoring tool as a guidance for policies",
+   "startDate": "2026-01-01",
+   "endDate": "2027-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101192418": {
+   "acronym": "HySEas",
+   "title": "Hydrogen from Seawater Electrolysis",
+   "startDate": "2025-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2024-01-03"
+  },
+  "he:101205493": {
+   "acronym": "FAITHBALL",
+   "title": "Narratives, Myths, and Religious Rituals in Football under the Franco Regime and the Shifting Powers in Argentina (1939-1976)",
+   "startDate": "2025-09-16",
+   "endDate": "2028-09-15",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101211307": {
+   "acronym": "W-Deforest",
+   "title": "Indigenous women caught between intimate violence and deforestation processes",
+   "startDate": "2025-07-15",
+   "endDate": "2027-07-14",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101214981": {
+   "acronym": "ZELDA",
+   "title": "Zero-waste Lignocellulose-Derived biorefinery products for smArt plant protection",
+   "startDate": "2025-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2024-RIA-03"
+  },
+  "he:101203465": {
+   "acronym": "FEDORA",
+   "title": "Federation of network optimisation services, simulation foresights, and data alchemy for adaptable, agile, secure, and resilient multimodal traffic management",
+   "startDate": "2025-06-01",
+   "endDate": "2028-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-06"
+  },
+  "he:101178576": {
+   "acronym": "BioPackMan",
+   "title": "BIODEGRADABLE PACKAGING MATERIALS ADVANCING CIRCULARITY, SUSTAINABILITY & ECO-INNOVATION",
+   "startDate": "2025-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-RESILIENCE-01-35"
+  },
+  "he:101234269": {
+   "acronym": "Pharos",
+   "title": "Pharos: The Greek AI Factory for accelerating AI innovation",
+   "startDate": "2025-04-01",
+   "endDate": "2028-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-EUROHPC-2025-AI-01-IBA-01"
+  },
+  "he:101203037": {
+   "acronym": "SCUDO",
+   "title": "SAFE AND COMPREHENSIVE URBAN DEVELOPMENT AND TRANSPORT MANAGEMENT FOR DISRUPTION-RESILIENT OPERATIONS",
+   "startDate": "2025-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-11"
+  },
+  "he:101203052": {
+   "acronym": "AntifragiCity",
+   "title": "AntifragiCity",
+   "startDate": "2025-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-11"
+  },
+  "he:101202933": {
+   "acronym": "D-NAVIO",
+   "title": "Digital Ship: Mastering Complexity of the Waterborne Digital Transport through “Cloning of the Ship\"\"\"\"",
+   "startDate": "2025-06-01",
+   "endDate": "2028-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-10"
+  },
+  "he:101203240": {
+   "acronym": "SMARTIN",
+   "title": "Smart digital solutions for multimodal, accessible, resilient, user-centric urban infrastructure",
+   "startDate": "2025-07-01",
+   "endDate": "2028-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-08"
+  },
+  "he:101204218": {
+   "acronym": "InnoMatSyn",
+   "title": "Innovative Materials Ecosystem to Gain Synergies of regional, national and EU Initiatives",
+   "startDate": "2025-03-01",
+   "endDate": "2028-02-29",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-HUMAN-02-36"
+  },
+  "he:101208491": {
+   "acronym": "PANISPERNA",
+   "title": "Physics, politics and gendered imaginaries: for a new history of the «via Panisperna boys», 1926-1975",
+   "startDate": "2025-10-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-PF-01-01"
+  },
+  "he:101202581": {
+   "acronym": "WARRaNT",
+   "title": "WAterborne fedeRated systems and models for secuRe and resilieNt operations",
+   "startDate": "2025-04-01",
+   "endDate": "2028-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-10"
+  },
+  "he:101214398": {
+   "acronym": "ELLIOT",
+   "title": "European Large Open Multi-Modal Foundation Models For Robust Generalization On Arbitrary Data Streams",
+   "startDate": "2025-07-01",
+   "endDate": "2029-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-HUMAN-03-01"
+  },
+  "he:101197992": {
+   "acronym": "TRUST",
+   "title": "TRAFFIC SAFETY CULTURE - A SYSTEMATIC TRANSITION  TOWARDS SHARED RESPONSIBILITY FOR SAFE AND SUSTAINABLE MOBILITY IN THE EU",
+   "startDate": "2025-05-01",
+   "endDate": "2028-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-12"
+  },
+  "he:101194287": {
+   "acronym": "NexTArc",
+   "title": "Next Generation Open Innovations in Trustworthy Embedded AI Architectures for Smart Cities, Mobility and Logistics",
+   "startDate": "2025-09-01",
+   "endDate": "2028-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-Chips-2024-2-RIA-T1"
+  },
+  "he:101192557": {
+   "acronym": "ACCEPT",
+   "title": "Advanced Clean Combustion for hydrogen-basEd Power Technology",
+   "startDate": "2025-05-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JTI-CLEANH2-2024-04-02"
+  },
+  "he:101214414": {
+   "acronym": "NURISH",
+   "title": "NURturing transformative capacities, Innovation in NBS and Harmonious resilience in rural areas",
+   "startDate": "2025-10-01",
+   "endDate": "2030-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2024-CLIMA-01-07"
+  },
+  "he:101181779": {
+   "acronym": "WATERSENS",
+   "title": "Development of innovative decentralized technologies and new co-created governance models for WATER SENSitive communities",
+   "startDate": "2025-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-CircBio-02-4-two-stage"
+  },
+  "he:101202556": {
+   "acronym": "HOLOGISTICS",
+   "title": "Holistically Optimised Logistics Operations and Green Innovative Solutions for Transport Cargo Sustainably",
+   "startDate": "2025-07-01",
+   "endDate": "2028-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D6-01-07"
+  },
+  "he:101184374": {
+   "acronym": "ACCLIMATE",
+   "title": "Accelerating Climate Action: Navigating towards a Low-Emissions, Climate-Resilient Future",
+   "startDate": "2025-03-01",
+   "endDate": "2029-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D1-01-05"
+  },
+  "he:101194414": {
+   "acronym": "MOSAIC",
+   "title": "A MOSAIC OF ESSENTIAL ELECTRONIC COMPONENTS AND SYSTEMS (ECS) FOR OUR AUTOMATED DIGITAL FUTURE IN INDUSTRY AND MOBILITY",
+   "startDate": "2025-07-01",
+   "endDate": "2028-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-Chips-2024-2-RIA-T1"
+  },
+  "he:101178127": {
+   "acronym": "ORGANIC",
+   "title": "ORGANIC BIOLOGICAL TRANSFORMATION OF ADDITIVE MANUFACTURING PROCESSES FOR THE SUSTAINABLE MANUFACTURING OF BIO-INSPIRED PRODUCTS",
+   "startDate": "2025-06-01",
+   "endDate": "2028-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2024-TWIN-TRANSITION-01-01"
+  },
+  "he:101219185": {
+   "acronym": "PREDICT",
+   "title": "Photoelectrochemical CO2 Reduction Enhanced by Device Integration and Computational Techniques",
+   "startDate": "2025-11-01",
+   "endDate": "2029-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2024-PATHFINDERCHALLENGES-01-01"
+  },
+  "he:101183211": {
+   "acronym": "WBGPilotLine",
+   "title": "WBG Pilot Line",
+   "startDate": "2025-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-Chips-2023-RIA-CPL-4"
+  },
+  "he:101234224": {
+   "acronym": "IT4LIA",
+   "title": "Italy for Artificial Intelligence",
+   "startDate": "2025-04-01",
+   "endDate": "2028-03-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-EUROHPC-2025-AI-01-IBA-01"
+  },
+  "he:101177590": {
+   "acronym": "SEANERGYS",
+   "title": "Software for Efficient and Energy-Aware Supercomputers",
+   "startDate": "2025-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EUROHPC-JU-2023-ENERGY-04-01"
+  },
+  "he:101226853": {
+   "acronym": "INCEPTION",
+   "title": "Inspiring New doctorate Candidates to Empower the Production of interconverTIble and Optimized ziNc-based batteries and supercapacitors",
+   "startDate": "2025-10-01",
+   "endDate": "2029-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-DN-01-01"
+  },
+  "he:101182954": {
+   "acronym": "AGROBOOST",
+   "title": "Agricultural Ground-bReaking sOlutions based on roBotics and augmented reality for boOsting sOcial sustainability and competitivenesS while increasing the safeTy of workers",
+   "startDate": "2025-11-01",
+   "endDate": "2030-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-GOVERNANCE-01-7"
+  },
+  "he:101227379": {
+   "acronym": "BIOHYBRITE",
+   "title": "Decoding and designing biomolecular systems with hybrid DNA:RNA: protein nanotechnology",
+   "startDate": "2026-03-01",
+   "endDate": "2030-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-DN-01-01"
+  },
+  "he:101226482": {
+   "acronym": "FairCFD",
+   "title": "Towards sustainable Computational Fluid Dynamics",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-DN-01-01"
+  },
+  "he:101226989": {
+   "acronym": "CHARM",
+   "title": "Conservation Heritage Architecture, buildings and sites by Resilient Methods:  hydro-climate factors",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-DN-01-01"
+  },
+  "he:101217661": {
+   "acronym": "TASC-RestoreMed",
+   "title": "Technical assistance and support to communities of actors for the Mission Restore our ocean and waters by 2030 for the Mediterranean basin.",
+   "startDate": "2025-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2024-OCEAN-02-01"
+  },
+  "he:101227175": {
+   "acronym": "Met2Adapt",
+   "title": "A European Doctoral network on Advanced Meta-materials and Meta-Structures for Adaptable, Resilient and Sustainable renewable energy power plants",
+   "startDate": "2026-02-01",
+   "endDate": "2030-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-DN-01-01"
+  },
+  "he:101236099": {
+   "acronym": "3DCARE",
+   "title": "Sustainable orthopaedic solutions with AI-driven design and 3D printing for patient-specific CARE",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-SE-01-01"
+  },
+  "he:101221903": {
+   "acronym": "Bio2PEs",
+   "title": "Development of Bio-based and biodegradable polyethylene and polyesters for  food packaging and agricultural applications",
+   "startDate": "2025-10-01",
+   "endDate": "2029-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2024-PATHFINDERCHALLENGES-01-03"
+  },
+  "he:101236003": {
+   "acronym": "Le Colaz",
+   "title": "Le' Colaz: Building an Adaptable Future Brick by Brick through A Comprehensive Framework for Circular, Secure, and AI-Optimized Sustainable Construction",
+   "startDate": "2025-09-01",
+   "endDate": "2029-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D4-02-04"
+  },
+  "he:101236400": {
+   "acronym": "Bio4UP",
+   "title": "Sustainable biochar-enhanced upcycling solutions for Zero-Waste valorization of organic waste into circular economy products",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2024-SE-01-01"
+  },
+  "he:101234808": {
+   "acronym": "BIOVAL",
+   "title": "Integrated BIOrefinery to VALorize CO2 and biomass for the co-production of advanced biofuels and bioproducts",
+   "startDate": "2025-10-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-02-03"
+  },
+  "he:101235557": {
+   "acronym": "ENHANCEMENT",
+   "title": "Emissions mitigatioN tHrough cArboN CapturE froM bioENergy and its application in hard to abaTe industry",
+   "startDate": "2025-11-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-02-12"
+  },
+  "he:101235635": {
+   "acronym": "SOLAR-MOVE",
+   "title": "SOLAR Photovoltaic to MOVE for Systems Integration",
+   "startDate": "2025-11-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-02-05"
+  },
+  "he:101235705": {
+   "acronym": "ATLANTIC",
+   "title": "Advancing Technological Leap in the Area of floating offshore wind turbines Needed for a Transition to Innovative Clusters of green energy",
+   "startDate": "2025-10-01",
+   "endDate": "2029-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-02-09"
+  },
+  "he:101235645": {
+   "acronym": "PVSmile",
+   "title": "Digitalizing the Lifecycle of Community-Integrated PV Systems for Smart Grid-Ready and Inclusive Energy Communities",
+   "startDate": "2025-11-01",
+   "endDate": "2028-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2024-D3-02-06"
+  },
+  "he:101239401": {
+   "acronym": "periASTY",
+   "title": "Flexibly adjustable mobility, energy, industry, and governance innovations to improve decarbonisation of periurban areas and accelerate their integration in the transition towards climate neutrality",
+   "startDate": "2026-01-01",
+   "endDate": "2028-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2024-CIT-01-04"
+  },
+  "he:101248619": {
+   "acronym": "Low Cost Isolation",
+   "title": "Low-Cost Seismic Isolation for the Developing World",
+   "startDate": "2026-02-01",
+   "endDate": "2027-07-31",
+   "status": "SIGNED",
+   "topics": "ERC-2025-POC"
+  },
+  "he:101181230": {
+   "acronym": "SOLUCIR",
+   "title": "SOLUTIONS FOR CIRCULAR WATER AND DECENTRALISATION",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-CircBio-02-4-two-stage"
+  },
+  "he:101181343": {
+   "acronym": "QleanUP",
+   "title": "A HOLISTIC APPROACH TOWARDS HIGH QUALITY URBAN WATER THROUGH EFFECTIVE MONITORING AND URBAN WATER MANAGEMENT PLANNING",
+   "startDate": "2026-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2024-ZEROPOLLUTION-02-1-two-stage"
+  },
+  "he:101239566": {
+   "acronym": "SpurUP",
+   "title": "Sustainable Peri-Urban framework for Climate Neutral development",
+   "startDate": "2026-01-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2024-CIT-01-04"
+  },
+  "he:101257530": {
+   "acronym": "ALERT",
+   "title": "MULTIANALYTE DIGITAL SENSING WITH QR-CODE MICRONEEDLES FOR MINIMALLY INVASIVE EARLY DIAGNOSIS OF ALZHEIMER",
+   "startDate": "2026-03-01",
+   "endDate": "2029-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2025-PATHFINDEROPEN"
+  },
+  "he:101261763": {
+   "acronym": "TERRA-MED",
+   "title": "An Interregional PhD Programme for Advancing Sustainability and Climate Resilience in Occitania, Balearic Islands, and Catalonia",
+   "startDate": "2027-01-01",
+   "endDate": "2031-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-COFUND-01-01"
+  },
+  "he:101287957": {
+   "acronym": "CLUSTREL",
+   "title": "Seizure Cluster Relief through Smart Therapeutic Management",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2025-TRANSITIONOPEN"
+  },
+  "he:101265561": {
+   "acronym": "ThomUS",
+   "title": "The Thomist Connection: Conversion, Culture, and Civilization in US Higher Education (1930s-1950s)",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-PF-01-01"
+  },
+  "he:101257652": {
+   "acronym": "SWIRFlex-DT",
+   "title": "Advanced Organic Semiconductor Materials for Flexible SWIR Photodetection",
+   "startDate": "2026-04-01",
+   "endDate": "2029-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-EIC-2025-PATHFINDEROPEN"
+  },
+  "he:101271064": {
+   "acronym": "SeaThrive",
+   "title": "SUPPORTING MARITIME ALTERNATIVE FUEL PROJECTS",
+   "startDate": "2026-04-01",
+   "endDate": "2028-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D5-16"
+  },
+  "he:101272957": {
+   "acronym": "ExTEMPORE",
+   "title": "Extant Traces of Extemporaneous Modern Poetry and its Outspread and Reception in Europe",
+   "startDate": "2026-09-16",
+   "endDate": "2029-09-15",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-PF-01-01"
+  },
+  "he:101283681": {
+   "acronym": "NatHum",
+   "title": "Humanism and Nationalism: Reconsidering Zionism after the First World War, 1918–1938",
+   "startDate": "2027-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-PF-01-01"
+  },
+  "he:101298721": {
+   "acronym": "IRIS Africa",
+   "title": "IRIS Africa: Intelligent and Responsible Innovation with GenAI for Societal impact",
+   "startDate": "2026-05-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2025-04-HUMAN-08"
+  },
+  "he:101271620": {
+   "acronym": "IAM-CC",
+   "title": "A Competence Centre to assess and advance societal readiness towards adoption of Innovative Air Mobility solutions to increase social welfare",
+   "startDate": "2026-06-01",
+   "endDate": "2029-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D6-11"
+  },
+  "he:101270728": {
+   "acronym": "H4PERION",
+   "title": "Hydrogen FOR Performance Enhancement and Reliable Ice OperatioN",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D5-10"
+  },
+  "he:101270569": {
+   "acronym": "PULSE",
+   "title": "Pioneering User-centric wireless, smart and bi-directionaL charging Solutions for Electric light-duty vehicles",
+   "startDate": "2026-05-01",
+   "endDate": "2029-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D5-01"
+  },
+  "he:101270947": {
+   "acronym": "AWESOME",
+   "title": "Advanced Wind Energy System Optimisation & Monitoring for Efficiency",
+   "startDate": "2026-05-01",
+   "endDate": "2029-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D5-15"
+  },
+  "he:101269929": {
+   "acronym": "SYSTEMICO",
+   "title": "A systemic multisectoral multi-stakeholder approach for coupling circularity and climate mitigation in industry, cities and regions",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2025-04-CIT-01"
+  },
+  "he:101293474": {
+   "acronym": "TiBeRIUM",
+   "title": "Titanium and Beryllium for European Resilience and Innovative Utilization of Minerals",
+   "startDate": "2026-05-01",
+   "endDate": "2030-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-62"
+  },
+  "he:101268715": {
+   "acronym": "HydroPulse",
+   "title": "Hydropower for Participatory Upscaling of Local Solutions and Ecosystem-based strategies",
+   "startDate": "2026-06-01",
+   "endDate": "2029-11-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-02-D3-04"
+  },
+  "he:101267365": {
+   "acronym": "SENSEI",
+   "title": "SOCIETAL-READY SAFE AND TRANSPARENT HUMAN-TECHNOLOGY INTERACTIONS FOR THE AUTOMATED MOBILITY ECOSYSTEM",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-04-D6-12"
+  },
+  "he:101269287": {
+   "acronym": "BioHAVEN",
+   "title": "Boosting H2 production from high water content biowaste with negative carbon emissions",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-02-D2-08"
+  },
+  "he:101269212": {
+   "acronym": "ANEMOS",
+   "title": "Automated and sustaiNablE digital Manufacturing fOr reSilient and integrated wind energy systems",
+   "startDate": "2026-05-01",
+   "endDate": "2029-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-02-D3-06"
+  },
+  "he:101288591": {
+   "acronym": "SENTRY",
+   "title": "A Precision Agriculture Solution for Plant Pathogen Surveillance and Risk Assessment.",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-02-FARM2FORK-05"
+  },
+  "he:101334332": {
+   "acronym": "NATCULT WATERFUTURES",
+   "title": "Integrating Cultural And Natural Values in reimagining Urban WaterscapE Futures",
+   "startDate": "2026-09-01",
+   "endDate": "2029-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2025-TALENTS-01-01"
+  },
+  "he:101294359": {
+   "acronym": "WISER",
+   "title": "Waste-derived innovative solutions for the secured and sustainable supply of semiconductor raw materials to Europe",
+   "startDate": "2026-05-01",
+   "endDate": "2030-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-63"
+  },
+  "he:101294465": {
+   "acronym": "ACT2Flex",
+   "title": "Flexible, Sustainable and Digitally-Enabled Solutions for Industrial Process Transformation",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-TWIN-TRANSITION-32"
+  },
+  "he:101288599": {
+   "acronym": "SUSTAINCrop",
+   "title": "KNOWLEDGE EXCHANGE FOR ASSESSING ENVIRONMENTAL IMPACTS OF CROP PRODUCTION IN BIO-BASED INDUSTRIAL SYSTEMS",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-01-ZEROPOLLUTION-02"
+  },
+  "he:101269565": {
+   "acronym": "SE-HYDRO",
+   "title": "Socially and Environmentally harmonized HYDRopower Operations",
+   "startDate": "2026-05-01",
+   "endDate": "2029-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2025-02-D3-04"
+  },
+  "he:101291624": {
+   "acronym": "DRAGONS",
+   "title": "DRAGONS: Diffusing biodiversity Response-able Action and awareness raising through citizen empowerment, inclusive engagement and innovative GOvernance of Nature and Society",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-01-BIODIV-09"
+  },
+  "he:101291100": {
+   "acronym": "EQUATERRA",
+   "title": "Healing the Land, Rebuilding the Future",
+   "startDate": "2026-09-01",
+   "endDate": "2030-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-01-CIRCBIO-13"
+  },
+  "he:101292399": {
+   "acronym": "InGaGe",
+   "title": "In, Ga, Ge, Sb  and As Semiconductor Raw Material Production from European Resources",
+   "startDate": "2026-05-01",
+   "endDate": "2030-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-63"
+  },
+  "he:101292550": {
+   "acronym": "ReTREEaSURE",
+   "title": "RECOVERY OF TREE RESOURCES FOR SUSTAINABLE USE IN RENEWABLE CHEMISTRY",
+   "startDate": "2026-09-01",
+   "endDate": "2030-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-CBE-2025-RIA-01"
+  },
+  "he:101291795": {
+   "acronym": "ORBIT",
+   "title": "Operationalisation of Robust Bio-based and Industrial PEF Tools for Circular Compliance and Eco-Design",
+   "startDate": "2026-09-01",
+   "endDate": "2030-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-01-CIRCBIO-03"
+  },
+  "he:101294649": {
+   "acronym": "ReSiLient",
+   "title": "Innovative Primary Substitution and Secondary Valorisation Routes for Europe's Silicon and Silicon Carbide Semiconductor Raw Material Value Chains",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-63"
+  },
+  "he:101295317": {
+   "acronym": "ECOPILOT",
+   "title": "ECOPILOT: A Conversational PEF Copilot for Safe-and-Sustainable Furniture & Mattresses - From Data Gaps to Design Decisions",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-52"
+  },
+  "he:101296397": {
+   "acronym": "PROTEUS",
+   "title": "PROTEUS: The Copernicus Agent for Next-Generation Environmental Intelligence",
+   "startDate": "2026-09-01",
+   "endDate": "2030-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-2025-02-SPACE-45"
+  },
+  "he:101299898": {
+   "acronym": "Exchange-Wind",
+   "title": "EXPERIMENTAL & COMPUTATIONAL HYBRID ASSESSMENT FOR RESILIENT, NEW GENERATION FLOATING WIND FARMS.",
+   "startDate": "2026-07-01",
+   "endDate": "2030-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-SE-01-01"
+  },
+  "he:101296089": {
+   "acronym": "MEDCONNECT",
+   "title": "Mediterranean Lighthouse CONNECTivity Platform for Scaling Up Solutions and Regional Partnerships",
+   "startDate": "2026-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2025-03-OCEAN-07"
+  },
+  "he:101287789": {
+   "acronym": "HUMAIN",
+   "title": "HUMAIN: Navigating AI for Resilient and Sustainable Cultural & Creative Ecosystems",
+   "startDate": "2026-06-01",
+   "endDate": "2029-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL2-2025-01-HERITAGE-04"
+  },
+  "he:101294211": {
+   "acronym": "DiversEAFy",
+   "title": "Diverse EAF steelmaking innovations towards system carbon neutrality",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-TWIN-TRANSITION-37"
+  },
+  "he:101292674": {
+   "acronym": "MIRRI-FIRM",
+   "title": "Making MIRRI FAIR for Globally Impactful Research",
+   "startDate": "2026-10-01",
+   "endDate": "2030-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-INFRA-2025-01-DEV-03"
+  },
+  "he:101294321": {
+   "acronym": "AGILE",
+   "title": "ADVANCED RECONFIGURABILITY LEVERAGED ON AN AGENTIC-AI FRAMEWORK BOOSTING PROCESS INDUSTRIES FLEXIBILITY AND EFFICIENCY",
+   "startDate": "2026-09-01",
+   "endDate": "2030-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-TWIN-TRANSITION-32"
+  },
+  "he:101291351": {
+   "acronym": "RISE-UP BIO",
+   "title": "Research Infrastructure Services in Biotechnology to support Biomanufacturing",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-INFRA-2025-01-SERV-02"
+  },
+  "he:101294532": {
+   "acronym": "LiCuPlus",
+   "title": "Sustainable Technological Solutions for Copper, Lithium and Minor Metals including CRMs-From Extraction to Processing in Strategic EU-Chile Partnership",
+   "startDate": "2026-06-01",
+   "endDate": "2030-05-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL4-INDUSTRY-2025-01-MATERIALS-62"
+  },
+  "he:101296208": {
+   "acronym": "CLIMACARE",
+   "title": "CLIMACARE: CLIMATE-RESILIENT ADAPTIVE ENVIRONMENTS FOR URBAN HEALTH AND SOCIAL EQUITY",
+   "startDate": "2026-05-01",
+   "endDate": "2030-04-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-MISS-2025-01-CLIMA-04"
+  },
+  "he:101308816": {
+   "acronym": "INFRA-CARE",
+   "title": "Nurturing INFRAstructures of CARE by Centering Culture, Nature, and Solidarity in the Green Transition",
+   "startDate": "2026-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-NEB-2025-01-PARTICIPATION-02"
+  },
+  "he:101311964": {
+   "acronym": "MOBIDIC",
+   "title": "hybrid MOdel-Based optImal DesIgn and Control of energy systems​",
+   "startDate": "2027-03-01",
+   "endDate": "2031-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101308785": {
+   "acronym": "SpaceUp",
+   "title": "Scaling Up Sustainable Use of Under-used Areas",
+   "startDate": "2026-07-01",
+   "endDate": "2029-06-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-NEB-2025-01-REGEN-03"
+  },
+  "he:101312622": {
+   "acronym": "ELLE",
+   "title": "ELLE: European Doctoral Network on Secure and Safe Artificial Intelligence in the Age of Foundation Models",
+   "startDate": "2027-03-01",
+   "endDate": "2031-02-28",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101311970": {
+   "acronym": "MORPHEOS",
+   "title": "neuroMORPHic fluidic circuits Enabled by artificial iOn channelS",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101229459": {
+   "acronym": "READy",
+   "title": "Connecting human brain structure to function within the READing circuitry",
+   "startDate": "2026-11-01",
+   "endDate": "2031-10-31",
+   "status": "SIGNED",
+   "topics": "ERC-2025-COG"
+  },
+  "he:101312678": {
+   "acronym": "SkillCirc",
+   "title": "Empowering Innovation for a Sustainable Plastic Future",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101312654": {
+   "acronym": "STEP-UP",
+   "title": "Safe, Thriving and Engaged Pedestrians in Urban Public Spaces",
+   "startDate": "2026-09-01",
+   "endDate": "2031-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101311180": {
+   "acronym": "DEEP-HEALTH",
+   "title": "STRENGTHENING RESEARCH EXCELLENCE AND INNOVATION IN DIGITAL HEALTH ACROSS WIDENING EUROPE",
+   "startDate": "2026-10-01",
+   "endDate": "2031-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2025-01-ACCESS-01"
+  },
+  "he:101311011": {
+   "acronym": "AI-CIRCLE",
+   "title": "Excellence for digital transformation and business modelling solutions for the circular economy",
+   "startDate": "2026-10-01",
+   "endDate": "2030-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2025-01-ACCESS-01"
+  },
+  "he:101312165": {
+   "acronym": "AI4Power",
+   "title": "AI4Power: Artificial Intelligence for low carbon Power systems",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2025-DN-01-01"
+  },
+  "he:101311070": {
+   "acronym": "CIRC4FOOD",
+   "title": "The CIRC4FOOD Alliance: A New Ecosystem for Circular and Sustainable Functional Foods",
+   "startDate": "2026-10-01",
+   "endDate": "2030-09-30",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2025-01-ACCESS-01"
+  },
+  "he:101318800": {
+   "acronym": "SENSE",
+   "title": "Scalable, Energy-Efficient, Safe, Cooperative Complex-Environment Perception Systems and Architectures for Higher Automation",
+   "startDate": "2026-11-01",
+   "endDate": "2029-10-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-01-D6-03"
+  },
+  "he:101292459": {
+   "acronym": "6G-Holonet",
+   "title": "6G-Holonet",
+   "startDate": "2026-09-01",
+   "endDate": "2029-08-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-JU-SNS-2025-02-STREAM-D-01"
+  },
+  "he:101344430": {
+   "acronym": "C4EtOH",
+   "title": "Al-Enabled Integrated CO2-to-Ethanol Technology via Direct Air Capture and Hydrogenation",
+   "startDate": "2027-02-01",
+   "endDate": "2031-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2026-SE-01-01"
+  },
+  "he:101326392": {
+   "acronym": "PELAGOS",
+   "title": "PREDICTIVE ENVIRONMENTAL LEARNING & ADAPTIVE GOVERNANCE FORFFSHORE WIND SEASCAPES: CUMULATIVE EFFECTS, MONITORING & NATURE POSITIVE COEXISTENCE ACROSS EUROPEAN SEAS",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D3-08"
+  },
+  "he:101344715": {
+   "acronym": "REFLEX-REC",
+   "title": "Resilient and Flexible Multi-Vector REC: A Hierarchical Game-Theoretic Decision-Making Support Platform",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2026-SE-01-01"
+  },
+  "he:101326030": {
+   "acronym": "EU4ENER",
+   "title": "EUropean energy communities empowered for grid-integrated, cross-sectoral and co-owned ENERgy future",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D3-20"
+  },
+  "he:101326336": {
+   "acronym": "SPHERE",
+   "title": "Socio-technical PED Twins for Holistic Governance, Energy District Replication and Evolution",
+   "startDate": "2027-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D4-04"
+  },
+  "he:101326137": {
+   "acronym": "GENESIS-EU",
+   "title": "GENErative digital Spine for Integrated energy Systems in EUrope​",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D3-19"
+  },
+  "he:101326380": {
+   "acronym": "GenAISIS",
+   "title": "A Pan-European Generative AI-based Digital Spine for a Software-defined Interoperable Smart Energy System",
+   "startDate": "2027-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D3-19"
+  },
+  "he:101326603": {
+   "acronym": "DEOS",
+   "title": "Digitalising Energy and Optimising Flexibility in Smart and Efficient Buildings",
+   "startDate": "2027-01-01",
+   "endDate": "2029-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL5-2026-02-D4-02"
+  },
+  "he:101334592": {
+   "acronym": "GENDER-ENGINES",
+   "title": "Transforming Engineering and Business Schools into Engines for Inclusive Gender Equality and Innovation",
+   "startDate": "2027-02-01",
+   "endDate": "2030-01-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-WIDERA-2026-06-ERA-02"
+  },
+  "he:101270386": {
+   "acronym": "ForestGear",
+   "title": "FORESTGEAR: FOREST AND FRESHWATER ECOSYSTEMS RESTORATION INTERREGIONAL STRATEGIES FOR GREEN ADAPTATION AND RESILIENCE",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-01-BIODIV-01-two-stage"
+  },
+  "he:101270257": {
+   "acronym": "HOMEWISE",
+   "title": "Fostering Collaborative Behavioural Dynamics and AI-Driven Solutions for Household Food Waste Intelligent Sustainability and Engagement",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-CL6-2025-02-FARM2FORK-04-two-stage"
+  },
+  "he:101344164": {
+   "acronym": "EPIC-AM",
+   "title": "Evolutionary Programming and Intelligent Control for Additive Manufacturing of Shape-Morphing Structures",
+   "startDate": "2027-01-01",
+   "endDate": "2030-12-31",
+   "status": "SIGNED",
+   "topics": "HORIZON-MSCA-2026-SE-01-01"
+  }
+ },
  "ets": {
-  "error": "no sharing token",
+  "error": "no xlsx in share",
   "log": [
    "share page: https://sdi.eea.europa.eu/webdav/datastore/public/eea_t_eu-emission-trading-scheme_p_2005-2025_v03_r00",
-   "token found: False"
+   "PROPFIND https://sdi.eea.europa.eu/webdav/datastore/public/eea_t_eu-emission-trading-scheme_p_2005-2025_v03_r00/ -> HTTP 403",
+   "files: []; using None"
   ]
  }
 }
