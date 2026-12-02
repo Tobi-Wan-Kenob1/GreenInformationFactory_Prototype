@@ -157,6 +157,34 @@ def cordis_projects(archives: Path, ids: set) -> Dict[str, Dict[str, Any]]:
     return out
 
 
+def scope_matches(archives: Path, study: Path, frame_ids: set) -> Dict[str, Any]:
+    """Which B.6 scope keywords matched each frame project, with the registered rule and text."""
+    from gif import cordis
+    import wp3_outcomes as O
+    out: Dict[str, Any] = {}
+    for arm in ("A1", "A2"):
+        kw = json.loads((study / "data" / f"frozen-{arm}" / "manifest.json").read_text())["keywords"]
+        out[arm] = {"keywords": kw, "projects": {}}
+    texts: Dict[str, str] = {}
+    for prog, fname in (("fp7", "cordis-fp7projects-csv.zip"), ("h2020", "cordis-h2020projects-csv.zip"),
+                        ("he", "cordis-HORIZONprojects-csv.zip")):
+        path = archives / fname
+        if not path.exists():
+            continue
+        members = cordis.read_csv_members(zipfile.ZipFile(path))
+        items, _ = O.outcome_projects(members, prog, cordis)
+        texts.update({p["id"]: p["text"] for p in items if p["id"] in frame_ids})
+    for arm in out:
+        for pid, text in texts.items():
+            hits = {}
+            for k in out[arm]["keywords"]:
+                m = cordis.term_pattern([k]).search(text)
+                if m:
+                    hits[k] = text[max(0, m.start() - 100): m.end() + 100]
+            out[arm]["projects"][pid] = hits
+    return out
+
+
 # ---------------------------------------------------------------- Eurostat
 
 def jsonstat_rows(js: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -356,6 +384,10 @@ def run(study: Path, archives: Path, out: Path) -> Dict[str, Any]:
     frame_ids = {p for c in cases for p in c["frame_projects"]}
     he_ids = {f"he:{r['projectID']}" for c in cases for r in rows.get(c["key"], []) if r["programme"] == "he"}
     result["projects"] = cordis_projects(archives, frame_ids | he_ids)
+    try:
+        result["scope_matches"] = scope_matches(archives, study, frame_ids)
+    except Exception as exc:                                     # noqa: BLE001
+        result["scope_matches"] = {"error": f"{type(exc).__name__}: {exc}"}
     print("projects:", len(result["projects"]), "with reports:",
           sum(1 for v in result["projects"].values() if v.get("reports")), flush=True)
     result["ets"] = ets_scan(ETS_NAMES)
