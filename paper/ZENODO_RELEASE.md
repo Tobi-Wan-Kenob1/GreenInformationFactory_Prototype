@@ -36,7 +36,7 @@ study). Everything else is as committed.
 | `paper/cases/` | Ten Tier B case dossiers: register data, and case work done on 2026-12-02 with every statement tagged by source (protocol B.12). |
 | `paper/results/casework/` | The register and web evidence behind the case work (CORDIS, Eurostat, GLEIF, company register, websites, Wayback Machine), collected by workflow. |
 | `paper/analysis/` | Every script that produced the files above, with tests. |
-| `.github/workflows/` | The one-shot workflows that ran each step. Each one checks out this study and the tool at a pinned commit. |
+| `.github/workflows/` | The workflows that ran each step. Each one checks out this study and the tool at a pinned commit. The registered steps refuse a second run; the case-work evidence collection can be re-run, and each run is committed. |
 
 ## Reproducing the analysis
 
