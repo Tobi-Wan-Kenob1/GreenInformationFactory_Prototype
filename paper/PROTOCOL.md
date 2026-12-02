@@ -1078,3 +1078,19 @@ Results are in `results/relevance/RELEVANCE.md`.
 - **Two of them trace to matching.** *land* reached a fisheries project through
   "landings", the leading-boundary rule at work. *transport* reached a mercury
   project in its literal sense.
+
+### B.10 2026-12-02 — personal metadata removed from the returned workbooks
+The three returned workbooks recorded who last saved them, in
+`docProps/core.xml`, and the folder each was saved from, which contains a user
+name, in `xl/workbook.xml`. Raters are named in the author contributions, not
+in the data, so both fields were removed from all three files. Every other part
+of each file is byte for byte unchanged. Ratings and notes read back identical,
+and rescoring with `relevance_score.py` reproduces `RELEVANCE.md` and
+`relevance-result.json` exactly. The checksums change accordingly:
+
+| File | SHA-256 before (`237f199`) | SHA-256 after |
+|---|---|---|
+| `rater1.xlsx` | `d9059ef2aa0fbd3d…` | `e40930e697dde305…` |
+| `rater2-first-return.xlsx` | `d7eadd5ac34d036c…` | `9333ff67c66b3005…` |
+| `rater2.xlsx` | `d7b975bf0cf1d67a…` | `bb1dce3c99601937…` |
+
