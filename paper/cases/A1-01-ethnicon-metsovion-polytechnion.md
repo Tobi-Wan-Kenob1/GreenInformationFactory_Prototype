@@ -741,29 +741,38 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2009-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** A public university. The website is live, with dated content to 2026 [W]. CORDIS records were updated as recently as 2026-11 [R].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** EU participations rose from 55 before *T* (€17.0 m), to 102 in 2010–2012 (€32.2 m), to 552 afterwards (€240.4 m).
+  - The later participations include 266 under Horizon Europe, of which 56 are as coordinator.
+- **Size.** Not a sampling property. A university's size is not comparable with the firms in the sample, so none is reported.
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case.** Regional figures are not reported (§9.2).
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked.** The EEA Union Registry extract refused access (HTTP 403) on 2026-12-02 [R].
+- A university is unlikely to operate an ETS installation, but that was not verified.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Sampled through two frame projects.**
+  - EcoWater (fp7:282882, coordinator): meso-level eco-efficiency indicators for water-use systems. Its case studies include a shift from rainfed to irrigated agriculture. It passed the scope filter on *agriculture* [R].
+  - NRG4Cast (fp7:600074): energy-network forecasting. It passed only on *mining*, in the sense of "data mining" and "stream mining" [R].
+- **What follows *T*.** Efficiency and circularity work continues at scale. Projects coordinated under Horizon Europe include:
+  - EuReComp and PRecycling (composites and plastics recycling);
+  - CRONUS (biogenic gases to biofuels);
+  - IAM COMPACT (integrated assessment modelling) [R].
+- **No specific link.** None of this is specific to agriculture or mining. The trajectory is that of a large technical university, which takes part in almost every topic, so the sampled topic does not single it out.
 
 ### Sources
-- 
-
+- [R] CORDIS FP7/H2020/HE organisation and project files; `results/casework/sources.json`.
+- [W] https://www.ntua.gr/en/

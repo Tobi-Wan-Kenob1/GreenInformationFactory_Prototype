@@ -1100,3 +1100,28 @@ The two raters are now co-authors. On 2026-12-02, before any case work, the PI
 checked every co-author's institution against the ten sampled organisations.
 None matched, so the sample stands as drawn. The institutions are not listed
 here; authors and affiliations are given in the paper.
+
+### B.12 2026-12-02 — Tier B case work
+Done as desk research on 2026-12-02. The dossiers in `cases/` tag each statement by source:
+- a register or open dataset;
+- the organisation's own website;
+- a web-search result that could not be opened from the study environment, marked for checking.
+
+The register and web evidence was collected on a GitHub runner by
+`wp4_casework_sources.py`, because the study environment cannot reach those
+hosts. It is in `results/casework/sources.json`, which the workflow commits
+after each run, so earlier runs remain in the history.
+
+- **Status.** Eight of the ten organisations are operating; one of them, Boerenverstand, continues under a successor legal form (inferred).
+  - One exited by merger: Fundación LEIA into Tecnalia, 2010–11.
+  - One is unknown: Doren & Köster's website is online but undated since 2011. It is not counted as dissolved.
+  - Attrition is therefore one exit and one unknown, both in A1.
+- **The scope filter admitted out-of-scope projects through a literal match.**
+  - The B.6 keyword *mining* matched "data mining" or "text mining" in four of the nine frame projects: NRG4Cast, KAP, AEOLIX and PD_manager.
+  - Four sampled organisations are in the frame only through that match: LEIA, UNIMORE, OFAE and Biotronics 3D.
+  - No sampled organisation works in mining.
+  - This is the same literal-match failure the relevance check found (B.9). It is reported as a finding, and the sample is not re-drawn: B.6 was itself a deviation, and a third draw chosen after seeing the second would make the sample a matter of choice.
+- **Regional context** is reported only for the agricultural and forestry cases (§9.2): COTR, Boerenverstand, Forstware and CTFC. Eurostat NUTS 2021/2024 codes are used, and are assigned from the CORDIS city where the row has none.
+- **ETS check not made.** The EEA Union Registry extract refused access (HTTP 403 on the WebDAV listing) on 2026-12-02. None of the ten operates an industrial installation in the ordinary sense, but that was not verified.
+- **No causal attribution** (§9.3). The *Mechanism* sections describe lines of activity, not effects of the tool's topics.
+

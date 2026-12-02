@@ -15,3 +15,22 @@ generated; the case-work sections are filled in by hand and dated.
 | [A2-3](A2-03-biotronics-3d-limited.md) | BIOTRONICS 3D LIMITED | PRC | UK | 7 |
 | [A2-4](A2-04-forstware-informationssysteme-gmbh.md) | FORSTWARE INFORMATIONSSYSTEME GMBH | PRC | DE | 2 |
 | [A2-5](A2-05-consorci-centre-de-ciencia-i-tecnologia-forestal.md) | CONSORCI CENTRE DE CIENCIA I TECNOLOGIA FORESTAL DE CATALUNYA | REC | ES | 35 |
+
+## Case work summary (2026-12-02)
+
+Evidence: `results/casework/sources.json`, collected by `.github/workflows/wp4-casework-sources.yml`.
+
+| Case | Status today | Scope keyword that admitted the frame project | EU participations: before *T* / first three years / later |
+|---|---|---|---|
+| A1-1 NTUA | Operating | *agriculture* (EcoWater); *mining* as "data mining" (NRG4Cast) | 55 / 102 / 552 |
+| A1-2 COTR | Operating | *agriculture* | 0 / 1 / 0 |
+| A1-3 Boerenverstand | Operating as B.V. (successor form, inferred) | *agriculture* | 0 / 1 / 0 |
+| A1-4 Doren & Köster | Unknown (site online, nothing dated after 2011) | *agriculture* | 0 / 1 / 0 |
+| A1-5 Fundación LEIA | Exited: merged into Tecnalia, 2010–11 | *mining* as "data mining" only | 1 / 1 / 0 |
+| A2-1 UNIMORE | Operating | *mining* as "data mining" only | 63 / 22 / 161 |
+| A2-2 OFAE | Operating | *mining* as "data mining" only | 0 / 1 / 0 |
+| A2-3 Biotronics 3D | Operating (Companies House: Active) | *mining* as "data mining" only | 2 / 3 / 2 |
+| A2-4 Forstware | Operating | *biomass*, *raw materials* | 1 / 1 / 0 |
+| A2-5 CTFC | Operating | *agriculture*, *biomass* | 11 / 3 / 21 |
+
+The ETS check could not be made: the EEA Union Registry extract refused access (HTTP 403) on 2026-12-02.

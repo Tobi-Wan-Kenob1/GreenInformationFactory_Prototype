@@ -31,29 +31,37 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2009-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Exited by merger.**
+  - Fundación LEIA was one of eight Basque technology centres merged into Tecnalia Research & Innovation. The merger was approved in July 2010, with Labein as the absorbing entity, and took legal effect on 1 January 2011 [S: CORDIS news item 18427 and trade press].
+  - The successor, FUNDACION TECNALIA RESEARCH & INNOVATION, is ACTIVE in GLEIF [R]. Its website reports 1,512 employees [W].
+  - The domain leia.es no longer answers. Its last Wayback capture is 2022-04 [R].
+- **In the sample under §5.2.** Exits stay in the sample, and this one is reported as attrition.
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** Two participations: fp7:247794 (2009-12, €77,072) and the frame project KAP (fp7:260111, from 2010-09) with an EC contribution of €0.
+- A zero contribution in a project starting two months after the merger was approved is consistent with the share passing to the successor. That is inferred, not documented.
+- No later participations under the LEIA name.
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case.** Regional figures are not reported.
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R].
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** KAP is about monitoring knowledge and performance in manufacturing.
+- **Admitted only by a literal match.** It passed the scope filter only on *mining*, in "data mining" [R]. Neither the project nor the organisation is in agriculture or mining.
+- **Connection.** None to the study's scope. The case documents how the scoped frame admits projects through a literal match, and it records one exit by merger.
 
 ### Sources
-- 
-
+- [R] CORDIS; GLEIF (Tecnalia); Wayback CDX for leia.es.
+- [W] https://www.tecnalia.com/en
+- [S] CORDIS news, https://cordis.europa.eu/article/id/18427-major-new-private-research-institution-created-in-basque-country; construible.es (2010-08-18).

@@ -30,29 +30,33 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2013-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** The website https://www.ofae.gr is live, with dated content to 2026 [W].
+  - It describes OFAE as a second-tier professional organisation representing Greek owners of trucks in international transport [W].
+  - The press reports its positions in 2025–2026 on fleet renewal, fuel prices and road-traffic rules [S].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** One EU participation: AEOLIX (h2020:690797, 2016–2019, €72,500). None before or after.
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case.** Regional figures are not reported.
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R]. A federation is not an ETS operator. Road freight sits under the separate ETS2 from 2027, which is outside this study.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** AEOLIX passed the scope filter only on *mining* ("data mining") [R].
+- **Connection.** The federation's later public agenda is the economics of an ageing fleet [S], not digital logistics. No follow-up to the project is visible.
+- **Same frame project as A2-1.** This case and UNIMORE share AEOLIX, so they share a starting point (B.6).
 
 ### Sources
-- 
-
+- [R] CORDIS.
+- [W] https://www.ofae.gr
+- [S] powergame.gr, skai.gr and parapolitika.gr items on OFAE, 2025–2026.

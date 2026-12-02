@@ -36,29 +36,40 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2013-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** BIOTRONICS 3D LIMITED (company number 05029338) is *Active* at Companies House [R].
+  - It was incorporated on 29 January 2004.
+  - Its last accounts run to 31 December 2024; the next are due by 31 December 2026.
+  - Its last confirmation statement is dated 29 January 2026.
+  - SIC codes: 62012 (software development) and 63110 (data processing and hosting).
+- **Website.** Live. It presents a cloud imaging platform for remote radiology [W].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** Seven EU participations:
+  - two before *T* (€0.81 m);
+  - three in 2014–2016 (€0.87 m);
+  - two afterwards (€0.90 m), the last being h2020:952159 (prostate-cancer AI platform, from 2020-10).
+- **Size.** Self-declared as an SME in its H2020 participations [R]. Turnover and employment were not consulted (§9.2).
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case.** Regional figures are not reported.
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R]. A software firm is not an ETS operator.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** PD_manager (h2020:643706, 2015–2018) built an mHealth platform for Parkinson's disease. Its cloud backend is described as built on 3DNet, the company's platform [S: PMC7367523].
+  - It passed the scope filter only on *mining* ("data mining studies") [R].
+- **Connection.** The company's line is consistent: medical imaging and clinical data platforms, before and after *T*. Nothing connects it to agriculture or mining. This is the clearest instance of the literal match admitting an out-of-scope case.
 
 ### Sources
-- 
-
+- [R] CORDIS; Companies House overview page for 05029338.
+- [W] https://biotronics3d.com
+- [S] https://pmc.ncbi.nlm.nih.gov/articles/PMC7367523

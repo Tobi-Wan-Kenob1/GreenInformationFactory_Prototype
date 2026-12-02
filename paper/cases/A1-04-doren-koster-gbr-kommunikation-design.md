@@ -30,29 +30,32 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2009-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Undetermined.** The website of *Dorén + Köster*, a graphic-design studio in Berlin, is live. Its newest copyright year is 2011 and it shows no later dated content [W]. Wayback captures run from 2002 to 2026-10 [R].
+- **No register record.** A GbR is not entered in the commercial register, and GLEIF has no record [R].
+- **Classification.** Recorded as *status unknown*, not as dissolved. A live but undated site is no evidence either way.
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** One EU participation: FOODMETRES (fp7:312185, 2012–2015, €25,200). None before or after.
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case** (a design firm). Regional figures are not reported.
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R]. Not an ETS operator.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** FOODMETRES passed the scope filter on *agriculture* [R].
+- **Role in the project.** The site describes design for books, brochures, posters and websites [W]. The firm's role in FOODMETRES was most likely communication design. That is inferred from its trade, not documented.
+- **No connection.** None between the sampled topic and the firm's work is visible. The register frame reaches service providers to a consortium as well as its research partners. That is a property of the frame, not a finding about the tool.
 
 ### Sources
-- 
-
+- [R] CORDIS; Wayback CDX for doren-koester.de.
+- [W] http://www.doren-koester.de

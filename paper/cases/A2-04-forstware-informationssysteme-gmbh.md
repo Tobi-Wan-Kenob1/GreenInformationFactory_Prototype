@@ -31,29 +31,36 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2013-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** The website https://www.forstware.de is live, last modified in January 2024, with copyright 2024 [W]. The CORDIS-era domain geomail.biz redirects to it [W].
+  - The site lists forestry GIS, inventory and timber-logistics software: GeoMail, PIA, FE-DB, INV-DB [W].
+- **Register (unverified).** A credit-data listing gives HRB 580767 (register court Freiburg) and incorporation in 1990 [S].
+- **No GLEIF record** [R].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** Two EU participations: INFRES (fp7:311881, 2012, €27,300; forest-residue biomass supply) and the frame project Forwarder2020 (h2020:727883, 2016–2019, €64,925). None after.
+- **Size.** Self-declared as an SME in H2020 [R].
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Forestry case,** reported with the agricultural cases, since NACE A includes forestry [R]. Region: Tübingen (`DE14`).
+  - Employment in NACE A was 19.7 thousand in 2013 and 16.7 thousand in 2023: 2.0 % and 1.5 % of the total (Eurostat).
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R]. A software firm is not an ETS operator.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** Forwarder2020 developed a smart forest forwarder. It passed the scope filter on *biomass* and *raw materials* [R].
+- **Reported results (unverified).** The project reported a suspended cabin at TRL 8 and a prototype close to serial production [S]. These are the consortium's own figures.
+- **Connection.** A consistent line: timber logistics software, then forest-biomass logistics (INFRES), then forwarder operations (Forwarder2020). The sampled topic, *management* within *efficiency*, fits the firm's product line. There was no EU follow-up after 2019.
 
 ### Sources
-- 
-
+- [R] CORDIS; Eurostat (DE14); Wayback CDX for geomail.biz.
+- [W] https://www.forstware.de
+- [S] Creditsafe listing; CORDIS results page for Forwarder2020, https://cordis.europa.eu/project/id/727883/reporting

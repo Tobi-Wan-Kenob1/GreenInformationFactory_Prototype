@@ -64,29 +64,35 @@
 
 No LEI record matched the name and country. Many organisations have none; absence says nothing about survival.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2013-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** A public consortium in Solsona. The website is live, with dated content to 2026 [W]. Audited accounts for 2023–2025 are published on it [S].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** EU participations went from 11 before *T* (€1.7 m), to 3 in 2014–2016 (€0.56 m), to 21 afterwards (€9.0 m).
+  - The later participations include 11 under Horizon Europe, one as coordinator: SINTETIC (2023, identification of single items for forest production and management).
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Forestry case** [R]. Region: Cataluña (`ES51`).
+  - Employment in NACE A was 55.3 thousand in 2013 and 49.2 thousand in 2024: 1.7 % and 1.3 % of the total (Eurostat).
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R]. A research centre is not an ETS operator in the ordinary case.
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** SecureChain (h2020:646457, 2015–2018) worked on sustainable supply-chain management for local bioenergy, with 20 pilots reported [S]. It passed the scope filter on *agriculture* and *biomass* [R].
+- **Connection.** A continuous forest-bioeconomy line, from bioenergy supply chains to:
+  - forest value chains and ecosystem services (EUFORE, INTERCEDE, ResAlliance);
+  - biomass conversion (PYSOLO, Bio4UP) [R].
+- **The closest fit in the sample.** EU funding grew after *T*, and the later projects stay within the study's scope.
 
 ### Sources
-- 
-
+- [R] CORDIS; Eurostat (ES51).
+- [W] https://www.ctfc.cat/en/
+- [S] CTFC annual report and audited accounts (ctfc.cat/docs); CORDIS results page for SecureChain.

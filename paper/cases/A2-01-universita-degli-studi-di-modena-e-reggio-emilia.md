@@ -281,29 +281,34 @@
 
 A fuzzy name search: confirm the right entity before using any status.
 
-## Case work — to be completed
+## Case work — 2026-12-02
 
 Past (*T* = 2013-12-31) versus present, within the limits of PROTOCOL.md §9.2. No causal attribution (§9.3).
-
+Desk research on 2026-12-02. Source tags:
+- **[R]** a register or open dataset, retrieved by `.github/workflows/wp4-casework-sources.yml` into `results/casework/sources.json`.
+- **[W]** the organisation's own website, retrieved by the same workflow.
+- **[S]** a web search result whose page could not be opened from the study environment. These are secondary and should be checked before citing.
 ### Status
-- [ ] Still operating, merged, renamed, dissolved or exited? Source and date:
-- [ ] If dissolved or exited: it stays in the sample (B.4); note when and how.
+- **Operating.** A public university. Its LEI is ACTIVE in GLEIF [R], and the website is live [W].
 
 ### Economic
-- [ ] Trajectory since *T* (from own reporting, registers, the funding table above):
-- [ ] Size, where it matters, from the organisation's own filings (not a sampling property):
+- **Funding trajectory [R].** EU participations went from 63 before *T* (€14.3 m), to 22 in 2014–2016 (€6.0 m), to 161 afterwards (€48.7 m).
+  - The later participations include 79 under Horizon Europe, of which 22 are as coordinator.
 
 ### Social
-- [ ] Regional context (NUTS-2 employment; agricultural cases only, §9.2):
-- [ ] Project-reported social outcomes:
+- **Not an agricultural case.** Regional figures are not reported (§9.2).
 
 ### Environmental
-- [ ] ETS-covered installation? If so, verified emissions 2005–2025 (EEA Union Registry):
-- [ ] Otherwise, own reporting, flagged as such:
+- **ETS: not checked** (HTTP 403) [R].
 
 ### Mechanism
-- [ ] What, if anything, connects the sampled topic to what the organisation did after *T*?
+- **Frame project.** AEOLIX (h2020:690797, 2016–2019) is about logistics information exchange. UNIMORE took part as a third party with no EC contribution [R].
+  - AEOLIX passed the scope filter only on *mining*, in "data mining facilities" [R].
+- **A logistics line that grows.** In 2025 UNIMORE became coordinator of HOLOGISTICS (101202556, Horizon Europe, 2025–2028), a project on freight decarbonisation and multimodal logistics efficiency [R; scope per S].
+  - This is a visible line from a minor role in a logistics-efficiency project to coordinating one.
+  - It lies outside agriculture and mining, and the university's breadth makes any single topic a weak predictor.
 
 ### Sources
-- 
-
+- [R] CORDIS; GLEIF.
+- [W] https://www.unimore.it/en
+- [S] UNIMORE news item on HOLOGISTICS (magazine.unimore.it); ETP-ALICE.
