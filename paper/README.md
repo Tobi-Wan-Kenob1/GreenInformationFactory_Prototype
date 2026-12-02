@@ -65,8 +65,9 @@ the frozen inputs.
       files deposited on Zenodo, [doi:10.5281/zenodo.24392976](https://doi.org/10.5281/zenodo.24392976)
 - [x] WP3 — outcomes retrieved and the registered analysis run once
       (2026-11-20); results in `results/RESULTS.md`, run record in protocol B.3
-- [ ] WP4 — Tier B sampled (protocol B.4, re-drawn within scope under B.6;
-      both draws in `results/`); 10 dossiers in `cases/` await the case work
+- [x] WP4 — Tier B sampled (protocol B.4, re-drawn within scope under B.6;
+      both draws in `results/`); case work done 2026-12-02 (B.12), dossiers in
+      `cases/`, evidence in `results/casework/`
 - [ ] WP5 — write-up (kept outside the repository until submission); FAIR release at submission —
       Zenodo draft with reserved doi:10.5281/zenodo.24727999, unpublished
 
