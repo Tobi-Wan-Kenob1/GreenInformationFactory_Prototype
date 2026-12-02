@@ -14,7 +14,7 @@ registered material.
 
 | File | Contents |
 |---|---|
-| `PROTOCOL.md` | The study protocol, including every post-registration appendix: A.5, B.1–B.12, C.1. **Read this first.** |
+| `PROTOCOL.md` | The study protocol, including every post-registration appendix: A.5, B.1–B.12, C.1–C.2. **Read this first.** |
 | `PREREGISTRATION.md` | The registered text. |
 | `study-{STUDY_SHORT}.zip` | Branch `claude/validation-paper` at commit `{STUDY_COMMIT}`, limited to `paper/` and `.github/`. |
 | `tool-8ff0b35.zip` | The tool as registered: commit `8ff0b3537e5b9e1d938b2e90abc392811ac2c35e`, named in both corpus manifests. |
@@ -30,7 +30,9 @@ study). Everything else is as committed.
 |---|---|
 | `paper/data/frozen-A1/`, `frozen-A2/` | Frozen corpora at *T* = 2009-12-31 and 2013-12-31: corpus files, manifest, query selections and the tool's recorded output. |
 | `paper/results/outcomes-*.json`, `analysis-*.json`, `RESULTS.md` | Outcome data retrieved after registration, and the registered analysis (H1–H4), run once. Protocol B.3 has the run record. |
-| `paper/results/exploratory/` | The frequency control, labelled exploratory (protocol C.1). |
+| `paper/results/exploratory/` | Exploratory analyses, specified before they were run: the frequency control (protocol C.1) and the funding-side control (C.2). |
+| `paper/results/ARM_OVERLAP.md` | How much the two arms share in input and outcome data. |
+| `paper/results/figures/` | Figures of the main results, drawn from committed files by `paper/analysis/figures.py`. |
 | `paper/results/tierb/`, `tierb-scoped/` | Tier B sampling: the first draw and the scoped re-draw (protocol B.4, B.6). |
 | `paper/results/relevance/` | Relevance check: the sample, the blank rating sheets, the returned sheets with checksums, the unblinding key and the scores (protocol B.7–B.9). |
 | `paper/cases/` | Ten Tier B case dossiers: register data, and case work done on 2026-12-02 with every statement tagged by source (protocol B.12). |
