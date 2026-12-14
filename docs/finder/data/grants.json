@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:59:52Z",
+ "generated": "2026-12-14T22:39:11Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -131,23 +131,6 @@
    "level": "EU",
    "source": "cache",
    "matchedKeyword": "mining"
-  },
-  {
-   "id": "g:BBI.VC3.R9-2015",
-   "kind": "grant",
-   "title": "Valorisation of aquatic biomass",
-   "summary": "Specific Challenge : The use of ‘blue’ biomass such as algae, microalgae and aquatic plants for high value applications such as food ingredients, polymers, feed proteins, cosmetics, pharma and nutraceuticals represents a promising means of reducing Europe’s dependence on imports (e.g. fish, vegetable oils, proteins for animal feed) and diminishing the pressure on land resources. The integrated production of other bulk products together with the targeted high value added products could increase the cost competitiveness of the biorefinery concept. Although the production of biomass from a number · Food and beverages, Bioprocessing technologies (industrial processes r, Ecodesign, Life Cycle Analysis, Forestry, biomass production (e.g. for biofuels), Bioproducts (products that are manufactured using, Technological innovation, Marine biorefineries, Environment, resources and sustainability, Biochemistry and molecular biology, Feed products, Marine biofuels, bio-based, microalgae, aquatic plants, cascading, biorefinery, blue biomass, value chain, biomass, agro-based, algae",
-   "date": "2015-08-25",
-   "deadline": "2015-12-03",
-   "status": "31094503",
-   "callId": "H2020-BBI-PPP-2015-02",
-   "programmePeriod": "2014 - 2020",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/bbi.vc3.r9-2015",
-   "budgetEUR": 106000000,
-   "doctype": "Call topic",
-   "level": "EU",
-   "source": "cache",
-   "matchedKeyword": "biomass"
   },
   {
    "id": "g:SC5-14-2019",
@@ -335,23 +318,6 @@
    "level": "EU",
    "source": "cache",
    "matchedKeyword": "carbon farming"
-  },
-  {
-   "id": "g:WASTE-4d-2015",
-   "kind": "grant",
-   "title": "Raw materials partnerships",
-   "summary": "Scope : Specific Challenge: The complexity and heterogeneity of waste streams require coordination and networking between researchers, entrepreneurs and public authorities to harmonise technologies, processes and services, to profit from benchmarking, sharing best practices, and gender mainstreaming, and to use or develop standards. Insufficient cooperation between different value chain players in several raw materials sectors results in lower recycling rates or suboptimal use of raw materials from an environmental and socio-economic point of view. Improved cooperation within or along differen · Urban waste, Natural resources and environmental economics, Internet and semantic web, database systems and li, Political systems and institutions, governance, Waste management, Environment, resources and sustainability, Waste recycling, Knowledge transfer, Modelling Real time waste Management, Green growth, Environmental accounting, Urban mine, MSA, Secondary raw materials, Paper, Industrial waste, Natural rubber, Resource efficiency, Urban mining, Industrial minerals, Ecoinnovation, Wood, Clustering, Materials flow analysis, ICT waste treatment, ICT waste management, Municipal waste, Municipalities, Public private partnership, Construction materials, Ecoinnovative, MFA, Defence, Recovery, WEEE, Reuse, Tailings, E-waste, Eco-innovation, Waste, Aeronautics, Metals, Scrap, Refuse, Waste flow, Semantic interoperability waste management, Tertiary raw materials, Electric and electronic equipment waste, Green economy, Materials systems analysis, Forest based products, Cluster, Resource in stock, Construction minerals, End of life, Raw materials, Mineral resources, Raw materials database, Circular economy, Stakeholder platform",
-   "date": "2014-12-10",
-   "deadline": "2015-04-21",
-   "status": "31094503",
-   "callId": "H2020-WASTE-2014-2015",
-   "programmePeriod": "2014 - 2020",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/waste-4d-2015",
-   "budgetEUR": 53000000,
-   "doctype": "Call topic",
-   "level": "EU",
-   "source": "cache",
-   "matchedKeyword": "raw materials"
   },
   {
    "id": "g:HORIZON-CL5-2021-D2-01-12",

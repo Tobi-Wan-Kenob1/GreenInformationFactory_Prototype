@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:59:52Z",
+ "generated": "2026-12-14T22:39:11Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -13,6 +13,31 @@
   "just transition"
  ],
  "items": [
+  {
+   "id": "p:32026D2575R(01)",
+   "kind": "policy",
+   "title": "Corrigendum to Council Decision (CFSP) 2026/2575 of 16 November 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/2575, 16.11.2026)",
+   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, international sanctions, legal person, natural person, territorial dispute, territorial law",
+   "subjects": [
+    "EU restrictive measure",
+    "Russia",
+    "Russo-Ukrainian issue",
+    "Ukraine",
+    "economic sanctions",
+    "international sanctions",
+    "legal person",
+    "natural person",
+    "territorial dispute",
+    "territorial law"
+   ],
+   "inForce": null,
+   "date": "2026-12-07",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2575R(01)",
+   "budgetEUR": null,
+   "doctype": "DEC",
+   "level": "EU",
+   "source": "cache"
+  },
   {
    "id": "p:32026D2575",
    "kind": "policy",
@@ -597,31 +622,6 @@
    "inForce": null,
    "date": "2026-06-19",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D0696R(01)",
-   "budgetEUR": null,
-   "doctype": "DEC",
-   "level": "EU",
-   "source": "cache"
-  },
-  {
-   "id": "p:32024D0847R(02)",
-   "kind": "policy",
-   "title": "Corrigendum to Council Decision (CFSP) 2024/847 of 12 March 2024 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2024/847, 13.3.2024)",
-   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, international sanctions, legal person, natural person, territorial dispute, territorial law",
-   "subjects": [
-    "EU restrictive measure",
-    "Russia",
-    "Russo-Ukrainian issue",
-    "Ukraine",
-    "economic sanctions",
-    "international sanctions",
-    "legal person",
-    "natural person",
-    "territorial dispute",
-    "territorial law"
-   ],
-   "inForce": null,
-   "date": "2026-06-19",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024D0847R(02)",
    "budgetEUR": null,
    "doctype": "DEC",
    "level": "EU",
