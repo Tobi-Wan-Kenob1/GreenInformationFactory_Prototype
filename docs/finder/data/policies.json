@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:39:11Z",
+ "generated": "2026-12-21T12:58:59Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -13,6 +13,82 @@
   "just transition"
  ],
  "items": [
+  {
+   "id": "p:32026R2828",
+   "kind": "policy",
+   "title": "Council Regulation (EU) 2026/2828 of 17 December 2026 amending Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, freezing of assets, international sanctions, legal person, natural person, territorial dispute, trade restriction",
+   "subjects": [
+    "EU restrictive measure",
+    "Russia",
+    "Russo-Ukrainian issue",
+    "Ukraine",
+    "economic sanctions",
+    "freezing of assets",
+    "international sanctions",
+    "legal person",
+    "natural person",
+    "territorial dispute",
+    "trade restriction"
+   ],
+   "inForce": null,
+   "date": "2026-12-17",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2828",
+   "budgetEUR": null,
+   "doctype": "REG",
+   "level": "EU",
+   "source": "cache"
+  },
+  {
+   "id": "p:32026D2827",
+   "kind": "policy",
+   "title": "Council Decision (CFSP) 2026/2827 of 17 December 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, freezing of assets, international sanctions, legal person, natural person, territorial dispute, trade restriction",
+   "subjects": [
+    "EU restrictive measure",
+    "Russia",
+    "Russo-Ukrainian issue",
+    "Ukraine",
+    "economic sanctions",
+    "freezing of assets",
+    "international sanctions",
+    "legal person",
+    "natural person",
+    "territorial dispute",
+    "trade restriction"
+   ],
+   "inForce": null,
+   "date": "2026-12-17",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2827",
+   "budgetEUR": null,
+   "doctype": "DEC",
+   "level": "EU",
+   "source": "cache"
+  },
+  {
+   "id": "p:32026D2785",
+   "kind": "policy",
+   "title": "Council Decision (CFSP) 2026/2785 of 14 December 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, international sanctions, natural person, territorial dispute, territorial law",
+   "subjects": [
+    "EU restrictive measure",
+    "Russia",
+    "Russo-Ukrainian issue",
+    "Ukraine",
+    "economic sanctions",
+    "international sanctions",
+    "natural person",
+    "territorial dispute",
+    "territorial law"
+   ],
+   "inForce": null,
+   "date": "2026-12-14",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2785",
+   "budgetEUR": null,
+   "doctype": "DEC",
+   "level": "EU",
+   "source": "cache"
+  },
   {
    "id": "p:32026D2575R(01)",
    "kind": "policy",
@@ -554,76 +630,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1724",
    "budgetEUR": null,
    "doctype": "REG",
-   "level": "EU",
-   "source": "cache"
-  },
-  {
-   "id": "p:32026D1439",
-   "kind": "policy",
-   "title": "Council Decision (EU) 2026/1439 of 25 June 2026 authorising the opening of negotiations for protocols between the Union and Iceland, the Kingdom of Norway, the Swiss Confederation and the Principality of Liechtenstein supplementing their respective agreements and protocol concerning the criteria and mechanisms for establishing the State responsible for examining a request for asylum lodged in those countries, to include rules to enable their participation in Parts II and IV of Regulation (EU) 2024/1351 of the European Parliament and of the Council and in Chapters II and III of Regulation (EU) 2024/1359 of the European Parliament and of the Council",
-   "summary": "European Commission, Iceland, Liechtenstein, Norway, Protocol (EU), Switzerland, migration control, negotiation of an agreement (EU), powers of the institutions (EU), right of asylum",
-   "subjects": [
-    "European Commission",
-    "Iceland",
-    "Liechtenstein",
-    "Norway",
-    "Protocol (EU)",
-    "Switzerland",
-    "migration control",
-    "negotiation of an agreement (EU)",
-    "powers of the institutions (EU)",
-    "right of asylum"
-   ],
-   "inForce": null,
-   "date": "2026-06-25",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1439",
-   "budgetEUR": null,
-   "doctype": "DEC",
-   "level": "EU",
-   "source": "cache"
-  },
-  {
-   "id": "p:32026D1396",
-   "kind": "policy",
-   "title": "Council Decision (CFSP) 2026/1396 of 22 June 2026 amending Decision (CFSP) 2023/2135 concerning restrictive measures in view of activities undermining the stability and political transition of Sudan",
-   "summary": "EU restrictive measure, Sudan, economic sanctions, international sanctions, natural person",
-   "subjects": [
-    "EU restrictive measure",
-    "Sudan",
-    "economic sanctions",
-    "international sanctions",
-    "natural person"
-   ],
-   "inForce": null,
-   "date": "2026-06-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1396",
-   "budgetEUR": null,
-   "doctype": "DEC",
-   "level": "EU",
-   "source": "cache"
-  },
-  {
-   "id": "p:32026D0696R(01)",
-   "kind": "policy",
-   "title": "Corrigendum to Council Decision (CFSP) 2026/696 of 14 March 2026 amending Decision 2014/145/CFSP concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine (OJ L, 2026/696, 14.3.2026)",
-   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, international sanctions, legal person, natural person, territorial dispute, territorial law",
-   "subjects": [
-    "EU restrictive measure",
-    "Russia",
-    "Russo-Ukrainian issue",
-    "Ukraine",
-    "economic sanctions",
-    "international sanctions",
-    "legal person",
-    "natural person",
-    "territorial dispute",
-    "territorial law"
-   ],
-   "inForce": null,
-   "date": "2026-06-19",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D0696R(01)",
-   "budgetEUR": null,
-   "doctype": "DEC",
    "level": "EU",
    "source": "cache"
   },

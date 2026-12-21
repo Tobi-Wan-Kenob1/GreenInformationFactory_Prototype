@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:39:11Z",
+ "generated": "2026-12-21T12:58:59Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -82,23 +82,6 @@
    "matchedKeyword": "mining"
   },
   {
-   "id": "g:HORIZON-CL4-2023-RESILIENCE-01-07",
-   "kind": "grant",
-   "title": "Expert network on Critical raw materials (CSA)",
-   "summary": "ExpectedOutcome : Projects outcomes will enable achieving the expected impacts of the destination by increasing access to primary raw materials and secondary raw materials, in particular critical raw materials (CRM) [1] for EU industrial value chains and strategic sectors. Projects are expected to contribute to the following outcomes: -Strengthening the expert capacity in the EU in a wide range of raw materials along the whole value chain; -Better informed and more effective decision-making by the EU and National policy makers and the producers and users of raw materials regarding the supply a · Environmental engineering, Civil engineering, Chemical engineering, Mining and mineral processing, resource management, critical raw materials, extraction, circular economy, mining, processing, refining, secondary raw materials",
-   "date": "2022-12-08",
-   "deadline": "2023-04-20",
-   "status": "31094503",
-   "callId": "HORIZON-CL4-2023-RESILIENCE-01",
-   "programmePeriod": "2021 - 2027",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2023-resilience-01-07",
-   "budgetEUR": 29000000,
-   "doctype": "Call topic",
-   "level": "EU",
-   "source": "cache",
-   "matchedKeyword": "mining"
-  },
-  {
    "id": "g:HORIZON-CL4-2024-DIGITAL-EMERGING-01-45",
    "kind": "grant",
    "title": "Quantum sensing and metrology for market uptake (IA)",
@@ -126,6 +109,23 @@
    "callId": "HORIZON-CL4-2023-RESILIENCE-01",
    "programmePeriod": "2021 - 2027",
    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2023-resilience-01-02",
+   "budgetEUR": 29000000,
+   "doctype": "Call topic",
+   "level": "EU",
+   "source": "cache",
+   "matchedKeyword": "mining"
+  },
+  {
+   "id": "g:HORIZON-CL4-2023-RESILIENCE-01-07",
+   "kind": "grant",
+   "title": "Expert network on Critical raw materials (CSA)",
+   "summary": "ExpectedOutcome : Projects outcomes will enable achieving the expected impacts of the destination by increasing access to primary raw materials and secondary raw materials, in particular critical raw materials (CRM) [1] for EU industrial value chains and strategic sectors. Projects are expected to contribute to the following outcomes: -Strengthening the expert capacity in the EU in a wide range of raw materials along the whole value chain; -Better informed and more effective decision-making by the EU and National policy makers and the producers and users of raw materials regarding the supply a · Environmental engineering, Civil engineering, Chemical engineering, Mining and mineral processing, resource management, critical raw materials, extraction, circular economy, mining, processing, refining, secondary raw materials",
+   "date": "2022-12-08",
+   "deadline": "2023-04-20",
+   "status": "31094503",
+   "callId": "HORIZON-CL4-2023-RESILIENCE-01",
+   "programmePeriod": "2021 - 2027",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2023-resilience-01-07",
    "budgetEUR": 29000000,
    "doctype": "Call topic",
    "level": "EU",
