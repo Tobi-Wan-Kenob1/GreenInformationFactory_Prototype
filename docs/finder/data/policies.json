@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:58:59Z",
+ "generated": "2026-12-28T14:17:07Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -13,32 +13,6 @@
   "just transition"
  ],
  "items": [
-  {
-   "id": "p:32026R2828",
-   "kind": "policy",
-   "title": "Council Regulation (EU) 2026/2828 of 17 December 2026 amending Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, freezing of assets, international sanctions, legal person, natural person, territorial dispute, trade restriction",
-   "subjects": [
-    "EU restrictive measure",
-    "Russia",
-    "Russo-Ukrainian issue",
-    "Ukraine",
-    "economic sanctions",
-    "freezing of assets",
-    "international sanctions",
-    "legal person",
-    "natural person",
-    "territorial dispute",
-    "trade restriction"
-   ],
-   "inForce": null,
-   "date": "2026-12-17",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2828",
-   "budgetEUR": null,
-   "doctype": "REG",
-   "level": "EU",
-   "source": "cache"
-  },
   {
    "id": "p:32026D2827",
    "kind": "policy",
@@ -62,6 +36,32 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2827",
    "budgetEUR": null,
    "doctype": "DEC",
+   "level": "EU",
+   "source": "cache"
+  },
+  {
+   "id": "p:32026R2828",
+   "kind": "policy",
+   "title": "Council Regulation (EU) 2026/2828 of 17 December 2026 amending Regulation (EU) No 269/2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
+   "summary": "EU restrictive measure, Russia, Russo-Ukrainian issue, Ukraine, economic sanctions, freezing of assets, international sanctions, legal person, natural person, territorial dispute, trade restriction",
+   "subjects": [
+    "EU restrictive measure",
+    "Russia",
+    "Russo-Ukrainian issue",
+    "Ukraine",
+    "economic sanctions",
+    "freezing of assets",
+    "international sanctions",
+    "legal person",
+    "natural person",
+    "territorial dispute",
+    "trade restriction"
+   ],
+   "inForce": null,
+   "date": "2026-12-17",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2828",
+   "budgetEUR": null,
+   "doctype": "REG",
    "level": "EU",
    "source": "cache"
   },

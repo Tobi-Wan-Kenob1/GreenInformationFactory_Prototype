@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:58:59Z",
+ "generated": "2026-12-28T14:17:07Z",
  "keywords": [
   "agriculture",
   "mining",
@@ -131,6 +131,23 @@
    "level": "EU",
    "source": "cache",
    "matchedKeyword": "mining"
+  },
+  {
+   "id": "g:BBI.VC3.R9-2015",
+   "kind": "grant",
+   "title": "Valorisation of aquatic biomass",
+   "summary": "Specific Challenge : The use of ‘blue’ biomass such as algae, microalgae and aquatic plants for high value applications such as food ingredients, polymers, feed proteins, cosmetics, pharma and nutraceuticals represents a promising means of reducing Europe’s dependence on imports (e.g. fish, vegetable oils, proteins for animal feed) and diminishing the pressure on land resources. The integrated production of other bulk products together with the targeted high value added products could increase the cost competitiveness of the biorefinery concept. Although the production of biomass from a number · Food and beverages, Bioprocessing technologies (industrial processes r, Ecodesign, Life Cycle Analysis, Forestry, biomass production (e.g. for biofuels), Bioproducts (products that are manufactured using, Technological innovation, Marine biorefineries, Environment, resources and sustainability, Biochemistry and molecular biology, Feed products, Marine biofuels, bio-based, microalgae, aquatic plants, cascading, biorefinery, blue biomass, value chain, biomass, agro-based, algae",
+   "date": "2015-08-25",
+   "deadline": "2015-12-03",
+   "status": "31094503",
+   "callId": "H2020-BBI-PPP-2015-02",
+   "programmePeriod": "2014 - 2020",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/bbi.vc3.r9-2015",
+   "budgetEUR": 106000000,
+   "doctype": "Call topic",
+   "level": "EU",
+   "source": "cache",
+   "matchedKeyword": "biomass"
   },
   {
    "id": "g:SC5-14-2019",
